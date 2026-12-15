@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b35">
+  <title>จองรถรับส่งสนามบิน | ไปถึงสบาย</title>
+  <style>
+    :root{--ink:#17352f;--muted:#60736e;--green:#176b55;--lime:#d8f08b;--paper:#f5f7f1;--line:#dce5dc;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+    header{padding:22px max(24px,calc((100% - 1080px)/2));display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line)}
+    .brand{font-weight:800;font-size:19px;letter-spacing:-.3px}.brand span{color:var(--green)}.contact{color:var(--muted);font-size:14px}
+    main{max-width:1080px;margin:0 auto;padding:44px 24px 64px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+    .intro{padding-top:18px}.eyebrow{display:inline-block;background:var(--lime);padding:5px 12px;border-radius:99px;font-size:13px;font-weight:700}
+    h1{font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-1.5px;margin:18px 0}.intro p{color:var(--muted);font-size:17px;max-width:440px}
+    .features{display:grid;gap:13px;margin-top:28px;color:#31544b}.features div:before{content:"✓";font-weight:800;color:var(--green);margin-right:10px}
+    .card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 12px 36px #17352f0d}.card h2{font-size:22px;margin:0 0 4px}.hint{margin:0 0 22px;color:var(--muted);font-size:14px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:grid;gap:6px}.wide{grid-column:1/-1}label{font-size:14px;font-weight:650}input,select,textarea{width:100%;border:1px solid #cbd8ce;border-radius:10px;background:#fff;padding:12px 13px;font:inherit;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:3px solid #d8f08b;border-color:var(--green)}textarea{resize:vertical;min-height:82px}
+    .form-link{display:block;text-align:center;text-decoration:none;border-radius:11px;background:var(--green);color:#fff;font-weight:700;padding:14px;margin:22px 0 12px}.form-link:hover{background:#105541}.privacy{color:var(--muted);font-size:12px;margin:0}footer{padding:20px;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+    @media(max-width:760px){main{grid-template-columns:1fr;gap:28px;padding-top:24px}.intro{padding:0}header{padding:16px 20px}.contact{font-size:12px}.card{padding:22px}}
+  </style>
+</head>
+<body>
+  <header><div class="brand">✦ <span>ไปถึงสบาย</span></div><div class="contact">รถรับส่งสนามบิน • จองล่วงหน้าได้</div></header>
+  <main>
+    <section class="intro">
+      <span class="eyebrow">เดินทางง่าย เริ่มต้นที่นี่</span>
+      <h1>จองรถรับส่ง<br>สนามบินแบบสบายใจ</h1>
+      <p>กรอกรายละเอียดการเดินทาง แล้วส่งคำขอให้เราตรวจสอบคิวรถ เราจะยืนยันราคาและเวลารับกับคุณอีกครั้ง</p>
+      <div class="features"><div>แจ้งรายละเอียดการเดินทางได้ในไม่กี่ขั้นตอน</div><div>ไม่มีการตัดเงินผ่านเว็บไซต์</div><div>ยืนยันการจองกับผู้ให้บริการก่อนเดินทาง</div></div>
+    </section>
+    <section class="card">
+      <h2>ขอจองรถ</h2><p class="hint">กรอกแบบฟอร์มออนไลน์เพื่อส่งคำขอจอง</p>
+      <p>กดปุ่มด้านล่างเพื่อเปิดแบบฟอร์มจองรถ เมื่อส่งแล้ว ผู้ให้บริการจะตรวจสอบคิวและติดต่อกลับเพื่อยืนยันราคาและการจอง</p>
+      <a class="form-link" href="https://forms.gle/M8fA7b6H1mK5MNNN6" target="_blank" rel="noopener noreferrer">เปิดแบบฟอร์มจองรถ ↗</a>
+      <p class="privacy">การกรอกแบบฟอร์มยังไม่ถือว่าได้รับการยืนยันการจอง</p>
+    </section>
+  </main>
+  <footer>กรุณารอผู้ให้บริการติดต่อกลับเพื่อยืนยันราคาและคิวรถก่อนเดินทาง</footer>
+</body>
+</html>
