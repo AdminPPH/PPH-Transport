@@ -25,6 +25,55 @@
      if(fleet.length)data.fleet=fleet;
      if(services.length)data.services=services;
      if(promotions.length)data.promotions=promotions;
+     data.pages={...data.pages};data.brand={...data.brand};data.nav=data.nav.map(x=>({...x}));
+     data.places=data.places.map(x=>({...x}));data.contacts=data.contacts.map(x=>({...x}));
+     const applyText=(target,r,key,th,en,zh)=>{
+      if(!r[th]&&!r[en]&&!r[zh])return;
+      target[key]=r[th]||target[key]||'';
+      target._i18n={...target._i18n};
+      for(const [lang,col] of [['en',en],['zh',zh]]){
+       target._i18n[lang]={...target._i18n[lang],[key]:r[col]||target[key]};
+      }
+     };
+     for(const r of rows.filter(Boolean)){
+      const type=String(r.type||'').trim().toLowerCase(),id=String(r.id||'').trim();
+      if(type==='page'&&Object.hasOwn(data.pages,id)){
+       const p=data.pages[id]={...data.pages[id]};
+       applyText(p,r,'title','title_th','title_en','title_zh');
+       applyText(p,r,'subtitle','description_th','description_en','description_zh');
+       if(r.image)p.image=r.image;
+      }
+      if(type==='nav'){
+       const n=data.nav.find(x=>x.id===id);
+       if(n)applyText(n,r,'label','title_th','title_en','title_zh');
+      }
+      if(type==='accent'&&Object.hasOwn(data.pages,id)){
+       const p=data.pages[id]={...data.pages[id]};
+       applyText(p,r,'accent','title_th','title_en','title_zh');
+      }
+      if(type==='contact'){
+       const ids={phone1:0,phone2:1,line1:2},i=ids[id],c=data.contacts[i];
+       if(c){applyText(c,r,'label','title_th','title_en','title_zh');if(r.description_th)c.value=r.description_th;}
+      }
+      if(type==='site'){
+       if(['top','bottom','logo','profile','profileName'].includes(id)){
+        if((id==='logo'||id==='profile')&&r.image)data.brand[id]=r.image;
+        else applyText(data.brand,r,id,'title_th','title_en','title_zh');
+       }
+       if(id==='footer')applyText(data,r,'footer','title_th','title_en','title_zh');
+       if(id==='bookingNote')applyText(data,r,'bookingNote','title_th','title_en','title_zh');
+      }
+      if(type==='place_bangkok'||type==='place_chonburi'){
+       const region=type==='place_bangkok'?'กรุงเทพฯ':'ชลบุรี';
+       let p=data.places.find(x=>String(x.id)===id&&x.region===region);
+       if(!p&&id&&r.title_th){p={id,region,featured:false};data.places.push(p);}
+       if(p){
+        applyText(p,r,'name','title_th','title_en','title_zh');
+        applyText(p,r,'description','description_th','description_en','description_zh');
+        if(r.image&&r.image!==p.image){p.image=r.image;p.source='';p.author='';p.license='';p.licenseUrl='';}
+       }
+      }
+     }
     }
    }
   }catch{}finally{clearTimeout(timeout);}
