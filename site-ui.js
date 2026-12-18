@@ -2,6 +2,8 @@
  const base=window.PPH_CONTENT;if(!base)return;
  let data=base;
  if(new URLSearchParams(location.search).get('preview')==='1'){try{data=(await PPHStore.read())||base;}catch{}}
+ async function loadContent(){
+ let data=base;
  // Read the public content sheet, keeping the bundled content as a fallback.
  const contentUrl='https://script.google.com/macros/s/AKfycbxDpdHS7BXwIcc2pAw3suDlsSvlDcgwRqqNLDQkPmUQdBHAxzS2cdujOE3Q_mxw5KNlIQ/exec?view=content';
  if(new URLSearchParams(location.search).get('preview')!=='1'){
@@ -78,6 +80,9 @@
    }
   }catch{}finally{clearTimeout(timeout);}
  }
+ return data;
+ }
+ function render(data,showWelcome){
  let lang='th';try{const saved=localStorage.getItem('pph-language');if(['th','en','zh'].includes(saved))lang=saved;}catch{}
  document.documentElement.lang=lang==='zh'?'zh-Hans':lang;
  const tr=v=>PPH_LANG.translate(v,lang);
@@ -132,7 +137,7 @@
  }
  const foot=document.querySelector('footer');foot.textContent=data.footer;
  let hasChoice=true;try{hasChoice=!!localStorage.getItem('pph-language');}catch{}
- if(!hasChoice&&typeof HTMLDialogElement!=='undefined'){
+ if(showWelcome&&!hasChoice&&typeof HTMLDialogElement!=='undefined'){
   const dialog=el('dialog','language-dialog');
   const title=el('h2','','เลือกภาษา · Choose a language · 选择语言');title.id='language-title';
   dialog.setAttribute('aria-labelledby',title.id);dialog.append(title);
@@ -145,5 +150,10 @@
   const close=el('button','language-close','ปิด · Close · 关闭');close.type='button';close.onclick=()=>choose('th');dialog.append(close);
   dialog.addEventListener('cancel',e=>{e.preventDefault();choose('th');});
   document.body.append(dialog);dialog.showModal();
+ }
+ }
+ render(data,true);
+ if(new URLSearchParams(location.search).get('preview')!=='1'){
+  loadContent().then(updated=>{if(updated!==base)render(updated,false);}).catch(()=>{});
  }
 })();
