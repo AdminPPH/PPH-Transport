@@ -3,46 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123b35">
-  <title>PPH Transports | จองรถรับส่งสนามบิน</title>
+  <meta name="theme-color" content="#0b0b0b">
+  <title>PPH Transports | รถรับส่งสนามบินและเหมาวัน</title>
   <style>
-    :root{--ink:#17352f;--muted:#60736e;--green:#176b55;--lime:#d8f08b;--paper:#f5f7f1;--line:#dce5dc;--white:#fff}
-    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
-    header{padding:22px max(24px,calc((100% - 1080px)/2));display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line)}
-    .brand{font-weight:800;font-size:19px;letter-spacing:-.3px}.brand span{color:var(--green)}.contact{color:var(--muted);font-size:14px}
-    main{max-width:1080px;margin:0 auto;padding:44px 24px 64px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-    .intro{padding-top:18px}.eyebrow{display:inline-block;background:var(--lime);padding:5px 12px;border-radius:99px;font-size:13px;font-weight:700}
-    h1{font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-1.5px;margin:18px 0}.intro p{color:var(--muted);font-size:17px;max-width:440px}
-    .features{display:grid;gap:13px;margin-top:28px;color:#31544b}.features div:before{content:"✓";font-weight:800;color:var(--green);margin-right:10px}
-    .card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 12px 36px #17352f0d}.card h2{font-size:22px;margin:0 0 4px}.hint{margin:0 0 22px;color:var(--muted);font-size:14px}
-    form{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:grid;gap:6px}.wide{grid-column:1/-1}label{font-size:14px;font-weight:650}input,select,textarea{width:100%;border:1px solid #cbd8ce;border-radius:10px;background:#fff;padding:12px 13px;font:inherit;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:3px solid #d8f08b;border-color:var(--green)}textarea{resize:vertical;min-height:82px}
-    .form-link{display:block;text-align:center;text-decoration:none;border-radius:11px;background:var(--green);color:#fff;font-weight:700;padding:14px;margin:22px 0 12px}.form-link:hover{background:#105541}.privacy{color:var(--muted);font-size:12px;margin:0}footer{padding:20px;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
-    @media(max-width:760px){main{grid-template-columns:1fr;gap:28px;padding-top:24px}.intro{padding:0}header{padding:16px 20px}.contact{font-size:12px}.card{padding:22px}}
-    .promos{max-width:1080px;margin:0 auto;padding:0 24px 48px}.promos h2{margin:0 0 6px}.promo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.promo-card{background:#173b32;color:#fff;padding:22px;border-radius:18px;box-shadow:0 8px 20px #17352f15}.promo-card h3{color:var(--lime);margin:0 0 8px}.promo-card p{margin:8px 0;white-space:pre-line}.promo-card small{color:#d8e8dc}.promo-card a{color:var(--lime);font-weight:700}
+    :root{color-scheme:dark;--bg:#0b0b0b;--panel:#191612;--gold:#d7b66f;--light:#f5efe3;--muted:#bcb2a0;--line:#725b33}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 8%,#261e12 0,transparent 38%),var(--bg);color:var(--light);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif}
+    a{color:inherit}a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.wrap{width:min(1320px,calc(100% - 80px));margin:auto}
+    header{background:#0a0a0a;border-bottom:1px solid var(--line)}.bar{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--gold);line-height:1.1}.brand img{width:58px;height:58px;object-fit:cover;border:1px solid var(--gold);border-radius:50%}.brand strong{display:block;font:26px Georgia,serif;letter-spacing:3px}.brand small{font:11px Arial,sans-serif;letter-spacing:3px}
+    nav{display:flex;align-items:center;gap:26px}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--gold)}
+    .button{display:inline-block;text-decoration:none;text-align:center;border-radius:8px;padding:12px 23px;font-weight:700;background:linear-gradient(120deg,#f2dfa3,#c09545,#e6c77f);color:#171108;border:1px solid #d7b66f}
+    .button:hover{filter:brightness(1.1)}.outline{background:transparent;color:var(--gold)}
+    .hero{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:34px;padding:32px 0 40px}
+    .tag{display:inline-block;padding:5px 14px;border:1px solid var(--line);border-radius:30px;background:#241c10;color:#e6c785;font:13px/1.6 Arial,sans-serif;letter-spacing:2px}
+    h1{font-size:clamp(36px,4.1vw,66px);line-height:1.18;letter-spacing:-1.5px;margin:24px 0 16px}h1 span{color:var(--gold)}.rule{width:95px;height:3px;background:linear-gradient(90deg,var(--gold),transparent);margin:20px 0}
+    .intro p{color:var(--muted);font-size:clamp(16px,1.5vw,21px);margin:0 0 24px}.actions{display:flex;flex-wrap:wrap;gap:12px}
+    .hero-photo{margin:0;border:1px solid #997a40;border-radius:16px;overflow:hidden;box-shadow:0 18px 55px #0008;aspect-ratio:1.56}.hero-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 68%}
+    .fleet,.promos,.booking{border-top:1px solid var(--line);padding:32px 0 40px}.kicker{color:var(--gold);font:13px Arial,sans-serif;letter-spacing:3px;margin:0 0 7px}h2{font-size:clamp(26px,3vw,40px);line-height:1.3;margin:0 0 20px}
+    .fleet-grid,.promo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.vehicle,.promo-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+    .vehicle img{display:block;width:100%;aspect-ratio:2.35;object-fit:cover}.vehicle img.maxus{object-position:50% 68%}.vehicle .copy,.promo-card{padding:20px 24px}.vehicle h3,.promo-card h3{font:30px Georgia,serif;color:var(--gold);margin:0 0 6px}.vehicle p,.promo-card p{color:var(--muted);margin:0}.booking p,.promos>p{color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--muted);font-size:14px}
+    @media(max-width:800px){.wrap{width:calc(100% - 36px)}.bar{min-height:72px}nav a:not(.button){display:none}nav{gap:0}.brand img{width:46px;height:46px}.brand strong{font-size:20px}.brand small{font-size:9px}.button{padding:10px 14px}.hero{grid-template-columns:1fr;gap:22px;padding:24px 0 30px}.hero-photo{aspect-ratio:1.56}.fleet-grid,.promo-grid{grid-template-columns:1fr}.vehicle img{aspect-ratio:1.8}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
-  <header><div class="brand">✦ <span>PPH Transports</span></div><div class="contact">รถรับส่งสนามบิน • จองล่วงหน้าได้</div></header>
-  <main>
-    <section class="intro">
-      <span class="eyebrow">เดินทางง่าย เริ่มต้นที่นี่</span>
-      <h1>จองรถรับส่ง<br>สนามบินแบบสบายใจ</h1>
-      <p>กรอกรายละเอียดการเดินทาง แล้วส่งคำขอให้เราตรวจสอบคิวรถ เราจะยืนยันราคาและเวลารับกับคุณอีกครั้ง</p>
-      <div class="features"><div>แจ้งรายละเอียดการเดินทางได้ในไม่กี่ขั้นตอน</div><div>ไม่มีการตัดเงินผ่านเว็บไซต์</div><div>ยืนยันการจองกับผู้ให้บริการก่อนเดินทาง</div></div>
+  <header id="home"><div class="wrap bar">
+    <a class="brand" href="#home"><img src="pph-logo.png" alt="โลโก้ PPH"><span><strong>PPH</strong><small>TRANSPORTS</small></span></a>
+    <nav aria-label="เมนูหลัก"><a href="#home">หน้าหลัก</a><a href="#fleet">บริการ</a><a href="#promotions">โปรโมชั่น</a><a class="button" href="#booking">จองรถรับส่ง</a></nav>
+  </div></header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="intro">
+        <span class="tag">PREMIUM TRANSFER</span>
+        <h1>ทุกการเดินทาง<br><span>เหนือระดับ</span></h1>
+        <div class="rule"></div>
+        <p>รถรับส่งสนามบินและบริการเหมาวัน<br>เลือก MG4 หรือ MAXUS9 ได้ตามต้องการ</p>
+        <div class="actions"><a class="button" href="#booking">ขอจองรถ →</a><a class="button outline" href="#fleet">ดูรถของเรา</a></div>
+      </div>
+      <figure class="hero-photo"><img src="maxus9.png" alt="MAXUS9 ที่สนามบินสุวรรณภูมิ"></figure>
     </section>
-    <section class="card">
-      <h2>ขอจองรถ</h2><p class="hint">กรอกแบบฟอร์มออนไลน์เพื่อส่งคำขอจอง</p>
-      <p>กดปุ่มด้านล่างเพื่อเปิดแบบฟอร์มจองรถ เมื่อส่งแล้ว ผู้ให้บริการจะตรวจสอบคิวและติดต่อกลับเพื่อยืนยันราคาและการจอง</p>
-      <a class="form-link" href="https://forms.gle/M8fA7b6H1mK5MNNN6" target="_blank" rel="noopener noreferrer">เปิดแบบฟอร์มจองรถ ↗</a>
-      <p class="privacy">การกรอกแบบฟอร์มยังไม่ถือว่าได้รับการยืนยันการจอง</p>
+    <section class="fleet" id="fleet">
+      <p class="kicker">OUR FLEET</p><h2>เลือกรถที่เหมาะกับคุณ</h2>
+      <div class="fleet-grid">
+        <article class="vehicle"><img src="mg4.png" alt="MG4 ที่สนามบินสุวรรณภูมิ"><div class="copy"><h3>MG4</h3><p>รถไฟฟ้าดีไซน์สปอร์ต คล่องตัว สบายทุกเส้นทาง</p></div></article>
+        <article class="vehicle"><img class="maxus" src="maxus9.png" alt="MAXUS9 รถตู้พรีเมียม"><div class="copy"><h3>MAXUS9</h3><p>รถตู้พรีเมียม ห้องโดยสารกว้างขวาง เดินทางสบายทั้งกลุ่ม</p></div></article>
+      </div>
+    </section>
+    <section class="promos" id="promotions" hidden aria-labelledby="promo-heading">
+      <p class="kicker">SPECIAL OFFERS</p><h2 id="promo-heading">โปรโมชั่นล่าสุด</h2>
+      <p>ดูข้อเสนอและรายละเอียดก่อนส่งคำขอจอง</p><div class="promo-grid" id="promo-grid"></div>
+    </section>
+    <section class="booking" id="booking">
+      <p class="kicker">BOOK YOUR RIDE</p><h2>ขอจองรถ</h2>
+      <p>กรอกแบบฟอร์มออนไลน์เพื่อส่งคำขอจอง เราจะตรวจสอบคิวและติดต่อกลับเพื่อยืนยันราคาและการจอง</p>
+      <a class="button" href="https://forms.gle/M8fA7b6H1mK5MNNN6" target="_blank" rel="noopener noreferrer">เปิดแบบฟอร์มจองรถ ↗</a>
     </section>
   </main>
-  <section class="promos" id="promotions" hidden aria-labelledby="promo-heading">
-    <span class="eyebrow">PPH Transports</span><h2 id="promo-heading">โปรโมชั่นล่าสุด</h2>
-    <p class="hint">ดูข้อเสนอและรายละเอียดก่อนส่งคำขอจอง</p><div class="promo-grid" id="promo-grid"></div>
-  </section>
-  <footer>กรุณารอผู้ให้บริการติดต่อกลับเพื่อยืนยันราคาและคิวรถก่อนเดินทาง</footer>
+  <footer>PPH Transports • กรุณารอการยืนยันคิวรถก่อนเดินทาง</footer>
   <script src="promotions.js"></script>
 </body>
 </html>
-
