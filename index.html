@@ -22,15 +22,22 @@
     .fleet,.promos,.booking{border-top:1px solid var(--line);padding:32px 0 40px}.kicker{color:var(--gold);font:13px Arial,sans-serif;letter-spacing:3px;margin:0 0 7px}h2{font-size:clamp(26px,3vw,40px);line-height:1.3;margin:0 0 20px}
     .fleet-grid,.promo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.vehicle,.promo-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
     .vehicle img{display:block;width:100%;aspect-ratio:2.35;object-fit:cover}.vehicle img.maxus{object-position:50% 68%}.vehicle .copy,.promo-card{padding:20px 24px}.vehicle h3,.promo-card h3{font:30px Georgia,serif;color:var(--gold);margin:0 0 6px}.vehicle p,.promo-card p{color:var(--muted);margin:0}.booking p,.promos>p{color:var(--muted)}
+    .destinations,.contact{border-top:1px solid var(--line);padding:32px 0 40px}
+    .destination-grid,.contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .destination,.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+    .destination h3,.contact-card h3{color:var(--gold);margin:0 0 8px;font-size:21px}.destination p,.contact-card p{color:var(--muted);margin:0}
+    .destination a,.contact-card a{display:inline-block;color:var(--gold);margin-top:12px;font-weight:700;text-underline-offset:4px}
+    .contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--muted);font-size:14px}
     @media(max-width:800px){.wrap{width:calc(100% - 36px)}.bar{min-height:72px}nav a:not(.button){display:none}nav{gap:0}.brand img{width:46px;height:46px}.brand strong{font-size:20px}.brand small{font-size:9px}.button{padding:10px 14px}.hero{grid-template-columns:1fr;gap:22px;padding:24px 0 30px}.hero-photo{aspect-ratio:1.56}.fleet-grid,.promo-grid{grid-template-columns:1fr}.vehicle img{aspect-ratio:1.8}}
+    @media(max-width:800px){.destination-grid,.contact-grid{grid-template-columns:1fr}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
   <header id="home"><div class="wrap bar">
     <a class="brand" href="#home"><img src="pph-logo.png" alt="โลโก้ PPH"><span><strong>PPH</strong><small>TRANSPORTS</small></span></a>
-    <nav aria-label="เมนูหลัก"><a href="#home">หน้าหลัก</a><a href="#fleet">บริการ</a><a href="#promotions">โปรโมชั่น</a><a class="button" href="#booking">จองรถรับส่ง</a></nav>
+    <nav aria-label="เมนูหลัก"><a href="#home">หน้าหลัก</a><a href="#fleet">บริการ</a><a href="#destinations">ท่องเที่ยว</a><a href="#contact">ติดต่อ</a><a class="button" href="#booking">จองรถรับส่ง</a></nav>
   </div></header>
   <main class="wrap">
     <section class="hero">
@@ -42,6 +49,14 @@
         <div class="actions"><a class="button" href="#booking">ขอจองรถ →</a><a class="button outline" href="#fleet">ดูรถของเรา</a></div>
       </div>
       <figure class="hero-photo"><img src="maxus9.png" alt="MAXUS9 ที่สนามบินสุวรรณภูมิ"></figure>
+    </section>
+    <section class="destinations" id="destinations">
+      <p class="kicker">TRAVEL DESTINATIONS</p><h2>แนะนำแหล่งท่องเที่ยว</h2>
+      <div class="destination-grid">
+        <article class="destination"><h3>กรุงเทพฯ</h3><p>เที่ยววัดพระแก้ว พระบรมมหาราชวัง และย่านเมืองเก่า</p><a href="#booking">ขอจองรถ →</a></article>
+        <article class="destination"><h3>พัทยา</h3><p>พักผ่อนริมทะเล เดินเล่นริมชายหาด และเที่ยวจุดชมวิวเมือง</p><a href="#booking">ขอจองรถ →</a></article>
+        <article class="destination"><h3>บางแสน</h3><p>แวะเที่ยวชายหาดบางแสนและคาเฟ่ริมทะเลในชลบุรี</p><a href="#booking">ขอจองรถ →</a></article>
+      </div>
     </section>
     <section class="fleet" id="fleet">
       <p class="kicker">OUR FLEET</p><h2>เลือกรถที่เหมาะกับคุณ</h2>
@@ -58,6 +73,13 @@
       <p class="kicker">BOOK YOUR RIDE</p><h2>ขอจองรถ</h2>
       <p>กรอกแบบฟอร์มออนไลน์เพื่อส่งคำขอจอง เราจะตรวจสอบคิวและติดต่อกลับเพื่อยืนยันราคาและการจอง</p>
       <a class="button" href="https://forms.gle/M8fA7b6H1mK5MNNN6" target="_blank" rel="noopener noreferrer">เปิดแบบฟอร์มจองรถ ↗</a>
+    </section>
+    <section class="contact" id="contact">
+      <p class="kicker">CONTACT US</p><h2>ติดต่อ PPH Transports</h2>
+      <div class="contact-grid">
+        <article class="contact-card"><h3>โทรสอบถามและจองรถ</h3><p>เลือกเบอร์ที่สะดวกเพื่อติดต่อทีมงาน</p><a href="tel:0929456919">092-9456919</a><br><a href="tel:0963910259">096-3910259</a></article>
+        <article class="contact-card"><h3>จองผ่านแบบฟอร์ม</h3><p>ส่งรายละเอียดการเดินทางให้ทีมงานตรวจสอบคิวรถ</p><a href="#booking">ไปที่หน้าจองรถ →</a></article>
+      </div>
     </section>
   </main>
   <footer>PPH Transports • กรุณารอการยืนยันคิวรถก่อนเดินทาง</footer>
