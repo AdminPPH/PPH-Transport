@@ -640,5 +640,5 @@ window.PPH_CONTENT = {
       "kind": "line"
     }
   ],
-  "footer": "PPH Transports • เราพร้อมดูแลคุณในเรื่องรับส่ง\nPPH Transports • We’re here to take care of your transport needs."
+  "footer": "PPH Transports • กรุณารอการยืนยันคิวรถก่อนเดินทาง"
 };
