@@ -1,5 +1,8 @@
 (()=>{
  const words={
+ 'เที่ยวระยอง':['Explore Rayong','游览罗勇'],'เที่ยวพระนครศรีอยุธยา':['Explore Ayutthaya','游览大城'],
+ 'ค้นหาสถานที่':['Search places','搜索景点'],'ไม่พบสถานที่':['No places found','未找到地点'],
+ 'ข้อมูลสถานที่ ↗':['Place information ↗','地点信息 ↗'],'ยังไม่มีภาพ':['Photo unavailable','暂无图片'],
  'หน้าหลัก':['Home','首页'],'บริการ':['Services','服务'],'รถของเรา':['Our fleet','车队'],'โปรโมชั่น':['Offers','优惠'],'ท่องเที่ยว':['Destinations','旅游景点'],'จองรถ':['Book a ride','预约用车'],'ติดต่อ':['Contact','联系我们'],
  'ทุกการเดินทาง':['Every journey','每一段旅程'],'เหนือระดับ':['Elevated','尊享非凡'],'รถรับส่งสนามบินและบริการเหมาวัน เลือก MG4 หรือ MAXUS9 ได้ตามต้องการ':['Airport transfers and private day hire. Choose MG4 or MAXUS9.','提供机场接送和包车服务，可选择 MG4 或 MAXUS9。'],
  'บริการของเรา':['Our services','我们的服务'],'รถรับส่งสนามบินและบริการเหมาวัน':['Airport transfers and private day hire','机场接送和包车服务'],'เลือกรถที่เหมาะกับคุณ':['Choose your vehicle','选择适合您的车型'],

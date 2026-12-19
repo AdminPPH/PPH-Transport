@@ -13,3 +13,8 @@ html[data-theme=dark] .card,html[data-theme=dark] .promo-card,html[data-theme=da
 .language-dialog{width:min(440px,calc(100% - 32px));border:1px solid var(--line);border-radius:18px;padding:26px;background:var(--panel);color:var(--light);box-shadow:0 18px 60px #18333e40}
 .language-dialog::backdrop{background:#122c3799}.language-dialog h2{font-size:22px;line-height:1.5;margin:0 0 18px}.language-choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .language-choices button,.language-close{cursor:pointer;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--gold);padding:10px;font:600 16px system-ui}.language-choices button:hover{border-color:var(--gold)}.language-close{display:block;margin:16px auto 0;border:0;font-size:13px}
+.place-search{display:block;width:min(100%,520px);margin:18px 0 24px;padding:12px 16px;border:1px solid #a8cbd0;border-radius:10px;background:var(--panel,#fff);color:inherit;font:inherit}
+.place-placeholder{aspect-ratio:1.8;display:grid;place-items:center;background:linear-gradient(135deg,#d6eef0,#ffe8b9);color:#245765;font-weight:700;letter-spacing:.12em}
+.place-info{display:block;margin-top:8px}.place-pager{align-items:center;margin-top:24px}.place-pager button:disabled{opacity:.45;cursor:default}
+
+.card .place-sprite{aspect-ratio:1.6;background-repeat:no-repeat}
