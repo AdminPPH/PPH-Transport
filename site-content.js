@@ -182,18 +182,6 @@ window.PPH_CONTENT = {
   "places": [
     {
       "region": "กรุงเทพฯ",
-      "name": "วัดอรุณราชวราราม",
-      "description": "ชมพระปรางค์ริมแม่น้ำเจ้าพระยา",
-      "image": "place-00.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
-      "author": "Mastertongapollo",
-      "license": "CC BY-SA 4.0",
-      "id": 0,
-      "featured": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
       "name": "พระบรมมหาราชวัง",
       "description": "ชมสถาปัตยกรรมและพระราชวังในย่านเก่า",
       "image": "place-01.jpg",
@@ -202,67 +190,23 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 4.0",
       "id": 1,
       "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
     },
     {
       "region": "กรุงเทพฯ",
-      "name": "วัดโพธิ์",
-      "description": "ชมพระพุทธไสยาสน์และศิลปะไทย",
-      "image": "place-02.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg",
+      "name": "วัดอรุณราชวราราม",
+      "description": "ชมพระปรางค์ริมแม่น้ำเจ้าพระยา",
+      "image": "place-00.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
       "author": "Mastertongapollo",
       "license": "CC BY-SA 4.0",
-      "id": 2,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดพระแก้ว",
-      "description": "ชมวัดสำคัญในเขตพระบรมมหาราชวัง",
-      "image": "place-03.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat_Phra_Kaew_by_Ninara_TSP_edit_crop.jpg",
-      "author": "Original image: Ninara from Helsinki, Finland. Edit: TSP",
-      "license": "CC BY 4.0",
-      "id": 3,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสระเกศ",
-      "description": "ขึ้นภูเขาทองชมวิวเมืองเก่า",
-      "image": "place-04.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A8-2.jpg",
-      "author": "BerryJ",
-      "license": "CC BY-SA 4.0",
-      "id": 4,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสุทัศนเทพวราราม",
-      "description": "ชมพระวิหารและจิตรกรรมไทย",
-      "image": "place-05.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282019%29_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B8%E0%B8%97%E0%B8%B1%E0%B8%A8%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_4.jpg",
-      "author": "PEAK99",
-      "license": "CC BY-SA 4.0",
-      "id": 5,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดไตรมิตร",
-      "description": "ชมพระพุทธรูปทองคำย่านเยาวราช",
-      "image": "place-06.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:0005387_-_Wat_Traimitr_Withayaram_003.jpg",
-      "author": "Preecha.MJ",
-      "license": "CC BY-SA 4.0",
-      "id": 6,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "id": 0,
+      "featured": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "temple",
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime"
     },
     {
       "region": "กรุงเทพฯ",
@@ -274,7 +218,57 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 4.0",
       "id": 7,
       "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "id": 20076,
+      "region": "กรุงเทพฯ",
+      "name": "Karim Roti Mataba",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Karim Roti Mataba",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Karim Roti Mataba",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20054,
+      "region": "กรุงเทพฯ",
+      "name": "Roots at theCOMMONS",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Roots at theCOMMONS",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Roots at theCOMMONS",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "กรุงเทพฯ",
@@ -286,7 +280,23 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 3.0",
       "id": 8,
       "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดโพธิ์",
+      "description": "ชมพระพุทธไสยาสน์และศิลปะไทย",
+      "image": "place-02.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg",
+      "author": "Mastertongapollo",
+      "license": "CC BY-SA 4.0",
+      "id": 2,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "temple",
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime"
     },
     {
       "region": "กรุงเทพฯ",
@@ -298,7 +308,57 @@ window.PPH_CONTENT = {
       "license": "CC BY 4.0",
       "id": 9,
       "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "id": 20077,
+      "region": "กรุงเทพฯ",
+      "name": "A’ishah Rosdee",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "A’ishah Rosdee",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "A’ishah Rosdee",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20055,
+      "region": "กรุงเทพฯ",
+      "name": "KAIZEN Coffee",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "KAIZEN Coffee",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "KAIZEN Coffee",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "กรุงเทพฯ",
@@ -310,2080 +370,9 @@ window.PPH_CONTENT = {
       "license": "CC BY 4.0",
       "id": 10,
       "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "หอศิลปวัฒนธรรมแห่งกรุงเทพมหานคร",
-      "description": "ชมงานศิลปะร่วมสมัยใจกลางเมือง",
-      "image": "place-11.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:BKK_Art_and_Culture_Centre_%28II%29.jpg",
-      "author": "This Photo was taken by Supanut Arunoprayote .",
-      "license": "CC BY 4.0",
-      "id": 11,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "สวนลุมพินี",
-      "description": "พักผ่อนและเดินเล่นในสวนกลางเมือง",
-      "image": "place-12.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Lumphini_Park_at_night%2C_Bangkok%2C_Thailand.jpg",
-      "author": "Vyacheslav Argenberg",
-      "license": "CC BY 4.0",
-      "id": 12,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "สวนเบญจกิติ",
-      "description": "เดินชมสวนและวิวเส้นขอบฟ้า",
-      "image": "place-13.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_Benjakiti_Park_2.jpg",
-      "author": "Mr.Peerapong Prasutr",
-      "license": "CC BY-SA 4.0",
-      "id": 13,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "ตลาดนัดจตุจักร",
-      "description": "เลือกซื้อของและเดินชมตลาดสุดสัปดาห์",
-      "image": "place-14.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_-_Jatujak_Market_02.JPG",
-      "author": "Azreey",
-      "license": "CC BY-SA 3.0",
-      "id": 14,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "เอเชียทีค",
-      "description": "เดินเล่นและรับประทานอาหารริมแม่น้ำ",
-      "image": "place-15.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Asiatique_%28II%29.jpg",
-      "author": "This Photo was taken by Supanut Arunoprayote .",
-      "license": "CC BY 4.0",
-      "id": 15,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "ไอคอนสยาม",
-      "description": "ช้อปปิงและชมวิวริมเจ้าพระยา",
-      "image": "place-16.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Magnolias_Waterfront_Residences_Iconsiam.jpg",
-      "author": "This Photo was taken by Supanut Arunoprayote .",
-      "license": "CC BY-SA 4.0",
-      "id": 16,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "คิง เพาเวอร์ มหานคร",
-      "description": "ชมวิวกรุงเทพฯ จากอาคารสูง",
-      "image": "place-17.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_-_King_Power_Mahanakhon_%E0%B8%84%E0%B8%B4%E0%B8%87_%E0%B9%80%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C_%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_2021_May.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY-SA 4.0",
-      "id": 17,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "เยาวราช",
-      "description": "เดินชิมอาหารและชมบรรยากาศไชน่าทาวน์",
-      "image": "place-18.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282022%29_%E0%B8%95%E0%B8%B6%E0%B8%81%E0%B9%81%E0%B8%96%E0%B8%A7%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%284%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "id": 18,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "ตลาดน้อย",
-      "description": "เดินชมชุมชนเก่าและงานศิลปะริมถนน",
-      "image": "place-19.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Rong_Kuak_Shrine_Talat_Noi_%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B7%E0%B8%AD%E0%B8%81_%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2_2021_June.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY-SA 4.0",
-      "id": 19,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "อนุสาวรีย์ประชาธิปไตย",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:010-Democracy%20Monument.jpg",
-      "author": "Nawit science",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1186076",
-      "_i18n": {
-        "en": {
-          "name": "Democracy Monument",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "民主紀念碑",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10020,
-      "sprite": {
-        "y": 0,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดยานนาวา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Yannawa%20-%20001%20Concrete%20Chinese%20Junk%20%2812130458466%29.jpg",
-      "author": "Photo Dharma from Penang, Malaysia",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1111480",
-      "_i18n": {
-        "en": {
-          "name": "Wat Yan Nawa",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "龍船寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10021,
-      "sprite": {
-        "y": 0,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดหงส์รัตนารามราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%87%E0%B8%AA%E0%B9%8C%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%285%29.JPG",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020879",
-      "_i18n": {
-        "en": {
-          "name": "Wat Hong Rattanaram Ratchaworawihan",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "洪寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10022,
-      "sprite": {
-        "y": 0,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบรมนิวาสราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Boromniwat%202.jpg",
-      "author": "Kanpicha.K",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004190",
-      "_i18n": {
-        "en": {
-          "name": "Wat Borommaniwat",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "博伦尼瓦寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10023,
-      "sprite": {
-        "y": 0,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดปทุมคงคาราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Stupas%20at%20Wat%20Pathumkongka%20%286491913971%29.jpg",
-      "author": "McKay Savage from London, UK",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004200",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pathum Khongkha Ratchaworawihan",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "越三聘",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10024,
-      "sprite": {
-        "y": 0,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบึงทองหลาง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q14339757",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bueng Thonglang",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "布安通郎庙 泰国曼谷",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10025
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดราชบุรณราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bkkwrajburana0409a.jpg",
-      "author": "Heinrich Damm ( User:Hdamm , Hdamm at de.wikipedia.org )",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q179974",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ratchaburana",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "拉差布拉那寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10026,
-      "sprite": {
-        "y": 0,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดหัวลำโพง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20hua%20lamphong.jpg",
-      "author": "Boing! said Zebedee",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q649644",
-      "_i18n": {
-        "en": {
-          "name": "Wat Hua Lamphong",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "华喃峰寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10027,
-      "sprite": {
-        "y": 0,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดเอี่ยมวรนุช",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%AD%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%99%E0%B8%B8%E0%B8%8A%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%2817%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q99440237",
-      "_i18n": {
-        "en": {
-          "name": "Wat Iam Woranut",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "仰沃拉奴寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10028,
-      "sprite": {
-        "y": 0,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสีสุก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Si%20Suk%2C%20Bangkok%2002.jpg",
-      "author": "Dharmadana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q99413939",
-      "_i18n": {
-        "en": {
-          "name": "Wat Si Suk",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "西苏寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10029,
-      "sprite": {
-        "y": 1,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดราชวรินทร์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C.jpg",
-      "author": "Dharmadana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q97613850",
-      "_i18n": {
-        "en": {
-          "name": "Wat Rat Warin",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "拉差瓦林寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10030,
-      "sprite": {
-        "y": 1,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบางขุนเทียนนอก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%99%E0%B8%AD%E0%B8%81%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%2823%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q55648758",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Khun Thian Nok",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "曼坤天诺寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10031,
-      "sprite": {
-        "y": 1,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดใหม่อมตรส",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%A3%E0%B8%AA%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%287%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q97823893",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mai Amatarot",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "麦阿玛塔拉寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10032,
-      "sprite": {
-        "y": 1,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดใหญ่ศรีสุพรรณ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%93%2002.jpg",
-      "author": "Dharmadana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q99149103",
-      "_i18n": {
-        "en": {
-          "name": "Wat Yai Si Suphan",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "亚斯里素攀寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10033,
-      "sprite": {
-        "y": 1,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดมหรรณพารามวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1202.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q48729769",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mahannapharam",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "玛汉那帕兰寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10034,
-      "sprite": {
-        "y": 1,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบางน้ำชน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%8A%E0%B8%99%202%20%281%29.jpg",
-      "author": "Dharmadana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q98966434",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Nam Chon",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "邦南春寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10035,
-      "sprite": {
-        "y": 1,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสังเวชวิศยารามวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282019%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%8A%E0%B8%A7%E0%B8%B4%E0%B8%A8%E0%B8%A2%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q98834451",
-      "_i18n": {
-        "en": {
-          "name": "Wat Sangwet Witsayaram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "桑维寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10036,
-      "sprite": {
-        "y": 1,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสุทธาวาส",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5.jpg",
-      "author": "Dharmadana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q98787266",
-      "_i18n": {
-        "en": {
-          "name": "Wat Sutthawat",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "素他瓦寺 (吞武里县)",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10037,
-      "sprite": {
-        "y": 2,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบางไส้ไก่",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282019%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%AA%E0%B9%89%E0%B9%84%E0%B8%81%E0%B9%88%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q98601351",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Saikai",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "老挝寺庙",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10038,
-      "sprite": {
-        "y": 2,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสัมพันธวงศารามวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Devout%20worshiper%20at%20Wat%20Samphanthawong%20%286491919477%29.jpg",
-      "author": "McKay Savage from London, UK",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004413",
-      "_i18n": {
-        "en": {
-          "name": "Wat Samphanthawongsaram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "三攀他旺沙兰寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10039,
-      "sprite": {
-        "y": 2,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "พระราชวังบวรสถานมงคล",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282020%29%20%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%281%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16138299",
-      "_i18n": {
-        "en": {
-          "name": "Phra Ratchawang Bowon Sathan Mongkhon",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "前宮",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10040,
-      "sprite": {
-        "y": 2,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดเปาโรหิตย์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%9B%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B8%AB%E0%B8%B4%E0%B8%95%E0%B8%A2%E0%B9%8C%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%94%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%282%29.JPG",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q17040995",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pao Rohit",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "越包羅郁佛寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10041,
-      "sprite": {
-        "y": 2,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสมณานัมบริหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282024%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A1%E0%B8%93%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B8%A1%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%94%E0%B8%B8%E0%B8%AA%E0%B8%B4%E0%B8%95%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%2819%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004379",
-      "_i18n": {
-        "en": {
-          "name": "Wat Samananam Borihan",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "禛囯景福寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10042,
-      "sprite": {
-        "y": 2,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดหนังราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%281%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004396",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nang Ratchaworawihan",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "囊寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10043,
-      "sprite": {
-        "y": 2,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบวรสถานสุทธาวาส",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%A7%E0%B8%A3%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA.jpg",
-      "author": "Mastertongapollo",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004311",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bowon Sathan Suthawat",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "博温沙坦苏塔瓦寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10044,
-      "sprite": {
-        "y": 2,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดประยุรวงศาวาสวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Prayurawongsawat%20in%20Bangkok%20%282026%29%2003.jpg",
-      "author": "Medelam",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004329",
-      "_i18n": {
-        "en": {
-          "name": "Wat Prayurawongsawat Worawihan",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "帕荣寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10045,
-      "sprite": {
-        "y": 3,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "สวนสราญรมย์",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9E%E0%B8%B8%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%AB%E0%B8%B0%20%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AA%E0%B8%A3%E0%B8%B2%E0%B8%8D%E0%B8%A3%E0%B8%A1%E0%B8%A2%E0%B9%8C%20Bronze%20Fountain%20of%20Saransom%20Park.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16304388",
-      "_i18n": {
-        "en": {
-          "name": "Saranrom Park",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "沙兰龙公园",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10046,
-      "sprite": {
-        "y": 3,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบางขุนเทียนใน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B9%83%E0%B8%99%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%286%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q66363685",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Khun Thian Nai",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "曼坤天奈寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10047,
-      "sprite": {
-        "y": 3,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดมหาบุศย์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%9A%E0%B8%B8%E0%B8%A8%E0%B8%A2%E0%B9%8C%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%286%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q66385373",
-      "_i18n": {
-        "en": {
-          "name": "Wat Maha But",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "鬼妻庙",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10048,
-      "sprite": {
-        "y": 3,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบางขุนเทียนกลาง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%286%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q66363694",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Khun Thian Klang",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "曼坤天克朗寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10049,
-      "sprite": {
-        "y": 3,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดปรก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%81%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%A3%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q66424695",
-      "_i18n": {
-        "en": {
-          "name": "Wat Prok",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "普罗寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10050,
-      "sprite": {
-        "y": 3,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดดาวคนอง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%84%E0%B8%B0%E0%B8%99%E0%B8%AD%E0%B8%87%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q66311266",
-      "_i18n": {
-        "en": {
-          "name": "Wat Dao Khanong",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "劳卡隆寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10051,
-      "sprite": {
-        "y": 3,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบุคคโล",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Bukkalo%20Bangkok%20Thailand.jpg",
-      "author": "Preecha.MJ",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q66310941",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bukkhalo",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "布卡罗寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10052,
-      "sprite": {
-        "y": 3,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดชัยพฤกษมาลาราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%B1%E0%B8%A2%E0%B8%9E%E0%B8%A4%E0%B8%81%E0%B8%A9%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%95%E0%B8%A5%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B1%E0%B8%99%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%2810%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q66310516",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chaiyaphrueksamala",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "柴亚普鲁玛拉寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10053,
-      "sprite": {
-        "y": 4,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบุปผาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B8%E0%B8%9B%E0%B8%9C%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q66310945",
-      "_i18n": {
-        "en": {
-          "name": "Wat Buppharam",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "布帕兰寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10054,
-      "sprite": {
-        "y": 4,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดเวฬุราชิณ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%A7%E0%B8%AC%E0%B8%B8%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%93%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%287%29.JPG",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q44114509",
-      "_i18n": {
-        "en": {
-          "name": "Wat Welu Rachin",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "韦鲁拉钦寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10055,
-      "sprite": {
-        "y": 4,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดอินทารามวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%287%29.JPG",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q42815397",
-      "_i18n": {
-        "en": {
-          "name": "Wat Intharam Worawihan",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "因塔兰寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10056,
-      "sprite": {
-        "y": 4,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบุรณศิริมาตยาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%93%E0%B8%A8%E0%B8%B4%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A2%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1198.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020720",
-      "_i18n": {
-        "en": {
-          "name": "Wat Buranasiri Mattayaram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "布拉纳西里马塔亚兰寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10057,
-      "sprite": {
-        "y": 4,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสามพระยา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Sam%20Phraya%2020190215%20120859.jpg",
-      "author": "Disthan",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020864",
-      "_i18n": {
-        "en": {
-          "name": "Wat Sam Phraya",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "三王寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10058,
-      "sprite": {
-        "y": 4,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดมกุฏกษัตริยารามราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%81%E0%B8%B8%E0%B8%8F%E0%B8%81%E0%B8%A9%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1183.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020782",
-      "_i18n": {
-        "en": {
-          "name": "Wat Makut",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "瑪庫卡薩特里亞拉姆拉查沃拉維漢寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10059,
-      "sprite": {
-        "y": 4,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดโพธิทอง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B8%97%E0%B8%AD%E0%B8%87.jpg",
-      "author": "Dharmadana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q100234755",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pho Thong",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "菩提通寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10060,
-      "sprite": {
-        "y": 4,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดปากน้ำ ภาษีเจริญ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q4921712",
-      "_i18n": {
-        "en": {
-          "name": "Wat Paknam Phasi Charoen",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "河口寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10061
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "อนุสาวรีย์ชัยสมรภูมิ",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:VictoryMonumentBKK.JPG",
-      "author": "KungDekZa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2063737",
-      "_i18n": {
-        "en": {
-          "name": "Victory Monument",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "勝利紀念碑",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10062,
-      "sprite": {
-        "y": 5,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "สวนหลวง ร.9",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Rajamangala%20hall%2C%20Rama%209%20Park%20%28cropped%29.jpg",
-      "author": "Supanut Arunoprayote",
-      "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1795947",
-      "_i18n": {
-        "en": {
-          "name": "Suan Luang Rama IX",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "九世皇御苑",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10063,
-      "sprite": {
-        "y": 5,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดราชโอรสารามราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:NV%201035-02-0011.JPG",
-      "author": "Narongchaiv",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1519293",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ratcha-orasaram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "王子寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10064,
-      "sprite": {
-        "y": 5,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดชัยชนะสงคราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Park%20%27n%27%20Pray.%20%289725073169%29.jpg",
-      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020660",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chai Chana Songkhram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "柴查纳颂堪寺 (三攀他旺县)",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10065,
-      "sprite": {
-        "y": 5,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "สวนจตุจักร",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1936390",
-      "_i18n": {
-        "en": {
-          "name": "Chatuchak Park",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "乍都節公園",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10066
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสวนพลู",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Suan%20Phlu%20Bangkok%202017-11%20MB.jpg",
-      "author": "Marc Baronnet",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q10921869",
-      "_i18n": {
-        "en": {
-          "name": "Wat Suan Phlu",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "哇萱蒲寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10067,
-      "sprite": {
-        "y": 5,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดคอนเซ็ปชัญ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Conception%20Church%2C%20Bangkok.jpg",
-      "author": "Supanut Arunoprayote",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q6004353",
-      "_i18n": {
-        "en": {
-          "name": "Immaculate Conception Church",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "圣母无染原罪堂 (曼谷)",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10068,
-      "sprite": {
-        "y": 5,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดอินทรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1545430",
-      "_i18n": {
-        "en": {
-          "name": "Wat Intharawihan",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "瓦音寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10069
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบพิตรพิมุขวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282022%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%9E%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%9E%E0%B8%B4%E0%B8%A1%E0%B8%B8%E0%B8%82%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%286%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q19845334",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bophit Phimuk",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "博披披穆寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10070,
-      "sprite": {
-        "y": 5,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดโพธินิมิตรสถิตมหาสีมาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%AA%E0%B8%B5%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%20Wat%20Phonimit%20Sathitmahaseemaram%20%283%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q24661990",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pho Nimit Sathit Mahasimaram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "菩提尼密寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10071,
-      "sprite": {
-        "y": 5,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "พิพิธภัณฑ์ธนาคารแห่งประเทศไทย",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bank%20of%20Thailand%20Museum%20%282019%29%2009.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q4856189",
-      "_i18n": {
-        "en": {
-          "name": "Bank of Thailand Museum",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "泰国银行博物馆",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10072,
-      "sprite": {
-        "y": 0,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดกันมาตุยาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A2%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020635",
-      "_i18n": {
-        "en": {
-          "name": "Wat Kanmatuyaram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "聖玫瑰堂",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10073,
-      "sprite": {
-        "y": 0,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "พิพิธภัณฑ์บ้านจิม ทอมป์สัน",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2916351",
-      "_i18n": {
-        "en": {
-          "name": "Jim Thompson House",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "湯普生博物館",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10074
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดบำเพ็ญจีนพรต",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B3%E0%B9%80%E0%B8%9E%E0%B9%87%E0%B8%8D%E0%B8%88%E0%B8%B5%E0%B8%99%E0%B8%9E%E0%B8%A3%E0%B8%95%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%283%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020715",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bamphen Chin Prot",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "永福寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10075,
-      "sprite": {
-        "y": 0,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดกัลยาณมิตรวรมหาวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282022%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B1%E0%B8%A5%E0%B8%A2%E0%B8%B2%E0%B8%93%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%286%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q4919979",
-      "_i18n": {
-        "en": {
-          "name": "Wat Kanlayanamit",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "甘拉耶納密佛寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10076,
-      "sprite": {
-        "y": 0,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดดอนเมือง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%203.jpg",
-      "author": "Dharmadana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q90916186",
-      "_i18n": {
-        "en": {
-          "name": "Wat Don Mueang",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "廊曼寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10077,
-      "sprite": {
-        "y": 0,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดกุศลสมาคร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B8%E0%B8%A8%E0%B8%A5%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%84%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%2810%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q19404823",
-      "_i18n": {
-        "en": {
-          "name": "Wat Kuson Samakhon",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "普福寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10078,
-      "sprite": {
-        "y": 0,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดปทุมวนารามราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:0059%20-%20Wat%20Pathum%20Wanaram.jpg",
-      "author": "Sven.petersen",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2005446",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pathum Wanaram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "巴吞哇那南寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10079,
-      "sprite": {
-        "y": 0,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดแม่พระลูกประคำ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Karawah%20%28cropped%29.jpg",
-      "author": "Supanut Arunoprayote",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q18658070",
-      "_i18n": {
-        "en": {
-          "name": "Holy Rosary Church",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "聖玫瑰堂",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10080,
-      "sprite": {
-        "y": 0,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสุวรรณ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B8%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%93%20%E0%B9%80%E0%B8%AB%E0%B9%87%E0%B8%99%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B8%B5%E0%B8%97%E0%B8%AD%E0%B8%87.jpg",
-      "author": "Dharmadana",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q10921868",
-      "_i18n": {
-        "en": {
-          "name": "Wat Suwan",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "哇素溫寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10081,
-      "sprite": {
-        "y": 1,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดพระมหาไถ่",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B9%84%E0%B8%96%E0%B9%88%20April2021%20Holy%20Redeemer%20Church%20Bangkok%2005.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q22666742",
-      "_i18n": {
-        "en": {
-          "name": "Holy Redeemer Church",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "天主教赎世主堂",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10082,
-      "sprite": {
-        "y": 1,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดชนะสงครามราชวรมหาวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%99%E0%B8%B0%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1696366",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chana Songkhram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "差那颂堪寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10083,
-      "sprite": {
-        "y": 1,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดโพธิ์แมนคุณาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%9E%E0%B8%98%E0%B8%B4%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B8%B2%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%2812%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q10298484",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pho Maen Khunaram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "敕賜普門報恩寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10084,
-      "sprite": {
-        "y": 1,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "พระราชวังเดิม",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282023%29%20%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%283%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q3890749",
-      "_i18n": {
-        "en": {
-          "name": "Phra Racha Wang Derm",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "鄭王宮",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10085,
-      "sprite": {
-        "y": 1,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดราชบพิธสถิตมหาสีมารามราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bangkok-%20Wat%20Ratcha%20Bophit%20from%20a%20third%20floor%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%82%E0%B8%9A%E0%B8%9E%E0%B8%B4%E0%B8%98%20%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%AA%E0%B8%B9%E0%B8%87%20%282025%29%20-%20img%2004.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1513232",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ratchabophit",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "拉嘉寶碧寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10086,
-      "sprite": {
-        "y": 1,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "พิพิธภัณฑ์พระบาทสมเด็จพระปกเกล้าเจ้าอยู่หัว",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q6411961",
-      "_i18n": {
-        "en": {
-          "name": "King Prajadhipok Museum",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "巴差提朴国王博物馆",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10087
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดราชนัดดารามวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282019%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%282%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1554856",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ratchanatdaram",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "叻查那達蘭寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10088,
-      "sprite": {
-        "y": 1,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
     },
     {
       "region": "กรุงเทพฯ",
@@ -2395,7 +384,7 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1045876",
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
       "_i18n": {
         "en": {
           "name": "Wat Phra Kaew",
@@ -2412,127 +401,480 @@ window.PPH_CONTENT = {
         "x": 7,
         "cols": 8,
         "rows": 6
-      }
+      },
+      "kind": "temple"
     },
     {
       "region": "กรุงเทพฯ",
-      "name": "วัดพระเชตุพนวิมลมังคลารามราชวรมหาวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Altar%20at%20Wat%20Pho.jpg",
-      "author": "Muhammad Fridho Damora Harahap",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "หอศิลปวัฒนธรรมแห่งกรุงเทพมหานคร",
+      "description": "ชมงานศิลปะร่วมสมัยใจกลางเมือง",
+      "image": "place-11.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:BKK_Art_and_Culture_Centre_%28II%29.jpg",
+      "author": "This Photo was taken by Supanut Arunoprayote .",
+      "license": "CC BY 4.0",
+      "id": 11,
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1059910",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "id": 20078,
+      "region": "กรุงเทพฯ",
+      "name": "Aksorn",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
       "_i18n": {
         "en": {
-          "name": "Wat Pho",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+          "name": "Aksorn",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "卧佛寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "Aksorn",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 10090,
-      "sprite": {
-        "y": 2,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
+      }
+    },
+    {
+      "id": 20056,
+      "region": "กรุงเทพฯ",
+      "name": "hands and heart coffee roasters",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "hands and heart coffee roasters",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "hands and heart coffee roasters",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
       }
     },
     {
       "region": "กรุงเทพฯ",
-      "name": "วัดสุวรรณารามราชวรวิหาร",
+      "name": "สวนลุมพินี",
+      "description": "พักผ่อนและเดินเล่นในสวนกลางเมือง",
+      "image": "place-12.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lumphini_Park_at_night%2C_Bangkok%2C_Thailand.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "id": 12,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดสระเกศ",
+      "description": "ขึ้นภูเขาทองชมวิวเมืองเก่า",
+      "image": "place-04.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A8-2.jpg",
+      "author": "BerryJ",
+      "license": "CC BY-SA 4.0",
+      "id": 4,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "temple",
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "สวนเบญจกิติ",
+      "description": "เดินชมสวนและวิวเส้นขอบฟ้า",
+      "image": "place-13.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_Benjakiti_Park_2.jpg",
+      "author": "Mr.Peerapong Prasutr",
+      "license": "CC BY-SA 4.0",
+      "id": 13,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "id": 20079,
+      "region": "กรุงเทพฯ",
+      "name": "Baan Tepa",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Baan Tepa",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Baan Tepa",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20057,
+      "region": "กรุงเทพฯ",
+      "name": "Invisible Coffee Room",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Invisible Coffee Room",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Invisible Coffee Room",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "ตลาดนัดจตุจักร",
+      "description": "เลือกซื้อของและเดินชมตลาดสุดสัปดาห์",
+      "image": "place-14.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_-_Jatujak_Market_02.JPG",
+      "author": "Azreey",
+      "license": "CC BY-SA 3.0",
+      "id": 14,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดสุทัศนเทพวราราม",
+      "description": "ชมพระวิหารและจิตรกรรมไทย",
+      "image": "place-05.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%282019%29_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B8%E0%B8%97%E0%B8%B1%E0%B8%A8%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_4.jpg",
+      "author": "PEAK99",
+      "license": "CC BY-SA 4.0",
+      "id": 5,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "temple",
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "เอเชียทีค",
+      "description": "เดินเล่นและรับประทานอาหารริมแม่น้ำ",
+      "image": "place-15.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Asiatique_%28II%29.jpg",
+      "author": "This Photo was taken by Supanut Arunoprayote .",
+      "license": "CC BY 4.0",
+      "id": 15,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "id": 20080,
+      "region": "กรุงเทพฯ",
+      "name": "Blue by Alain Ducasse",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Blue by Alain Ducasse",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Blue by Alain Ducasse",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20058,
+      "region": "กรุงเทพฯ",
+      "name": "Ceresia Coffee Roasters",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Ceresia Coffee Roasters",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Ceresia Coffee Roasters",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "ไอคอนสยาม",
+      "description": "ช้อปปิงและชมวิวริมเจ้าพระยา",
+      "image": "place-16.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Magnolias_Waterfront_Residences_Iconsiam.jpg",
+      "author": "This Photo was taken by Supanut Arunoprayote .",
+      "license": "CC BY-SA 4.0",
+      "id": 16,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดไตรมิตร",
+      "description": "ชมพระพุทธรูปทองคำย่านเยาวราช",
+      "image": "place-06.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:0005387_-_Wat_Traimitr_Withayaram_003.jpg",
+      "author": "Preecha.MJ",
+      "license": "CC BY-SA 4.0",
+      "id": 6,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "temple",
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "คิง เพาเวอร์ มหานคร",
+      "description": "ชมวิวกรุงเทพฯ จากอาคารสูง",
+      "image": "place-17.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_-_King_Power_Mahanakhon_%E0%B8%84%E0%B8%B4%E0%B8%87_%E0%B9%80%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C_%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_2021_May.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY-SA 4.0",
+      "id": 17,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "id": 20081,
+      "region": "กรุงเทพฯ",
+      "name": "Chef’s Table",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Chef’s Table",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Chef’s Table",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20059,
+      "region": "กรุงเทพฯ",
+      "name": "Roast at The COMMONS",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Roast at The COMMONS",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Roast at The COMMONS",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "เยาวราช",
+      "description": "เดินชิมอาหารและชมบรรยากาศไชน่าทาวน์",
+      "image": "place-18.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%282022%29_%E0%B8%95%E0%B8%B6%E0%B8%81%E0%B9%81%E0%B8%96%E0%B8%A7%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%8A_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_%284%29.jpg",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "id": 18,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดยานนาวา",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Thonburiwatsuwannaram02a.jpg",
-      "author": "Fotograf / Photographer: Heinrich Damm ( User:Hdamm , Hdamm at de.wikipedia.org )",
+      "image": "travel-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Yannawa%20-%20001%20Concrete%20Chinese%20Junk%20%2812130458466%29.jpg",
+      "author": "Photo Dharma from Penang, Malaysia",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1416391",
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
       "_i18n": {
         "en": {
-          "name": "Wat Suwannaram",
+          "name": "Wat Yan Nawa",
           "description": "A place to explore in Bangkok. Check opening hours before visiting."
         },
         "zh": {
-          "name": "崖蘇汪納朗寺",
+          "name": "龍船寺",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 10091,
+      "id": 10021,
       "sprite": {
-        "y": 2,
+        "y": 0,
         "x": 1,
         "cols": 8,
         "rows": 6
-      }
+      },
+      "kind": "temple"
     },
     {
       "region": "กรุงเทพฯ",
-      "name": "วัดมหาธาตุยุวราชรังสฤษฎิ์ราชวรมหาวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20mahathat%20bkk%2005.jpg",
-      "author": "Heinrich Damm ( User:Hdamm , Hdamm at de.wikipedia.org )",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "name": "ตลาดน้อย",
+      "description": "เดินชมชุมชนเก่าและงานศิลปะริมถนน",
+      "image": "place-19.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rong_Kuak_Shrine_Talat_Noi_%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B7%E0%B8%AD%E0%B8%81_%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2_2021_June.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY-SA 4.0",
+      "id": 19,
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1477677",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "id": 20082,
+      "region": "กรุงเทพฯ",
+      "name": "Chim by Siam Wisdom",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
       "_i18n": {
         "en": {
-          "name": "Wat Mahathat Yuwaratrangsarit",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+          "name": "Chim by Siam Wisdom",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "玛哈塔图寺院",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "Chim by Siam Wisdom",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 10092,
-      "sprite": {
-        "y": 2,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
+      }
+    },
+    {
+      "id": 20060,
+      "region": "กรุงเทพฯ",
+      "name": "La Mesa Coffee Co.",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "La Mesa Coffee Co.",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "La Mesa Coffee Co.",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
       }
     },
     {
       "region": "กรุงเทพฯ",
-      "name": "วัดระฆังโฆสิตารามวรมหาวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%86%E0%B8%B1%E0%B8%87%E0%B9%82%E0%B8%86%E0%B8%AA%E0%B8%B4%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%2824%29.jpg",
-      "author": "กสิณธร ราชโอรส",
+      "name": "อนุสาวรีย์ประชาธิปไตย",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:010-Democracy%20Monument.jpg",
+      "author": "Nawit science",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1395072",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
       "_i18n": {
         "en": {
-          "name": "Wat Rakhang",
+          "name": "Democracy Monument",
           "description": "A place to explore in Bangkok. Check opening hours before visiting."
         },
         "zh": {
-          "name": "金钟寺",
+          "name": "民主紀念碑",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 10093,
+      "id": 10020,
       "sprite": {
-        "y": 2,
-        "x": 3,
+        "y": 0,
+        "x": 0,
         "cols": 8,
         "rows": 6
-      }
+      },
+      "kind": "landmark"
     },
     {
       "region": "กรุงเทพฯ",
-      "name": "วัดเบญจมบพิตรดุสิตวนารามราชวรวิหาร",
+      "name": "วัดปากน้ำ ภาษีเจริญ",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
@@ -2540,109 +882,101 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2165719",
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
       "_i18n": {
         "en": {
-          "name": "Wat Benchamabophit",
+          "name": "Wat Paknam Phasi Charoen",
           "description": "A place to explore in Bangkok. Check opening hours before visiting."
         },
         "zh": {
-          "name": "雲石寺",
+          "name": "河口寺",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 10094
+      "id": 10061,
+      "kind": "temple"
     },
     {
       "region": "กรุงเทพฯ",
-      "name": "วัดบวรนิเวศราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bkkwatboworn05a.jpg",
-      "author": "Fotograf / Photographer: Heinrich Damm ( User:Hdamm , Hdamm at de.wikipedia.org )",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "name": "สวนหลวง ร.9",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rajamangala%20hall%2C%20Rama%209%20Park%20%28cropped%29.jpg",
+      "author": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1477699",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
       "_i18n": {
         "en": {
-          "name": "Wat Bowonniwet Vihara",
+          "name": "Suan Luang Rama IX",
           "description": "A place to explore in Bangkok. Check opening hours before visiting."
         },
         "zh": {
-          "name": "波稳尼威寺",
+          "name": "九世皇御苑",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 10095,
+      "id": 10063,
       "sprite": {
-        "y": 2,
-        "x": 4,
+        "y": 5,
+        "x": 1,
         "cols": 8,
         "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "id": 20083,
+      "region": "กรุงเทพฯ",
+      "name": "Coda Bangkok",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Coda Bangkok",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Coda Bangkok",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20061,
+      "region": "กรุงเทพฯ",
+      "name": "Onibus Coffee Bangkok",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Onibus Coffee Bangkok",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Onibus Coffee Bangkok",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
       }
     },
     {
       "region": "กรุงเทพฯ",
-      "name": "วัดสุทัศนเทพวรารามราชวรมหาวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:2016%20Bangkok%2C%20Dystrykt%20Phra%20Nakhon%2C%20Wat%20Suthat%20%2834%29.jpg",
-      "author": "Marcin Konsek",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2166761",
-      "_i18n": {
-        "en": {
-          "name": "Wat Suthat",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "蘇泰寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10096,
-      "sprite": {
-        "y": 2,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "วัดสระเกศราชวรมหาวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Golden%20Mount3.jpg",
-      "author": "Kriengsak Jirasirirojanakorn",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2063818",
-      "_i18n": {
-        "en": {
-          "name": "Wat Saket",
-          "description": "A place to explore in Bangkok. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "金山寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 10097,
-      "sprite": {
-        "y": 2,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "กรุงเทพฯ",
-      "name": "พระราชวังดุสิต",
+      "name": "สวนจตุจักร",
       "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
@@ -2650,18 +984,253 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2089016",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
       "_i18n": {
         "en": {
-          "name": "Dusit Palace",
+          "name": "Chatuchak Park",
           "description": "A place to explore in Bangkok. Check opening hours before visiting."
         },
         "zh": {
-          "name": "杜实王宫",
+          "name": "乍都節公園",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 10098
+      "id": 10066,
+      "kind": "landmark"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดกัลยาณมิตรวรมหาวิหาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%282022%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B1%E0%B8%A5%E0%B8%A2%E0%B8%B2%E0%B8%93%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%286%29.jpg",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
+      "_i18n": {
+        "en": {
+          "name": "Wat Kanlayanamit",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "甘拉耶納密佛寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10076,
+      "sprite": {
+        "y": 0,
+        "x": 3,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "พิพิธภัณฑ์ธนาคารแห่งประเทศไทย",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bank%20of%20Thailand%20Museum%20%282019%29%2009.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "_i18n": {
+        "en": {
+          "name": "Bank of Thailand Museum",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "泰国银行博物馆",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10072,
+      "sprite": {
+        "y": 0,
+        "x": 0,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "id": 20084,
+      "region": "กรุงเทพฯ",
+      "name": "Gaa",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Gaa",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Gaa",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20062,
+      "region": "กรุงเทพฯ",
+      "name": "Craftsman Roastery Old Town",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Craftsman Roastery Old Town",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Craftsman Roastery Old Town",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "พระราชวังเดิม",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%282023%29%20%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%283%29.jpg",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "_i18n": {
+        "en": {
+          "name": "Phra Racha Wang Derm",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "鄭王宮",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10085,
+      "sprite": {
+        "y": 1,
+        "x": 4,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดอินทรวิหาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
+      "_i18n": {
+        "en": {
+          "name": "Wat Intharawihan",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "瓦音寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10069,
+      "kind": "temple"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "พิพิธภัณฑ์พระบาทสมเด็จพระปกเกล้าเจ้าอยู่หัว",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดกรุงเทพฯ กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "_i18n": {
+        "en": {
+          "name": "King Prajadhipok Museum",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "巴差提朴国王博物馆",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10087,
+      "kind": "landmark"
+    },
+    {
+      "id": 20085,
+      "region": "กรุงเทพฯ",
+      "name": "Goat Bangkok",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Goat Bangkok",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Goat Bangkok",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20063,
+      "region": "กรุงเทพฯ",
+      "name": "Mother Roaster",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Mother Roaster",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Mother Roaster",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "กรุงเทพฯ",
@@ -2673,7 +1242,7 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1489076",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
       "_i18n": {
         "en": {
           "name": "Saranrom Palace",
@@ -2690,6 +1259,1213 @@ window.PPH_CONTENT = {
         "x": 7,
         "cols": 8,
         "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดระฆังโฆสิตารามวรมหาวิหาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%86%E0%B8%B1%E0%B8%87%E0%B9%82%E0%B8%86%E0%B8%AA%E0%B8%B4%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%81%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%2824%29.jpg",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
+      "_i18n": {
+        "en": {
+          "name": "Wat Rakhang",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "金钟寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10093,
+      "sprite": {
+        "y": 2,
+        "x": 3,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 20037,
+      "region": "กรุงเทพฯ",
+      "name": "ป้อมพระสุเมรุ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "ป้อมพระสุเมรุ",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ป้อมพระสุเมรุ",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20086,
+      "region": "กรุงเทพฯ",
+      "name": "Haoma",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Haoma",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Haoma",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20064,
+      "region": "กรุงเทพฯ",
+      "name": "Walden Home Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Walden Home Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Walden Home Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20038,
+      "region": "กรุงเทพฯ",
+      "name": "พิพิธบางลำพู",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธบางลำพู",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "พิพิธบางลำพู",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดเบญจมบพิตรดุสิตวนารามราชวรวิหาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
+      "_i18n": {
+        "en": {
+          "name": "Wat Benchamabophit",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "雲石寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10094,
+      "kind": "temple"
+    },
+    {
+      "id": 20039,
+      "region": "กรุงเทพฯ",
+      "name": "ถนนข้าวสาร",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "ถนนข้าวสาร",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ถนนข้าวสาร",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20087,
+      "region": "กรุงเทพฯ",
+      "name": "Igniv Bangkok",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Igniv Bangkok",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Igniv Bangkok",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20065,
+      "region": "กรุงเทพฯ",
+      "name": "Sarnies Bangkok",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Sarnies Bangkok",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Sarnies Bangkok",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20040,
+      "region": "กรุงเทพฯ",
+      "name": "ถนนทรงวาด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "ถนนทรงวาด",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ถนนทรงวาด",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดบวรนิเวศราชวรวิหาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bkkwatboworn05a.jpg",
+      "author": "Fotograf / Photographer: Heinrich Damm ( User:Hdamm , Hdamm at de.wikipedia.org )",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
+      "_i18n": {
+        "en": {
+          "name": "Wat Bowonniwet Vihara",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "波稳尼威寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10095,
+      "sprite": {
+        "y": 2,
+        "x": 4,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 20041,
+      "region": "กรุงเทพฯ",
+      "name": "ท่ามหาราช",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "ท่ามหาราช",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ท่ามหาราช",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20088,
+      "region": "กรุงเทพฯ",
+      "name": "Inddee",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Inddee",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Inddee",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20066,
+      "region": "กรุงเทพฯ",
+      "name": "Sarnies Roastery",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Sarnies Roastery",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Sarnies Roastery",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20042,
+      "region": "กรุงเทพฯ",
+      "name": "ยอดพิมาน ริเวอร์วอล์ค",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "ยอดพิมาน ริเวอร์วอล์ค",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ยอดพิมาน ริเวอร์วอล์ค",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดราชบพิธสถิตมหาสีมารามราชวรวิหาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangkok-%20Wat%20Ratcha%20Bophit%20from%20a%20third%20floor%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%82%E0%B8%9A%E0%B8%9E%E0%B8%B4%E0%B8%98%20%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%AA%E0%B8%B9%E0%B8%87%20%282025%29%20-%20img%2004.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
+      "_i18n": {
+        "en": {
+          "name": "Wat Ratchabophit",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "拉嘉寶碧寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10086,
+      "sprite": {
+        "y": 1,
+        "x": 5,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 20043,
+      "region": "กรุงเทพฯ",
+      "name": "ตลาดปากคลองตลาด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดปากคลองตลาด",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ตลาดปากคลองตลาด",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20089,
+      "region": "กรุงเทพฯ",
+      "name": "Le Du",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Le Du",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Le Du",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20067,
+      "region": "กรุงเทพฯ",
+      "name": "Brave Roasters",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Brave Roasters",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Brave Roasters",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20044,
+      "region": "กรุงเทพฯ",
+      "name": "ท้องสนามหลวง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "ท้องสนามหลวง",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ท้องสนามหลวง",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดราชนัดดารามวรวิหาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%282019%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%20%282%29.jpg",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
+      "_i18n": {
+        "en": {
+          "name": "Wat Ratchanatdaram",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "叻查那達蘭寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10088,
+      "sprite": {
+        "y": 1,
+        "x": 6,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 20045,
+      "region": "กรุงเทพฯ",
+      "name": "เสาชิงช้า",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "เสาชิงช้า",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "เสาชิงช้า",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20090,
+      "region": "กรุงเทพฯ",
+      "name": "Le Normandie",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Le Normandie",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Le Normandie",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20068,
+      "region": "กรุงเทพฯ",
+      "name": "Gallery Drip Coffee",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Gallery Drip Coffee",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Gallery Drip Coffee",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20046,
+      "region": "กรุงเทพฯ",
+      "name": "นิทรรศน์รัตนโกสินทร์",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "นิทรรศน์รัตนโกสินทร์",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "นิทรรศน์รัตนโกสินทร์",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "region": "กรุงเทพฯ",
+      "name": "วัดประยุรวงศาวาสวรวิหาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Prayurawongsawat%20in%20Bangkok%20%282026%29%2003.jpg",
+      "author": "Medelam",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
+      "_i18n": {
+        "en": {
+          "name": "Wat Prayurawongsawat Worawihan",
+          "description": "A place to explore in Bangkok. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "帕荣寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 10045,
+      "sprite": {
+        "y": 3,
+        "x": 0,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 20047,
+      "region": "กรุงเทพฯ",
+      "name": "พิพิธภัณฑ์ชาวบางกอก",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑ์ชาวบางกอก",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑ์ชาวบางกอก",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20091,
+      "region": "กรุงเทพฯ",
+      "name": "Maison Dunand",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Maison Dunand",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Maison Dunand",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20069,
+      "region": "กรุงเทพฯ",
+      "name": "Factory Coffee Bangkok",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Factory Coffee Bangkok",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Factory Coffee Bangkok",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20048,
+      "region": "กรุงเทพฯ",
+      "name": "สยามอะเมซิ่งพาร์ค",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "สยามอะเมซิ่งพาร์ค",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "สยามอะเมซิ่งพาร์ค",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20049,
+      "region": "กรุงเทพฯ",
+      "name": "อุทยานผีเสื้อและแมลงกรุงเทพฯ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "อุทยานผีเสื้อและแมลงกรุงเทพฯ",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "อุทยานผีเสื้อและแมลงกรุงเทพฯ",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20092,
+      "region": "กรุงเทพฯ",
+      "name": "Savoey Tha Maharaj",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Savoey Tha Maharaj",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Savoey Tha Maharaj",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20070,
+      "region": "กรุงเทพฯ",
+      "name": "Nana Coffee Roasters Ari",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Nana Coffee Roasters Ari",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Nana Coffee Roasters Ari",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20050,
+      "region": "กรุงเทพฯ",
+      "name": "พิพิธภัณฑ์ศิลปะไทยร่วมสมัย MOCA",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑ์ศิลปะไทยร่วมสมัย MOCA",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑ์ศิลปะไทยร่วมสมัย MOCA",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20051,
+      "region": "กรุงเทพฯ",
+      "name": "พิพิธภัณฑ์เด็กกรุงเทพมหานคร",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑ์เด็กกรุงเทพมหานคร",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑ์เด็กกรุงเทพมหานคร",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20093,
+      "region": "กรุงเทพฯ",
+      "name": "Somboon Seafood Surawong",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Somboon Seafood Surawong",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Somboon Seafood Surawong",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20071,
+      "region": "กรุงเทพฯ",
+      "name": "Patom Organic Living",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Patom Organic Living",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Patom Organic Living",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20052,
+      "region": "กรุงเทพฯ",
+      "name": "ตลาดวังหลัง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดวังหลัง",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ตลาดวังหลัง",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20053,
+      "region": "กรุงเทพฯ",
+      "name": "ศาลเจ้ากวนอู คลองสาน",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "ศาลเจ้ากวนอู คลองสาน",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ศาลเจ้ากวนอู คลองสาน",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 20094,
+      "region": "กรุงเทพฯ",
+      "name": "Thip Samai Pratu Phi",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Thip Samai Pratu Phi",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Thip Samai Pratu Phi",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20072,
+      "region": "กรุงเทพฯ",
+      "name": "Piccolo Vicolo Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Piccolo Vicolo Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Piccolo Vicolo Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20095,
+      "region": "กรุงเทพฯ",
+      "name": "Jok Prince",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Jok Prince",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Jok Prince",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20073,
+      "region": "กรุงเทพฯ",
+      "name": "Terroir.BKK Songwat",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Terroir.BKK Songwat",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Terroir.BKK Songwat",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20096,
+      "region": "กรุงเทพฯ",
+      "name": "Nai Ek Roll Noodles",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Nai Ek Roll Noodles",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Nai Ek Roll Noodles",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20074,
+      "region": "กรุงเทพฯ",
+      "name": "Rocket Coffeebar Sathorn",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Rocket Coffeebar Sathorn",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Rocket Coffeebar Sathorn",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20097,
+      "region": "กรุงเทพฯ",
+      "name": "Prachak Roasted Duck",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Prachak Roasted Duck",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Prachak Roasted Duck",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20075,
+      "region": "กรุงเทพฯ",
+      "name": "Luka Bangkok",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.thewaytocoffee.com/bangkok-cafe-guide/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Luka Bangkok",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Luka Bangkok",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 20098,
+      "region": "กรุงเทพฯ",
+      "name": "Krua Apsorn Dinso",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Krua Apsorn Dinso",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Krua Apsorn Dinso",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 20099,
+      "region": "กรุงเทพฯ",
+      "name": "Thong Smith Siam",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/michelin-guide-in-bangkok",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · กรุงเทพฯ",
+      "_i18n": {
+        "en": {
+          "name": "Thong Smith Siam",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Thong Smith Siam",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
       }
     },
     {
@@ -2702,931 +2478,9 @@ window.PPH_CONTENT = {
       "license": "CC BY 4.0",
       "id": 20,
       "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "หาดจอมเทียน",
-      "description": "เดินเล่นและชมวิวชายทะเล",
-      "image": "place-21.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Jomtien_Beach_and_The_Gulf_of_Thailand_by_Don_Ramey_Logan.jpg",
-      "author": "Don Ramey Logan",
-      "license": "CC BY-SA 4.0",
-      "id": 21,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "ปราสาทสัจธรรม",
-      "description": "ชมปราสาทไม้แกะสลักริมทะเล",
-      "image": "place-22.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth2.jpg",
-      "author": "Marlinjuice at English Wikipedia",
-      "license": "CC BY-SA 3.0",
-      "id": 22,
-      "featured": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "สวนนงนุช",
-      "description": "เดินชมสวนพฤกษศาสตร์เขตร้อน",
-      "image": "place-23.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Nong_Noogh_Garden%281%29.jpg",
-      "author": "Kimmam at English Wikipedia",
-      "license": "Public domain",
-      "id": 23,
-      "featured": false,
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nong_Noogh_Garden%281%29.jpg"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "เขาชีจรรย์",
-      "description": "ชมพระพุทธรูปแกะสลักบนหน้าผา",
-      "image": "place-24.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Khao_Chi_Chan_in_Amphoe_Sattahip.jpg",
-      "author": "Niceley",
-      "license": "CC BY-SA 4.0",
-      "id": 24,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดญาณสังวราราม",
-      "description": "ชมวัดและบรรยากาศสงบ",
-      "image": "place-25.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A32.jpg",
-      "author": "Mastertongapollo",
-      "license": "CC BY-SA 4.0",
-      "id": 25,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "ตลาดน้ำสี่ภาค พัทยา",
-      "description": "ชมบรรยากาศตลาดน้ำและร้านค้า",
-      "image": "place-26.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Pattaya_Floating_Market.JPG",
-      "author": "Horiuchi",
-      "license": "Public domain",
-      "id": 26,
-      "featured": false,
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pattaya_Floating_Market.JPG"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "เกาะล้าน",
-      "description": "เที่ยวเกาะและพักผ่อนริมทะเล",
-      "image": "place-27.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Koh_Larn_Island_from_the_Bird_and_Bees_resort_by_Don_Ramey_Logan.jpg",
-      "author": "Don Ramey Logan",
-      "license": "CC BY-SA 4.0",
-      "id": 27,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "หาดตาแหวน",
-      "description": "ชมชายหาดและน้ำทะเลใส",
-      "image": "place-28.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Tawaen_Beach%2C_Ko_Lan.jpg",
-      "author": "Supanut Arunoprayote",
-      "license": "CC BY-SA 4.0",
-      "id": 28,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "อาร์ต อิน พาราไดซ์ พัทยา",
-      "description": "ถ่ายภาพกับงานศิลปะสามมิติ",
-      "image": "place-29.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97_%E0%B8%AD%E0%B8%B4%E0%B8%99_%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%A3%E0%B8%8B%E0%B9%8C.JPG",
-      "author": "ART IN PARADISE",
-      "license": "CC BY-SA 3.0",
-      "id": 29,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "มินิสยาม",
-      "description": "ชมแบบจำลองสถานที่สำคัญในสวน",
-      "image": "place-30.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Mini_Siam_at_dusk_-_panoramio.jpg",
-      "author": "Ilya Plekhanov",
-      "license": "CC BY-SA 3.0",
-      "id": 30,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดพระใหญ่ พัทยา",
-      "description": "ชมพระพุทธรูปองค์ใหญ่บนเขาพระตำหนัก",
-      "image": "place-31.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Big_Buddha_stature_in_Pattaya_Thailand_in_January_2012.jpg",
-      "author": "calflier001",
-      "license": "CC BY-SA 2.0",
-      "id": 31,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "หาดบางแสน",
-      "description": "พักผ่อนริมชายหาดใกล้ตัวเมืองชลบุรี",
-      "image": "place-32.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bang_Saen_Beach_at_sunset_2.jpg",
-      "author": "Slyronit",
-      "license": "CC BY-SA 4.0",
-      "id": 32,
-      "featured": true,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "เขาสามมุข",
-      "description": "ชมวิวทะเลและเส้นทางรอบเขา",
-      "image": "place-33.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Khao_Sam_Muk18.JPG",
-      "author": "Xufanc",
-      "license": "CC BY-SA 3.0",
-      "id": 33,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "เมืองศรีราชา",
-      "description": "เดินเล่นชมบรรยากาศเมืองชายทะเลศรีราชา",
-      "image": "place-34.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Si_Racha_Skyline.jpg",
-      "author": "ArqueKappa",
-      "license": "CC BY 4.0",
-      "id": 34,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "เกาะลอย ศรีราชา",
-      "description": "เดินเล่นชมวิวริมทะเลศรีราชา",
-      "image": "place-35.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Koi_Loi_Public_Park_08.JPG",
-      "author": "Ruslik0",
-      "license": "CC BY-SA 4.0",
-      "id": 35,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "ตลาดเก่าอ่างศิลา",
-      "description": "เดินชมตลาดชุมชนและอาหารทะเล",
-      "image": "place-36.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5_%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%B2_%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%8D%E0%B9%81%E0%B8%A7%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7_%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%B2_-_panoramio.jpg",
-      "author": "silaporn",
-      "license": "CC BY 3.0",
-      "id": 36,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "สวนสัตว์เปิดเขาเขียว",
-      "description": "ชมสัตว์และธรรมชาติในสวนสัตว์เปิด",
-      "image": "place-37.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Khao_Kheow_Open_Zoo_-_panoramio_127064152_%282014%29.jpg",
-      "author": "Yellow man",
-      "license": "CC BY 3.0",
-      "id": 37,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดใหญ่อินทาราม",
-      "description": "ชมพระอารามและศิลปกรรมในเมืองชลบุรี",
-      "image": "place-38.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%286%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "id": 38,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "เกาะสีชัง",
-      "description": "เที่ยวเกาะและชมวิวชายทะเล",
-      "image": "place-39.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Town_of_Amphoe_Ko_Sichang.jpg",
-      "author": "JingJun",
-      "license": "CC0",
-      "id": 39,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "พระจุฑาธุชราชฐาน",
-      "description": "ชมอาคารประวัติศาสตร์และสวนริมทะเล",
-      "image": "place-40.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B8%E0%B8%91%E0%B8%B2%E0%B8%98%E0%B8%B8%E0%B8%8A%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%90%E0%B8%B2%E0%B8%99_4.JPG",
-      "author": "Yakuzakorat",
-      "license": "CC BY-SA 3.0",
-      "id": 40,
-      "featured": false,
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดถ้ำประทุน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:NEW%20PAGODE%20NEAR%20PATTAYA%2010%20MARZ%202013%20-%20panoramio.jpg",
-      "author": "KAI LARS SCHERER",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q111042625",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tham Prathun",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดถ้ำประทุน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11021,
-      "sprite": {
-        "y": 3,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดนางเศรษฐี",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Nang%20Setthi%20%28deserted%29%20No.1.jpg",
-      "author": "Sitthipong Chuanpo",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q130541296",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nang Setthi",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดนางเศรษฐี",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11022,
-      "sprite": {
-        "y": 3,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "หาดแสม",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดชลบุรี กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Samae%20Beach%2C%20Ko%20Lan%200001.jpg",
-      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Stefan Fussan     ",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q115865046",
-      "_i18n": {
-        "en": {
-          "name": "Samae Beach",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดแสม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11023,
-      "sprite": {
-        "y": 3,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดหัวถนน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%96%E0%B8%99%E0%B8%99.jpg",
-      "author": "Pongwit",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q110924679",
-      "_i18n": {
-        "en": {
-          "name": "Wat Hua Thanon",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหัวถนน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11024,
-      "sprite": {
-        "y": 3,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดใหม่สำราญ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q116370276",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mai Samran",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดใหม่สำราญ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11025
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดหมอนนาง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Monnang%20Temple%20-%20panoramio.jpg",
-      "author": "Adriaan Castermans",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q111540233",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mon Nang",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหมอนนาง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11026,
-      "sprite": {
-        "y": 3,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดอ่างศิลา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Angsilanai.jpg",
-      "author": "Teerayut",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q110596686",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ang Sila",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดอ่างศิลา",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11027,
-      "sprite": {
-        "y": 3,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดสว่างฟ้าพฤฒาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Sawang%20Fa%20Phruettharam%205.JPG",
-      "author": "Ruslik0",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108604033",
-      "_i18n": {
-        "en": {
-          "name": "Wat Sawang Fa Phruettharam",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสว่างฟ้าพฤฒาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11028,
-      "sprite": {
-        "y": 3,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดหนองอ้อ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Nong%20Ao%2C%20Pattaya%20IMG%208403.jpg",
-      "author": "Broichmore",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q99736268",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nong O",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหนองอ้อ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11029,
-      "sprite": {
-        "y": 3,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดธรรมนิมิตต์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Tham%20Nimit%20Chonburi%20Thailand.JPG",
-      "author": "Robert Rozario",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108899688",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tham Nimit",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดธรรมนิมิตต์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11030,
-      "sprite": {
-        "y": 4,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดบางพระวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3DSC%200159.jpg",
-      "author": "Cat2you",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q24250242",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Phra Worawihan",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบางพระวรวิหาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11031,
-      "sprite": {
-        "y": 4,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดช่องลมนาเกลือ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Chong%20Lom%20%28Pattaya%29%201.JPG",
-      "author": "Ruslik0",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109468903",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chong Lom Na Kluea",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดช่องลมนาเกลือ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11032,
-      "sprite": {
-        "y": 4,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดบางเป้ง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%9B%E0%B9%89%E0%B8%87DSC%200398.jpg",
-      "author": "Cat2you",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q100375542",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Peng",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบางเป้ง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11033,
-      "sprite": {
-        "y": 4,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดตาลล้อม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B8%A5%E0%B8%A5%E0%B9%89%E0%B8%AD%E0%B8%A1DSC%200489.jpg",
-      "author": "Cat2you",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q7972963",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tan Lom",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดตาลล้อม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11034,
-      "sprite": {
-        "y": 4,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดเทพพุทธาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Thep%20Phuttharam.jpg",
-      "author": "Aveaoz",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004178",
-      "_i18n": {
-        "en": {
-          "name": "Wat Thep Phuttharam",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเทพพุทธาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11035,
-      "sprite": {
-        "y": 4,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดประชุมคงคา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bang%20Lamung%2C%20Bang%20Lamung%20District%2C%20Chon%20Buri%2C%20Thailand%20-%20panoramio%20%2812%29.jpg",
-      "author": "song songroov",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q93327252",
-      "_i18n": {
-        "en": {
-          "name": "Wat Prachum Khongkha",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดประชุมคงคา",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11036,
-      "sprite": {
-        "y": 4,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดนาจอมเทียน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Na%20Jomtien%203.JPG",
-      "author": "Ruslik0",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108044777",
-      "_i18n": {
-        "en": {
-          "name": "Wat Na Jomtien",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดนาจอมเทียน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11037,
-      "sprite": {
-        "y": 4,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดแสนสุขสุทธิวราราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q17015584",
-      "_i18n": {
-        "en": {
-          "name": "Wat Saen Suk",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดแสนสุขสุทธิวราราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11038
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดหนองปรือ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B7%E0%B8%AD%20%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%B8%E0%B8%87%20%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5.jpg",
-      "author": "Y.Thanongsak",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106633059",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nong Prue",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหนองปรือ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11039,
-      "sprite": {
-        "y": 5,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดโพธิสัมพันธ์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Phothisamphan%2C%20Pattaya%202.JPG",
-      "author": "Ruslik0",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q28064974",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phothi Samphan",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดโพธิสัมพันธ์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11040,
-      "sprite": {
-        "y": 5,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดถ้ำยายปริก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:The%20Yellow%20Budha%20-%20panoramio%20%282%29.jpg",
-      "author": "ekeidar",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109409799",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tham Yai Prik",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดถ้ำยายปริก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11041,
-      "sprite": {
-        "y": 5,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดหนองเกตุใหญ่",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%97%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%95%E0%B8%B8%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%20%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%A3%E0%B8%B5%2007.jpg",
-      "author": "Damdramatic",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q28072570",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nong Ket Yai",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหนองเกตุใหญ่",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11042,
-      "sprite": {
-        "y": 5,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดหนองใหญ่",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Nong%20Yai%201.JPG",
-      "author": "Ruslik0",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108559555",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nong Yai",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหนองใหญ่",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11043,
-      "sprite": {
-        "y": 5,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดช่องแสมสาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Temple%20at%20Samaesan%20Pier%20-%20panoramio%20-%20carbon60%20%283%29.jpg",
-      "author": "carbon60",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108558958",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chong Samae San",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดช่องแสมสาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11044,
-      "sprite": {
-        "y": 5,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
     },
     {
       "region": "ชลบุรี",
@@ -3638,7 +2492,7 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2552417",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/pattaya/469",
       "_i18n": {
         "en": {
           "name": "Wat Yansangwararam",
@@ -3655,35 +2509,799 @@ window.PPH_CONTENT = {
         "x": 6,
         "cols": 8,
         "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "หาดจอมเทียน",
+      "description": "เดินเล่นและชมวิวชายทะเล",
+      "image": "place-21.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jomtien_Beach_and_The_Gulf_of_Thailand_by_Don_Ramey_Logan.jpg",
+      "author": "Don Ramey Logan",
+      "license": "CC BY-SA 4.0",
+      "id": 21,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "id": 21080,
+      "region": "ชลบุรี",
+      "name": "Fish Club Pattaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Fish Club Pattaya",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Fish Club Pattaya",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21063,
+      "region": "ชลบุรี",
+      "name": "The Sky Gallery Pattaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "The Sky Gallery Pattaya",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "The Sky Gallery Pattaya",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
       }
     },
     {
       "region": "ชลบุรี",
-      "name": "บางแสน",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดชลบุรี กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bang%20Saen%2001.JPG",
-      "author": "atreyu",
+      "name": "ปราสาทสัจธรรม",
+      "description": "ชมปราสาทไม้แกะสลักริมทะเล",
+      "image": "place-22.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth2.jpg",
+      "author": "Marlinjuice at English Wikipedia",
       "license": "CC BY-SA 3.0",
+      "id": 22,
+      "featured": true,
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "วัดพระใหญ่ พัทยา",
+      "description": "ชมพระพุทธรูปองค์ใหญ่บนเขาพระตำหนัก",
+      "image": "place-31.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Big_Buddha_stature_in_Pattaya_Thailand_in_January_2012.jpg",
+      "author": "calflier001",
+      "license": "CC BY-SA 2.0",
+      "id": 31,
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q806451",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "kind": "temple",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/pattaya/469"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "สวนนงนุช",
+      "description": "เดินชมสวนพฤกษศาสตร์เขตร้อน",
+      "image": "place-23.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nong_Noogh_Garden%281%29.jpg",
+      "author": "Kimmam at English Wikipedia",
+      "license": "Public domain",
+      "id": 23,
+      "featured": false,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nong_Noogh_Garden%281%29.jpg",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "id": 21081,
+      "region": "ชลบุรี",
+      "name": "ครัวบ้านโพธิ์ตา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
       "_i18n": {
         "en": {
-          "name": "Bang Saen",
+          "name": "ครัวบ้านโพธิ์ตา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ครัวบ้านโพธิ์ตา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21064,
+      "region": "ชลบุรี",
+      "name": "The Lunar Beach House",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "The Lunar Beach House",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "The Lunar Beach House",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "เขาชีจรรย์",
+      "description": "ชมพระพุทธรูปแกะสลักบนหน้าผา",
+      "image": "place-24.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Khao_Chi_Chan_in_Amphoe_Sattahip.jpg",
+      "author": "Niceley",
+      "license": "CC BY-SA 4.0",
+      "id": 24,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "วัดใหญ่อินทาราม",
+      "description": "ชมพระอารามและศิลปกรรมในเมืองชลบุรี",
+      "image": "place-38.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%286%29.jpg",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "id": 38,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "temple",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/pattaya/469"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "ตลาดน้ำสี่ภาค พัทยา",
+      "description": "ชมบรรยากาศตลาดน้ำและร้านค้า",
+      "image": "place-26.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pattaya_Floating_Market.JPG",
+      "author": "Horiuchi",
+      "license": "Public domain",
+      "id": 26,
+      "featured": false,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pattaya_Floating_Market.JPG",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "id": 21082,
+      "region": "ชลบุรี",
+      "name": "เจ๊จิ๋ว ทะเลบิน",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "เจ๊จิ๋ว ทะเลบิน",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "เจ๊จิ๋ว ทะเลบิน",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21065,
+      "region": "ชลบุรี",
+      "name": "Sunset Coffee Roasters Pattaya Beach",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Sunset Coffee Roasters Pattaya Beach",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Sunset Coffee Roasters Pattaya Beach",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "เกาะล้าน",
+      "description": "เที่ยวเกาะและพักผ่อนริมทะเล",
+      "image": "place-27.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Koh_Larn_Island_from_the_Bird_and_Bees_resort_by_Don_Ramey_Logan.jpg",
+      "author": "Don Ramey Logan",
+      "license": "CC BY-SA 4.0",
+      "id": 27,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "วัดแสนสุขสุทธิวราราม",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/pattaya/469",
+      "_i18n": {
+        "en": {
+          "name": "Wat Saen Suk",
           "description": "A place to explore in Chonburi. Check opening hours before visiting."
         },
         "zh": {
-          "name": "邦盛海灘",
+          "name": "วัดแสนสุขสุทธิวราราม",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 11046,
+      "id": 11038,
+      "kind": "temple"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "หาดตาแหวน",
+      "description": "ชมชายหาดและน้ำทะเลใส",
+      "image": "place-28.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tawaen_Beach%2C_Ko_Lan.jpg",
+      "author": "Supanut Arunoprayote",
+      "license": "CC BY-SA 4.0",
+      "id": 28,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "id": 21083,
+      "region": "ชลบุรี",
+      "name": "ปลาดิบส์",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ปลาดิบส์",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ปลาดิบส์",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21066,
+      "region": "ชลบุรี",
+      "name": "Cave Beach Club",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Cave Beach Club",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Cave Beach Club",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "อาร์ต อิน พาราไดซ์ พัทยา",
+      "description": "ถ่ายภาพกับงานศิลปะสามมิติ",
+      "image": "place-29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97_%E0%B8%AD%E0%B8%B4%E0%B8%99_%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%A3%E0%B8%8B%E0%B9%8C.JPG",
+      "author": "ART IN PARADISE",
+      "license": "CC BY-SA 3.0",
+      "id": 29,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "วัดเขาตะแบก",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/pattaya/469",
+      "_i18n": {
+        "en": {
+          "name": "Wat Khao Tabaek",
+          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดเขาตะแบก",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 11080,
+      "kind": "temple"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "มินิสยาม",
+      "description": "ชมแบบจำลองสถานที่สำคัญในสวน",
+      "image": "place-30.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Siam_at_dusk_-_panoramio.jpg",
+      "author": "Ilya Plekhanov",
+      "license": "CC BY-SA 3.0",
+      "id": 30,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "id": 21084,
+      "region": "ชลบุรี",
+      "name": "แม่ปองศรี",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "แม่ปองศรี",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "แม่ปองศรี",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21067,
+      "region": "ชลบุรี",
+      "name": "Tutu Beach",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Tutu Beach",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Tutu Beach",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "หาดบางแสน",
+      "description": "พักผ่อนริมชายหาดใกล้ตัวเมืองชลบุรี",
+      "image": "place-32.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bang_Saen_Beach_at_sunset_2.jpg",
+      "author": "Slyronit",
+      "license": "CC BY-SA 4.0",
+      "id": 32,
+      "featured": true,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "วัดช่องแสมสาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Temple%20at%20Samaesan%20Pier%20-%20panoramio%20-%20carbon60%20%283%29.jpg",
+      "author": "carbon60",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/pattaya/469",
+      "_i18n": {
+        "en": {
+          "name": "Wat Chong Samae San",
+          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดช่องแสมสาร",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 11044,
       "sprite": {
         "y": 5,
-        "x": 7,
+        "x": 5,
         "cols": 8,
         "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "เขาสามมุข",
+      "description": "ชมวิวทะเลและเส้นทางรอบเขา",
+      "image": "place-33.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Khao_Sam_Muk18.JPG",
+      "author": "Xufanc",
+      "license": "CC BY-SA 3.0",
+      "id": 33,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "id": 21085,
+      "region": "ชลบุรี",
+      "name": "ร้านมุมอร่อย ศรีราชา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ร้านมุมอร่อย ศรีราชา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ร้านมุมอร่อย ศรีราชา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21068,
+      "region": "ชลบุรี",
+      "name": "Sea of Love Pattaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Sea of Love Pattaya",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Sea of Love Pattaya",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "เกาะลอย ศรีราชา",
+      "description": "เดินเล่นชมวิวริมทะเลศรีราชา",
+      "image": "place-35.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Koi_Loi_Public_Park_08.JPG",
+      "author": "Ruslik0",
+      "license": "CC BY-SA 4.0",
+      "id": 35,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "ตลาดเก่าอ่างศิลา",
+      "description": "เดินชมตลาดชุมชนและอาหารทะเล",
+      "image": "place-36.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5_%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%B2_%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%8D%E0%B9%81%E0%B8%A7%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7_%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%B2_-_panoramio.jpg",
+      "author": "silaporn",
+      "license": "CC BY 3.0",
+      "id": 36,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "id": 21086,
+      "region": "ชลบุรี",
+      "name": "ร้านมุมอร่อย นาเกลือ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ร้านมุมอร่อย นาเกลือ",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ร้านมุมอร่อย นาเกลือ",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21069,
+      "region": "ชลบุรี",
+      "name": "Seoul Maison Thailand",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Seoul Maison Thailand",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Seoul Maison Thailand",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "สวนสัตว์เปิดเขาเขียว",
+      "description": "ชมสัตว์และธรรมชาติในสวนสัตว์เปิด",
+      "image": "place-37.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Khao_Kheow_Open_Zoo_-_panoramio_127064152_%282014%29.jpg",
+      "author": "Yellow man",
+      "license": "CC BY 3.0",
+      "id": 37,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "เกาะสีชัง",
+      "description": "เที่ยวเกาะและชมวิวชายทะเล",
+      "image": "place-39.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Town_of_Amphoe_Ko_Sichang.jpg",
+      "author": "JingJun",
+      "license": "CC0",
+      "id": 39,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "id": 21087,
+      "region": "ชลบุรี",
+      "name": "ปูเป็น ซีฟู้ด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ปูเป็น ซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ปูเป็น ซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21070,
+      "region": "ชลบุรี",
+      "name": "Brouke Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Brouke Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Brouke Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "พระจุฑาธุชราชฐาน",
+      "description": "ชมอาคารประวัติศาสตร์และสวนริมทะเล",
+      "image": "place-40.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B8%E0%B8%91%E0%B8%B2%E0%B8%98%E0%B8%B8%E0%B8%8A%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%90%E0%B8%B2%E0%B8%99_4.JPG",
+      "author": "Yakuzakorat",
+      "license": "CC BY-SA 3.0",
+      "id": 40,
+      "featured": false,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days"
+    },
+    {
+      "region": "ชลบุรี",
+      "name": "หาดแสม",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดชลบุรี กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Samae%20Beach%2C%20Ko%20Lan%200001.jpg",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Stefan Fussan     ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "_i18n": {
+        "en": {
+          "name": "Samae Beach",
+          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "หาดแสม",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 11023,
+      "sprite": {
+        "y": 3,
+        "x": 2,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "id": 21088,
+      "region": "ชลบุรี",
+      "name": "สุดเขตทะเลเผา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "สุดเขตทะเลเผา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "สุดเขตทะเลเผา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21071,
+      "region": "ชลบุรี",
+      "name": "S’more Beach Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "S’more Beach Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "S’more Beach Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
       }
     },
     {
@@ -3696,7 +3314,7 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107057762",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
       "_i18n": {
         "en": {
           "name": "Viharn Sien",
@@ -3713,260 +3331,8 @@ window.PPH_CONTENT = {
         "x": 0,
         "cols": 8,
         "rows": 6
-      }
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดสายวารี",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q117085621",
-      "_i18n": {
-        "en": {
-          "name": "Wat Sai Wari",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสายวารี",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
       },
-      "id": 11048
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดเขาไม้แดง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q124397550",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khao Mai Daeng",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเขาไม้แดง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11049
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดโคกท่าเจริญ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q123907419",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khok Tha Charoen",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดโคกท่าเจริญ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11050
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดรังษีสุทธาวาส",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q117210342",
-      "_i18n": {
-        "en": {
-          "name": "Wat Rangsi Sutthawat",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดรังษีสุทธาวาส",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11051
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดอุทยานนที",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q113161300",
-      "_i18n": {
-        "en": {
-          "name": "Wat Utthayan Nathi",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดอุทยานนที",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11052
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดป่าวชิรบรรพต",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q114862421",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pa Wachira Banphot",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดป่าวชิรบรรพต",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11053
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดโพธิทัตตาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q112176890",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pho Thattaram",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดโพธิทัตตาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11054
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดบ้านเก่า",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q125375188",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ban Kao",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบ้านเก่า",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11055
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดนาเขื่อน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q122184760",
-      "_i18n": {
-        "en": {
-          "name": "Wat Na Khuan",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดนาเขื่อน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11056
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดเสม็ด",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q110596744",
-      "_i18n": {
-        "en": {
-          "name": "Wat Samet",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเสม็ด",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11057
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดหน้าพระธาตุ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q115857389",
-      "_i18n": {
-        "en": {
-          "name": "Wat Na Phra That",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหน้าพระธาตุ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11058
+      "kind": "landmark"
     },
     {
       "region": "ชลบุรี",
@@ -3978,7 +3344,7 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q115896405",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
       "_i18n": {
         "en": {
           "name": "Nual Beach",
@@ -3989,122 +3355,56 @@ window.PPH_CONTENT = {
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 11059
+      "id": 11059,
+      "kind": "landmark"
     },
     {
+      "id": 21089,
       "region": "ชลบุรี",
-      "name": "วัดเขาบางทราย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "เจ๊ตุ้ม ซีฟู้ด",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q113335891",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
       "_i18n": {
         "en": {
-          "name": "Wat Khao Bang Sai",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+          "name": "เจ๊ตุ้ม ซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดเขาบางทราย",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "เจ๊ตุ้ม ซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 11060
+      }
     },
     {
+      "id": 21072,
       "region": "ชลบุรี",
-      "name": "วัดเกาะโพธาวาส",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "Buono Cafe",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q120727394",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
       "_i18n": {
         "en": {
-          "name": "Wat Ko Phothawat",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+          "name": "Buono Cafe",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดเกาะโพธาวาส",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "Buono Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 11061
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดท้องคุ้ง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q113961048",
-      "_i18n": {
-        "en": {
-          "name": "Wat Thong Khung",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดท้องคุ้ง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11062
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดต้นสน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q118429834",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ton Son",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดต้นสน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11063
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดหนองจับเต่า",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q114413992",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nong Chap Tao",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหนองจับเต่า",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11064
+      }
     },
     {
       "region": "ชลบุรี",
@@ -4116,7 +3416,7 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q115741818",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
       "_i18n": {
         "en": {
           "name": "Tien Beach",
@@ -4127,628 +3427,80 @@ window.PPH_CONTENT = {
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 11065
+      "id": 11065,
+      "kind": "landmark"
     },
     {
+      "id": 21027,
       "region": "ชลบุรี",
-      "name": "วัดจุฑาทิศธรรมสภารามวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "หาดบางเสร่",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q31350580",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
       "_i18n": {
         "en": {
-          "name": "Wat Chutha Thit Tham Sapharam Worawihan",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+          "name": "หาดบางเสร่",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดจุฑาทิศธรรมสภารามวรวิหาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "หาดบางเสร่",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 11066
+      }
     },
     {
+      "id": 21090,
       "region": "ชลบุรี",
-      "name": "วัดราษฎร์สโมสร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "ร้านอาหารปรีชา ซีฟู้ด",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020814",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
       "_i18n": {
         "en": {
-          "name": "Wat Rat Samoson",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+          "name": "ร้านอาหารปรีชา ซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดราษฎร์สโมสร",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ร้านอาหารปรีชา ซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 11067
+      }
     },
     {
+      "id": 21073,
       "region": "ชลบุรี",
-      "name": "วัดพรประภานิมิต",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "Remind Cafe & Bistro",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109553106",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
       "_i18n": {
         "en": {
-          "name": "Wat Phon Prapha Nimit",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+          "name": "Remind Cafe & Bistro",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดพรประภานิมิต",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "Remind Cafe & Bistro",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 11068
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดบางละมุง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109553175",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Lamung",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบางละมุง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11069
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดชัยมงคล",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q47316132",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chai Mongkhon",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดชัยมงคล",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11070
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดเครือวัลย์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108131774",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khruea Wan",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเครือวัลย์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11071
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดห้วยใหญ่",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q18745029",
-      "_i18n": {
-        "en": {
-          "name": "Wat Huai Yai",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดห้วยใหญ่",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11072
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดกลาง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004281",
-      "_i18n": {
-        "en": {
-          "name": "Wat Klang",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดกลาง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11073
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดเกาะลอย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109284700",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ko Loi",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเกาะลอย",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11074
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดศรีมหาราชา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109285645",
-      "_i18n": {
-        "en": {
-          "name": "Wat Si Maha Racha",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดศรีมหาราชา",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11075
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "สวนเฉลิมพระเกียรติ ร.9 ชลบุรี",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดชลบุรี กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q53995363",
-      "_i18n": {
-        "en": {
-          "name": "Chaloem Phrakiat Park",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "สวนเฉลิมพระเกียรติ ร.9 ชลบุรี",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11076
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดนพทองดีศรีพฤฒาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q47458950",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nop Thong Di Si Puet Ta Ram",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดนพทองดีศรีพฤฒาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11077
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดจุกกะเฌอ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q28072628",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chuk Kachoe",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดจุกกะเฌอ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11078
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดอุทกเขปสีมาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q6630499",
-      "_i18n": {
-        "en": {
-          "name": "Wat Utokkhep Simaram",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดอุทกเขปสีมาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11079
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดเขาตะแบก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q105974954",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khao Tabaek",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเขาตะแบก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11080
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดเขาช่องลม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q18755818",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khao Chong Lom",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเขาช่องลม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11081
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดบึงบวรสถิตย์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020719",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bueng Bawon Sathit",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบึงบวรสถิตย์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11082
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดพระประทานพร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020766",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phra Prathanphon",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดพระประทานพร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11083
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดศรีพโลทัย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020836",
-      "_i18n": {
-        "en": {
-          "name": "Wat Si Phalothai",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดศรีพโลทัย",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11084
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดหลวงพรหมาวาส",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020883",
-      "_i18n": {
-        "en": {
-          "name": "Wat Luang Phrommawan",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหลวงพรหมาวาส",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11085
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดราษฎร์นิยมธรรม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q100707771",
-      "_i18n": {
-        "en": {
-          "name": "Wat Rat Niyom Tham",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดราษฎร์นิยมธรรม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11086
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดใต้ต้นลาน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004288",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tai Ton Lan",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดใต้ต้นลาน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11087
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดสัตหีบ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004412",
-      "_i18n": {
-        "en": {
-          "name": "Wat Sattahip",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสัตหีบ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11088
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดโบสถ์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004325",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bot",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดโบสถ์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11089
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "วัดใหม่หาดกระทึงทอง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109469255",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mai Hat Krathueng Thong",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดใหม่หาดกระทึงทอง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11090
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "หาดบางเสรี",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดชลบุรี กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q49320934",
-      "_i18n": {
-        "en": {
-          "name": "หาดบางเสรี",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดบางเสรี",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11091
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "หาดเจ็ก",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดชลบุรี กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q49320939",
-      "_i18n": {
-        "en": {
-          "name": "หาดเจ็ก",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดเจ็ก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11092
+      }
     },
     {
       "region": "ชลบุรี",
@@ -4760,7 +3512,7 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q49321055",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
       "_i18n": {
         "en": {
           "name": "หาดสังวาล",
@@ -4771,36 +3523,8 @@ window.PPH_CONTENT = {
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 11093
-    },
-    {
-      "region": "ชลบุรี",
-      "name": "เจ้าแม่กวนอิม",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดชลบุรี กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Guan_Yin_of_the_South_Sea_of_Sanya.JPG",
-      "author": "Jazon88",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q115788380",
-      "_i18n": {
-        "en": {
-          "name": "Guanyin Tempel",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "เจ้าแม่กวนอิม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 11094,
-      "sprite": {
-        "y": 0,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
+      "id": 11093,
+      "kind": "landmark"
     },
     {
       "region": "ชลบุรี",
@@ -4812,7 +3536,7 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1740652",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
       "_i18n": {
         "en": {
           "name": "Khok Phanom Di",
@@ -4823,7 +3547,56 @@ window.PPH_CONTENT = {
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 11095
+      "id": 11095,
+      "kind": "landmark"
+    },
+    {
+      "id": 21091,
+      "region": "ชลบุรี",
+      "name": "ครัวเซิร์ฟ ซีฟู้ด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ครัวเซิร์ฟ ซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ครัวเซิร์ฟ ซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21074,
+      "region": "ชลบุรี",
+      "name": "Vanvela Cafe & Space",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Vanvela Cafe & Space",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Vanvela Cafe & Space",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "ชลบุรี",
@@ -4835,7 +3608,7 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13025703",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
       "_i18n": {
         "en": {
           "name": "Mueang Phra Rot",
@@ -4846,76 +3619,1088 @@ window.PPH_CONTENT = {
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 11096
+      "id": 11096,
+      "kind": "landmark"
     },
     {
+      "id": 21031,
       "region": "ชลบุรี",
-      "name": "วัดชัยมงคล (เมืองพัทยา)",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "สวนน้ำรามายณะ",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
       "_i18n": {
         "en": {
-          "name": "วัดชัยมงคล (เมืองพัทยา)",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+          "name": "สวนน้ำรามายณะ",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดชัยมงคล (เมืองพัทยา)",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "สวนน้ำรามายณะ",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 11097
+      }
     },
     {
+      "id": 21092,
       "region": "ชลบุรี",
-      "name": "วัดเกาะจันทน์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "เรือนไทยซีฟู้ด",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
       "_i18n": {
         "en": {
-          "name": "วัดเกาะจันทน์",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+          "name": "เรือนไทยซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดเกาะจันทน์",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "เรือนไทยซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 11098
+      }
     },
     {
+      "id": 21075,
       "region": "ชลบุรี",
-      "name": "วัดเจ็ดเนิน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "Great & Grand Sweet Destination",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
       "_i18n": {
         "en": {
-          "name": "วัดเจ็ดเนิน",
-          "description": "A place to explore in Chonburi. Check opening hours before visiting."
+          "name": "Great & Grand Sweet Destination",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดเจ็ดเนิน",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "Great & Grand Sweet Destination",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 11099
+      }
+    },
+    {
+      "id": 21032,
+      "region": "ชลบุรี",
+      "name": "อันเดอร์วอเตอร์เวิลด์ พัทยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "อันเดอร์วอเตอร์เวิลด์ พัทยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "อันเดอร์วอเตอร์เวิลด์ พัทยา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21033,
+      "region": "ชลบุรี",
+      "name": "เกาะขาม สัตหีบ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "เกาะขาม สัตหีบ",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "เกาะขาม สัตหีบ",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21093,
+      "region": "ชลบุรี",
+      "name": "บ้านอำเภอซีฟู้ด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "บ้านอำเภอซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "บ้านอำเภอซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21076,
+      "region": "ชลบุรี",
+      "name": "The Chocolate Factory Pattaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "The Chocolate Factory Pattaya",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "The Chocolate Factory Pattaya",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 21034,
+      "region": "ชลบุรี",
+      "name": "เกาะแสมสาร",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "เกาะแสมสาร",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "เกาะแสมสาร",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21035,
+      "region": "ชลบุรี",
+      "name": "พิพิธภัณฑ์ธรรมชาติวิทยาเกาะและทะเลไทย",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑ์ธรรมชาติวิทยาเกาะและทะเลไทย",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑ์ธรรมชาติวิทยาเกาะและทะเลไทย",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21094,
+      "region": "ชลบุรี",
+      "name": "เจ๊แดงซีฟู้ด บางแสน",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "เจ๊แดงซีฟู้ด บางแสน",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "เจ๊แดงซีฟู้ด บางแสน",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21077,
+      "region": "ชลบุรี",
+      "name": "La Baguette Pattaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "La Baguette Pattaya",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "La Baguette Pattaya",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 21036,
+      "region": "ชลบุรี",
+      "name": "ศาลเจ้าหน่าจาซาไท้จื้อ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ศาลเจ้าหน่าจาซาไท้จื้อ",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ศาลเจ้าหน่าจาซาไท้จื้อ",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21037,
+      "region": "ชลบุรี",
+      "name": "จุดชมวิวเขาพระตำหนัก",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "จุดชมวิวเขาพระตำหนัก",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "จุดชมวิวเขาพระตำหนัก",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21095,
+      "region": "ชลบุรี",
+      "name": "ข้าวต้มปลาแปดริ้ว พัทยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ข้าวต้มปลาแปดริ้ว พัทยา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ข้าวต้มปลาแปดริ้ว พัทยา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21078,
+      "region": "ชลบุรี",
+      "name": "Skoop Beach Cafe Pattaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Skoop Beach Cafe Pattaya",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Skoop Beach Cafe Pattaya",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 21038,
+      "region": "ชลบุรี",
+      "name": "หาดนาจอมเทียน",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "หาดนาจอมเทียน",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "หาดนาจอมเทียน",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21039,
+      "region": "ชลบุรี",
+      "name": "หาดนางรำ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "หาดนางรำ",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "หาดนางรำ",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21096,
+      "region": "ชลบุรี",
+      "name": "Indian By Nature",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Indian By Nature",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Indian By Nature",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21079,
+      "region": "ชลบุรี",
+      "name": "Rain Forest Cafe Pattaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.grab.com/th/en/blog/15-best-cafes-in-pattaya/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Rain Forest Cafe Pattaya",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Rain Forest Cafe Pattaya",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 21040,
+      "region": "ชลบุรี",
+      "name": "หาดเตยงาม",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "หาดเตยงาม",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "หาดเตยงาม",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21041,
+      "region": "ชลบุรี",
+      "name": "ตลาดลานโพธิ์นาเกลือ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดลานโพธิ์นาเกลือ",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ตลาดลานโพธิ์นาเกลือ",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21097,
+      "region": "ชลบุรี",
+      "name": "Horizon Rooftop Restaurant Pattaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Horizon Rooftop Restaurant Pattaya",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Horizon Rooftop Restaurant Pattaya",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21042,
+      "region": "ชลบุรี",
+      "name": "ถนนคนเดินพัทยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ถนนคนเดินพัทยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ถนนคนเดินพัทยา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21043,
+      "region": "ชลบุรี",
+      "name": "ท่าเรือแหลมบาลีฮาย",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ท่าเรือแหลมบาลีฮาย",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ท่าเรือแหลมบาลีฮาย",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21098,
+      "region": "ชลบุรี",
+      "name": "The Glass House Na Jomtien",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "The Glass House Na Jomtien",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "The Glass House Na Jomtien",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21044,
+      "region": "ชลบุรี",
+      "name": "สวนไทยพัทยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "สวนไทยพัทยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "สวนไทยพัทยา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21045,
+      "region": "ชลบุรี",
+      "name": "เลเจนด์ สยาม พัทยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "เลเจนด์ สยาม พัทยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "เลเจนด์ สยาม พัทยา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21099,
+      "region": "ชลบุรี",
+      "name": "Suttangrak Pattaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://guide.michelin.com/en/th/chon-buri-region/restaurants",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "Suttangrak Pattaya",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Suttangrak Pattaya",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 21046,
+      "region": "ชลบุรี",
+      "name": "แกรนด์แคนยอน ชลบุรี",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "แกรนด์แคนยอน ชลบุรี",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "แกรนด์แคนยอน ชลบุรี",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21047,
+      "region": "ชลบุรี",
+      "name": "สะพานชลมารควิถี",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "สะพานชลมารควิถี",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "สะพานชลมารควิถี",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21048,
+      "region": "ชลบุรี",
+      "name": "ศูนย์ศึกษาธรรมชาติป่าชายเลน ชลบุรี",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ศูนย์ศึกษาธรรมชาติป่าชายเลน ชลบุรี",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ศูนย์ศึกษาธรรมชาติป่าชายเลน ชลบุรี",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21049,
+      "region": "ชลบุรี",
+      "name": "หาดวอนนภา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "หาดวอนนภา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "หาดวอนนภา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21050,
+      "region": "ชลบุรี",
+      "name": "แหลมแท่น",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "แหลมแท่น",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "แหลมแท่น",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21051,
+      "region": "ชลบุรี",
+      "name": "น้ำตกชันตาเถร",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "น้ำตกชันตาเถร",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "น้ำตกชันตาเถร",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21052,
+      "region": "ชลบุรี",
+      "name": "อ่างเก็บน้ำบางพระ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "อ่างเก็บน้ำบางพระ",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "อ่างเก็บน้ำบางพระ",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21053,
+      "region": "ชลบุรี",
+      "name": "เจพาร์ค ศรีราชา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "เจพาร์ค ศรีราชา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "เจพาร์ค ศรีราชา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21054,
+      "region": "ชลบุรี",
+      "name": "ศาลเจ้าพ่อเขาใหญ่ เกาะสีชัง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ศาลเจ้าพ่อเขาใหญ่ เกาะสีชัง",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ศาลเจ้าพ่อเขาใหญ่ เกาะสีชัง",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21055,
+      "region": "ชลบุรี",
+      "name": "หาดถ้ำพัง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "หาดถ้ำพัง",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "หาดถ้ำพัง",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21056,
+      "region": "ชลบุรี",
+      "name": "พิพิธภัณฑ์หมีเท็ดดี้ พัทยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑ์หมีเท็ดดี้ พัทยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑ์หมีเท็ดดี้ พัทยา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21057,
+      "region": "ชลบุรี",
+      "name": "ตลาดจีนโบราณบ้านชากแง้ว",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดจีนโบราณบ้านชากแง้ว",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ตลาดจีนโบราณบ้านชากแง้ว",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21058,
+      "region": "ชลบุรี",
+      "name": "ซิลเวอร์เลค",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ซิลเวอร์เลค",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ซิลเวอร์เลค",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21059,
+      "region": "ชลบุรี",
+      "name": "เรือหลวงจักรีนฤเบศร",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "เรือหลวงจักรีนฤเบศร",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "เรือหลวงจักรีนฤเบศร",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21060,
+      "region": "ชลบุรี",
+      "name": "ศูนย์อนุรักษ์พันธุ์เต่าทะเล สัตหีบ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ศูนย์อนุรักษ์พันธุ์เต่าทะเล สัตหีบ",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ศูนย์อนุรักษ์พันธุ์เต่าทะเล สัตหีบ",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21061,
+      "region": "ชลบุรี",
+      "name": "อ่างเก็บน้ำคลองหลวง รัชชโลทร",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "อ่างเก็บน้ำคลองหลวง รัชชโลทร",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "อ่างเก็บน้ำคลองหลวง รัชชโลทร",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 21062,
+      "region": "ชลบุรี",
+      "name": "ตลาดจักสาน พนัสนิคม",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chon-buri-pattaya-3-days",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ชลบุรี",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดจักสาน พนัสนิคม",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ตลาดจักสาน พนัสนิคม",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "ระยอง",
@@ -4927,7 +4712,7 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1073840",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
           "name": "Ko Samet",
@@ -4938,790 +4723,8 @@ window.PPH_CONTENT = {
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12000
-    },
-    {
-      "region": "ระยอง",
-      "name": "หาดแม่รำพึง",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "หาดแม่รำพึง",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดแม่รำพึง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12001
-    },
-    {
-      "region": "ระยอง",
-      "name": "หาดแสงจันทร์",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Saeng_Chan_Beach_in_the_morning.jpg",
-      "author": "Aomkornlng",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109849982",
-      "_i18n": {
-        "en": {
-          "name": "Saeng Chan Beach",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดแสงจันทร์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12002,
-      "sprite": {
-        "y": 0,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "แหลมแม่พิมพ์",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B8%A1%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B9%8C%20Calm%20sea%20Lam%20mea%20pim%20-%20panoramio%20%281%29.jpg",
-      "author": "Thaweesak Churasri",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/wiki/Q112667700",
-      "_i18n": {
-        "en": {
-          "name": "Laem Mae Phim",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "แหลมแม่พิมพ์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12003,
-      "sprite": {
-        "y": 0,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "หาดสวนสน",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "หาดสวนสน",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดสวนสน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12004
-    },
-    {
-      "region": "ระยอง",
-      "name": "หาดพลา",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "หาดพลา",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดพลา",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12005
-    },
-    {
-      "region": "ระยอง",
-      "name": "หาดพยูน",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "หาดพยูน",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดพยูน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12006
-    },
-    {
-      "region": "ระยอง",
-      "name": "หาดน้ำริน",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "หาดน้ำริน",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดน้ำริน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12007
-    },
-    {
-      "region": "ระยอง",
-      "name": "หาดแหลมเจริญ",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "หาดแหลมเจริญ",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดแหลมเจริญ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12008
-    },
-    {
-      "region": "ระยอง",
-      "name": "อ่าววงเดือน",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "อ่าววงเดือน",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "อ่าววงเดือน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12009
-    },
-    {
-      "region": "ระยอง",
-      "name": "อ่าวไผ่",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "อ่าวไผ่",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "อ่าวไผ่",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12010
-    },
-    {
-      "region": "ระยอง",
-      "name": "หาดทรายแก้ว",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "หาดทรายแก้ว",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "หาดทรายแก้ว",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12011
-    },
-    {
-      "region": "ระยอง",
-      "name": "เกาะมันใน",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q49647058",
-      "_i18n": {
-        "en": {
-          "name": "Ko Man Nai",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "曼奈岛",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12012
-    },
-    {
-      "region": "ระยอง",
-      "name": "เกาะมันกลาง",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "เกาะมันกลาง",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "เกาะมันกลาง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12013
-    },
-    {
-      "region": "ระยอง",
-      "name": "เกาะมันนอก",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q23581813",
-      "_i18n": {
-        "en": {
-          "name": "Ko Man Nok",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "เกาะมันนอก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12014
-    },
-    {
-      "region": "ระยอง",
-      "name": "เกาะทะลุ",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q49647642",
-      "_i18n": {
-        "en": {
-          "name": "เกาะทะลุ",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "เกาะทะลุ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12015
-    },
-    {
-      "region": "ระยอง",
-      "name": "เกาะกุฎี",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q49646862",
-      "_i18n": {
-        "en": {
-          "name": "เกาะกุฎี",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "เกาะกุฎี",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12016
-    },
-    {
-      "region": "ระยอง",
-      "name": "อุทยานแห่งชาติเขาแหลมหญ้า-หมู่เกาะเสม็ด",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:National%20Park%20sign.jpg",
-      "author": "M.inse31",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1551842",
-      "_i18n": {
-        "en": {
-          "name": "Khao Laem Ya – Mu Ko Samet National Park",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "อุทยานแห่งชาติเขาแหลมหญ้า-หมู่เกาะเสม็ด",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12017,
-      "sprite": {
-        "y": 0,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "อุทยานแห่งชาติเขาชะเมา-เขาวง",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Forest%20Khao%20Chamao.jpg",
-      "author": "Yoshifumi Iwata",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1968829",
-      "_i18n": {
-        "en": {
-          "name": "Khao Chamao – Khao Wong National Park",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "อุทยานแห่งชาติเขาชะเมา-เขาวง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12018,
-      "sprite": {
-        "y": 0,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "น้ำตกเขาชะเมา",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q34846440",
-      "_i18n": {
-        "en": {
-          "name": "Nam Tok Khao Chamao",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "น้ำตกเขาชะเมา",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12019
-    },
-    {
-      "region": "ระยอง",
-      "name": "น้ำตกคลองปลาก้าง",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "น้ำตกคลองปลาก้าง",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "น้ำตกคลองปลาก้าง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12020
-    },
-    {
-      "region": "ระยอง",
-      "name": "ทุ่งโปรงทอง",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "ทุ่งโปรงทอง",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "ทุ่งโปรงทอง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12021
-    },
-    {
-      "region": "ระยอง",
-      "name": "สวนพฤกษศาสตร์ระยอง",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "สวนพฤกษศาสตร์ระยอง",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "สวนพฤกษศาสตร์ระยอง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12022
-    },
-    {
-      "region": "ระยอง",
-      "name": "ถนนยมจินดา",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "ถนนยมจินดา",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "ถนนยมจินดา",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12023
-    },
-    {
-      "region": "ระยอง",
-      "name": "พระเจดีย์กลางน้ำ",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "พระเจดีย์กลางน้ำ",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "พระเจดีย์กลางน้ำ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12024
-    },
-    {
-      "region": "ระยอง",
-      "name": "อนุสาวรีย์สุนทรภู่",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13023633",
-      "_i18n": {
-        "en": {
-          "name": "Sunthorn Phu Memorial",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "อนุสาวรีย์สุนทรภู่",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12025
-    },
-    {
-      "region": "ระยอง",
-      "name": "อนุสรณ์เรือรบหลวงประแส",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "อนุสรณ์เรือรบหลวงประแส",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "อนุสรณ์เรือรบหลวงประแส",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12026
-    },
-    {
-      "region": "ระยอง",
-      "name": "สถานแสดงพันธุ์สัตว์น้ำระยอง",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "สถานแสดงพันธุ์สัตว์น้ำระยอง",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "สถานแสดงพันธุ์สัตว์น้ำระยอง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12027
-    },
-    {
-      "region": "ระยอง",
-      "name": "พิพิธภัณฑ์หนังใหญ่วัดบ้านดอน",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "พิพิธภัณฑ์หนังใหญ่วัดบ้านดอน",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "พิพิธภัณฑ์หนังใหญ่วัดบ้านดอน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12028
-    },
-    {
-      "region": "ระยอง",
-      "name": "พิพิธภัณฑ์บ้านครูกัง",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "พิพิธภัณฑ์บ้านครูกัง",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "พิพิธภัณฑ์บ้านครูกัง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12029
-    },
-    {
-      "region": "ระยอง",
-      "name": "สวนสุภัทราแลนด์",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "สวนสุภัทราแลนด์",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "สวนสุภัทราแลนด์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12030
-    },
-    {
-      "region": "ระยอง",
-      "name": "สวนลุงทองใบ",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "สวนลุงทองใบ",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "สวนลุงทองใบ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12031
-    },
-    {
-      "region": "ระยอง",
-      "name": "สวนละไม",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "สวนละไม",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "สวนละไม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12032
-    },
-    {
-      "region": "ระยอง",
-      "name": "ตลาดบ้านเพ",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/rayong/465",
-      "_i18n": {
-        "en": {
-          "name": "ตลาดบ้านเพ",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "ตลาดบ้านเพ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12033
+      "id": 12000,
+      "kind": "landmark"
     },
     {
       "region": "ระยอง",
@@ -5733,7 +4736,7 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1702650",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/Rayong/465",
       "_i18n": {
         "en": {
           "name": "Wat Pa Pradu",
@@ -5750,7 +4753,110 @@ window.PPH_CONTENT = {
         "x": 6,
         "cols": 8,
         "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "region": "ระยอง",
+      "name": "หาดแม่รำพึง",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "หาดแม่รำพึง",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "หาดแม่รำพึง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12001,
+      "kind": "landmark"
+    },
+    {
+      "id": 22075,
+      "region": "ระยอง",
+      "name": "บ้านครัวประมง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "บ้านครัวประมง",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "บ้านครัวประมง",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
       }
+    },
+    {
+      "id": 22049,
+      "region": "ระยอง",
+      "name": "พริ้ว แอนด์ เพลย์ Priw & Play",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "พริ้ว แอนด์ เพลย์ Priw & Play",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "พริ้ว แอนด์ เพลย์ Priw & Play",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "หาดแสงจันทร์",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Saeng_Chan_Beach_in_the_morning.jpg",
+      "author": "Aomkornlng",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "Saeng Chan Beach",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "หาดแสงจันทร์",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12002,
+      "sprite": {
+        "y": 0,
+        "x": 2,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "landmark"
     },
     {
       "region": "ระยอง",
@@ -5762,7 +4868,7 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2552279",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/Rayong/465",
       "_i18n": {
         "en": {
           "name": "Wat Lum Mahachai Chumphon",
@@ -5779,559 +4885,90 @@ window.PPH_CONTENT = {
         "x": 7,
         "cols": 8,
         "rows": 6
-      }
+      },
+      "kind": "temple"
     },
     {
       "region": "ระยอง",
-      "name": "วัดกองดิน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "แหลมแม่พิมพ์",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%B4%E0%B8%A2%E0%B8%9B%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%B4%E0%B8%95.jpg",
-      "author": "Watkongdin team",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B8%A1%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B9%8C%20Calm%20sea%20Lam%20mea%20pim%20-%20panoramio%20%281%29.jpg",
+      "author": "Thaweesak Churasri",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004157",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Kong Din",
+          "name": "Laem Mae Phim",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดกองดิน",
+          "name": "แหลมแม่พิมพ์",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12036,
+      "id": 12003,
       "sprite": {
-        "y": 1,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดหนองกันเกรา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bot%20of%20Wat%20Nong%20Kankrao%20-%20Klaeng%20Thailand.jpg",
-      "author": "Ian Smith",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108916197",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nong Kankrao",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหนองกันเกรา",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12037,
-      "sprite": {
-        "y": 1,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดตะพงใน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%95%E0%B8%B0%E0%B8%9E%E0%B8%87%E0%B9%83%E0%B8%99.jpg",
-      "author": "FrameHotep",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q112208987",
-      "_i18n": {
-        "en": {
-          "name": "Wat Taphong Nai",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดตะพงใน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12038,
-      "sprite": {
-        "y": 1,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดบ้านค่าย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%A2DSC%200009.jpg",
-      "author": "Cat2you",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q104163400",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ban Khai",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบ้านค่าย",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12039,
-      "sprite": {
-        "y": 1,
+        "y": 0,
         "x": 3,
         "cols": 8,
         "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "id": 22076,
+      "region": "ระยอง",
+      "name": "ครัวลุงระ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "ครัวลุงระ",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ครัวลุงระ",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22050,
+      "region": "ระยอง",
+      "name": "Seaseoul Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "Seaseoul Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Seaseoul Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
       }
     },
     {
       "region": "ระยอง",
-      "name": "วัดโขดทิมทาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%28%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%29%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%82%E0%B8%94%E0%B8%97%E0%B8%B4%E0%B8%A1%E0%B8%97%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.JPG",
-      "author": "Panupong Chonswat",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q104164645",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khot Thimtharam",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดโขดทิมทาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12040,
-      "sprite": {
-        "y": 1,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดนาตาขวัญ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B8%B2%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8DDSC%200043.jpg",
-      "author": "Cat2you",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q104163885",
-      "_i18n": {
-        "en": {
-          "name": "Wat Na Ta Khwan",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดนาตาขวัญ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12041,
-      "sprite": {
-        "y": 1,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดราชบัลลังก์ประดิษฐาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%A5%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B9%8C.jpg",
-      "author": "FrameHotep",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q112193922",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ratchabanlang Pradittharam",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดราชบัลลังก์ประดิษฐาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12042,
-      "sprite": {
-        "y": 1,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดตาขัน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q122918815",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ta Khan",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดตาขัน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12043
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดหวายกรอง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q122919275",
-      "_i18n": {
-        "en": {
-          "name": "Wat Wai Krong",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหวายกรอง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12044
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดเขาตลาดสิงหเสนี",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q111987353",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khao Talat Singseni",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเขาตลาดสิงหเสนี",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12045
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดเนินฆ้อ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q124416650",
-      "_i18n": {
-        "en": {
-          "name": "Wat Noen Kho",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเนินฆ้อ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12046
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดทุ่งควายกิน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q124417320",
-      "_i18n": {
-        "en": {
-          "name": "Wat Thung Khwai Kin",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดทุ่งควายกิน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12047
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดท่ามะกอก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q114998217",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tha Makok",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดท่ามะกอก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12048
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดยางงาม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109007307",
-      "_i18n": {
-        "en": {
-          "name": "Wat Yang Ngam",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดยางงาม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12049
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดศรีวโนภาส",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q115686181",
-      "_i18n": {
-        "en": {
-          "name": "Wat Si Wanophat",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดศรีวโนภาส",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12050
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดตะพงนอก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q112209001",
-      "_i18n": {
-        "en": {
-          "name": "Wat Taphong Nok",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดตะพงนอก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12051
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดพลา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q18744503",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phla",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดพลา",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12052
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดทับมา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q18745025",
-      "_i18n": {
-        "en": {
-          "name": "Wat Thapma",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดทับมา",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12053
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดวังหว้า",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q115491600",
-      "_i18n": {
-        "en": {
-          "name": "Wat Wang Wa",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดวังหว้า",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12054
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดเกาะเสม็ด",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108419358",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ko Samet",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเกาะเสม็ด",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12055
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดบ้านเก่า",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q114929412",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ban Kao",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบ้านเก่า",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12056
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดตะเคียนงาม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q110975752",
-      "_i18n": {
-        "en": {
-          "name": "Wat Takhian Ngam",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดตะเคียนงาม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12057
-    },
-    {
-      "region": "ระยอง",
-      "name": "สวนศรีเมือง",
+      "name": "หาดสวนสน",
       "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
@@ -6339,41 +4976,19 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13022367",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Suan Si Mueang",
+          "name": "หาดสวนสน",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "สวนศรีเมือง",
+          "name": "หาดสวนสน",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12058
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดปากน้ำ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q112209008",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pak Nam",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดปากน้ำ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12059
+      "id": 12004,
+      "kind": "landmark"
     },
     {
       "region": "ระยอง",
@@ -6385,7 +5000,7 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q109600627",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
           "name": "Wat Lahan Rai",
@@ -6396,214 +5011,1484 @@ window.PPH_CONTENT = {
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12060
+      "id": 12060,
+      "kind": "temple"
     },
     {
       "region": "ระยอง",
-      "name": "วัดเขาน้อย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "หาดพลา",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q25538441",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Khao Noi",
+          "name": "หาดพลา",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดเขาน้อย",
+          "name": "หาดพลา",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12061
+      "id": 12005,
+      "kind": "landmark"
+    },
+    {
+      "id": 22077,
+      "region": "ระยอง",
+      "name": "นายดลมะขามเฒ่า ระยอง ๒๕๓๙",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "นายดลมะขามเฒ่า ระยอง ๒๕๓๙",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "นายดลมะขามเฒ่า ระยอง ๒๕๓๙",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22051,
+      "region": "ระยอง",
+      "name": "สน คาเฟ่ระยอง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "สน คาเฟ่ระยอง",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "สน คาเฟ่ระยอง",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "ระยอง",
-      "name": "วัดเขากะโดน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "หาดพยูน",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q124655082",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Khao Kadon",
+          "name": "หาดพยูน",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดเขากะโดน",
+          "name": "หาดพยูน",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12062
+      "id": 12006,
+      "kind": "landmark"
+    },
+    {
+      "id": 22003,
+      "region": "ระยอง",
+      "name": "วัดถ้ำเขาประทุน",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "temple",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "featured": false,
+      "description": "แหล่งท่องเที่ยวด้านศิลปะและวัฒนธรรม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "วัดถ้ำเขาประทุน",
+          "description": "Cultural and architectural attraction."
+        },
+        "zh": {
+          "name": "วัดถ้ำเขาประทุน",
+          "description": "文化与建筑旅游景点。"
+        }
+      }
     },
     {
       "region": "ระยอง",
-      "name": "วัดสมมติเทพฐาปนาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "หาดน้ำริน",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q114614230",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Sommottithep Thapanaram",
+          "name": "หาดน้ำริน",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดสมมติเทพฐาปนาราม",
+          "name": "หาดน้ำริน",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12063
+      "id": 12007,
+      "kind": "landmark"
+    },
+    {
+      "id": 22078,
+      "region": "ระยอง",
+      "name": "เด็ดเอร็ด ระยอง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "เด็ดเอร็ด ระยอง",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "เด็ดเอร็ด ระยอง",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22052,
+      "region": "ระยอง",
+      "name": "Content Mountain Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "Content Mountain Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Content Mountain Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "ระยอง",
-      "name": "วัดหนองโบสถ์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "หาดแหลมเจริญ",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q138427102",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Nong Bot",
+          "name": "หาดแหลมเจริญ",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดหนองโบสถ์",
+          "name": "หาดแหลมเจริญ",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12064
+      "id": 12008,
+      "kind": "landmark"
     },
     {
       "region": "ระยอง",
-      "name": "วัดละหารใหญ่",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "อ่าววงเดือน",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q113961370",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Lahan Yai",
+          "name": "อ่าววงเดือน",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดละหารใหญ่",
+          "name": "อ่าววงเดือน",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12065
+      "id": 12009,
+      "kind": "landmark"
+    },
+    {
+      "id": 22079,
+      "region": "ระยอง",
+      "name": "เจ๊ยินดี ซีฟู้ด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "เจ๊ยินดี ซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "เจ๊ยินดี ซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22053,
+      "region": "ระยอง",
+      "name": "ZUPER NOVA",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "ZUPER NOVA",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "ZUPER NOVA",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "ระยอง",
-      "name": "วัดพลงไสว",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "อ่าวไผ่",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q142269705",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Phlong Sawai",
+          "name": "อ่าวไผ่",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดพลงไสว",
+          "name": "อ่าวไผ่",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12066
+      "id": 12010,
+      "kind": "landmark"
     },
     {
       "region": "ระยอง",
-      "name": "วัดตะเคียนทอง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "หาดทรายแก้ว",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q27030939",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Takhian Thong",
+          "name": "หาดทรายแก้ว",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดตะเคียนทอง",
+          "name": "หาดทรายแก้ว",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12067
+      "id": 12011,
+      "kind": "landmark"
+    },
+    {
+      "id": 22080,
+      "region": "ระยอง",
+      "name": "ร้านอาหารเชย",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "ร้านอาหารเชย",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ร้านอาหารเชย",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22054,
+      "region": "ระยอง",
+      "name": "หลานเอก คอฟฟี่เฮาส์",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "หลานเอก คอฟฟี่เฮาส์",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "หลานเอก คอฟฟี่เฮาส์",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "ระยอง",
-      "name": "วัดสารนารถธรรมาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "เกาะมันใน",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1295011",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Saranat Thammaram",
+          "name": "Ko Man Nai",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดสารนารถธรรมาราม",
+          "name": "曼奈岛",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12068
+      "id": 12012,
+      "kind": "landmark"
     },
     {
       "region": "ระยอง",
-      "name": "วัดแลง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "เกาะมันกลาง",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108442949",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
-          "name": "Wat Laeng",
+          "name": "เกาะมันกลาง",
           "description": "A place to explore in Rayong. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดแลง",
+          "name": "เกาะมันกลาง",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12069
+      "id": 12013,
+      "kind": "landmark"
+    },
+    {
+      "id": 22081,
+      "region": "ระยอง",
+      "name": "ร้านต้นกระบก",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "ร้านต้นกระบก",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ร้านต้นกระบก",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22055,
+      "region": "ระยอง",
+      "name": "Holiday Specialty Coffee & Beach Bar",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "Holiday Specialty Coffee & Beach Bar",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Holiday Specialty Coffee & Beach Bar",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "เกาะมันนอก",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "Ko Man Nok",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "เกาะมันนอก",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12014,
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "เกาะทะลุ",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "เกาะทะลุ",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "เกาะทะลุ",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12015,
+      "kind": "landmark"
+    },
+    {
+      "id": 22082,
+      "region": "ระยอง",
+      "name": "บ้านระเบียงไม้",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "บ้านระเบียงไม้",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "บ้านระเบียงไม้",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22056,
+      "region": "ระยอง",
+      "name": "Guss Coffee",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "Guss Coffee",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Guss Coffee",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "เกาะกุฎี",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "เกาะกุฎี",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "เกาะกุฎี",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12016,
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "อุทยานแห่งชาติเขาแหลมหญ้า-หมู่เกาะเสม็ด",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:National%20Park%20sign.jpg",
+      "author": "M.inse31",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "Khao Laem Ya – Mu Ko Samet National Park",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "อุทยานแห่งชาติเขาแหลมหญ้า-หมู่เกาะเสม็ด",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12017,
+      "sprite": {
+        "y": 0,
+        "x": 4,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "id": 22083,
+      "region": "ระยอง",
+      "name": "ครัวย่าฉิม",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "ครัวย่าฉิม",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ครัวย่าฉิม",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22057,
+      "region": "ระยอง",
+      "name": "Wisp Cafe Rayong",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "Wisp Cafe Rayong",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Wisp Cafe Rayong",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "อุทยานแห่งชาติเขาชะเมา-เขาวง",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Forest%20Khao%20Chamao.jpg",
+      "author": "Yoshifumi Iwata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "Khao Chamao – Khao Wong National Park",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "อุทยานแห่งชาติเขาชะเมา-เขาวง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12018,
+      "sprite": {
+        "y": 0,
+        "x": 5,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "น้ำตกเขาชะเมา",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "Nam Tok Khao Chamao",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "น้ำตกเขาชะเมา",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12019,
+      "kind": "landmark"
+    },
+    {
+      "id": 22084,
+      "region": "ระยอง",
+      "name": "อาหาร ป.แกงป่า",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "อาหาร ป.แกงป่า",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "อาหาร ป.แกงป่า",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22058,
+      "region": "ระยอง",
+      "name": "LOT89 Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "LOT89 Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "LOT89 Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "น้ำตกคลองปลาก้าง",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "น้ำตกคลองปลาก้าง",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "น้ำตกคลองปลาก้าง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12020,
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "ทุ่งโปรงทอง",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "ทุ่งโปรงทอง",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "ทุ่งโปรงทอง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12021,
+      "kind": "landmark"
+    },
+    {
+      "id": 22085,
+      "region": "ระยอง",
+      "name": "ร้านทะเลธารา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "ร้านทะเลธารา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ร้านทะเลธารา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22059,
+      "region": "ระยอง",
+      "name": "DEE KAFE",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "DEE KAFE",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "DEE KAFE",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "สวนพฤกษศาสตร์ระยอง",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "สวนพฤกษศาสตร์ระยอง",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "สวนพฤกษศาสตร์ระยอง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12022,
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "ถนนยมจินดา",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "ถนนยมจินดา",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "ถนนยมจินดา",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12023,
+      "kind": "landmark"
+    },
+    {
+      "id": 22086,
+      "region": "ระยอง",
+      "name": "ครัวแกงเผ็ด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "ครัวแกงเผ็ด",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ครัวแกงเผ็ด",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22060,
+      "region": "ระยอง",
+      "name": "Cafe Kantary By The Sea",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "Cafe Kantary By The Sea",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Cafe Kantary By The Sea",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "พระเจดีย์กลางน้ำ",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "พระเจดีย์กลางน้ำ",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "พระเจดีย์กลางน้ำ",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12024,
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "อนุสาวรีย์สุนทรภู่",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "Sunthorn Phu Memorial",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "อนุสาวรีย์สุนทรภู่",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12025,
+      "kind": "landmark"
+    },
+    {
+      "id": 22087,
+      "region": "ระยอง",
+      "name": "บ้านไร่สายลม",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "บ้านไร่สายลม",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "บ้านไร่สายลม",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22061,
+      "region": "ระยอง",
+      "name": "The Creeper House",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "The Creeper House",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "The Creeper House",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "อนุสรณ์เรือรบหลวงประแส",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "อนุสรณ์เรือรบหลวงประแส",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "อนุสรณ์เรือรบหลวงประแส",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12026,
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "สถานแสดงพันธุ์สัตว์น้ำระยอง",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "สถานแสดงพันธุ์สัตว์น้ำระยอง",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "สถานแสดงพันธุ์สัตว์น้ำระยอง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12027,
+      "kind": "landmark"
+    },
+    {
+      "id": 22088,
+      "region": "ระยอง",
+      "name": "เจ๊ต่ายปูเป็นซีฟู้ด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "เจ๊ต่ายปูเป็นซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "เจ๊ต่ายปูเป็นซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22062,
+      "region": "ระยอง",
+      "name": "The Bizarre Island",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "The Bizarre Island",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "The Bizarre Island",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "พิพิธภัณฑ์หนังใหญ่วัดบ้านดอน",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑ์หนังใหญ่วัดบ้านดอน",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑ์หนังใหญ่วัดบ้านดอน",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12028,
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "พิพิธภัณฑ์บ้านครูกัง",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑ์บ้านครูกัง",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑ์บ้านครูกัง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12029,
+      "kind": "landmark"
+    },
+    {
+      "id": 22089,
+      "region": "ระยอง",
+      "name": "Bua Terrace Cuisine & Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "Bua Terrace Cuisine & Cafe",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Bua Terrace Cuisine & Cafe",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22063,
+      "region": "ระยอง",
+      "name": "ราย็อง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "ราย็อง",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "ราย็อง",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "สวนสุภัทราแลนด์",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "สวนสุภัทราแลนด์",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "สวนสุภัทราแลนด์",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12030,
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "สวนลุงทองใบ",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "สวนลุงทองใบ",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "สวนลุงทองใบ",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12031,
+      "kind": "landmark"
+    },
+    {
+      "id": 22090,
+      "region": "ระยอง",
+      "name": "วารีซีฟู้ด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "วารีซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "วารีซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22064,
+      "region": "ระยอง",
+      "name": "Haus Coffee and Space",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.staysabai.com/cafes-in-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "Haus Coffee and Space",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Haus Coffee and Space",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "สวนละไม",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "สวนละไม",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "สวนละไม",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12032,
+      "kind": "landmark"
+    },
+    {
+      "region": "ระยอง",
+      "name": "ตลาดบ้านเพ",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดบ้านเพ",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "ตลาดบ้านเพ",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12033,
+      "kind": "landmark"
+    },
+    {
+      "id": 22091,
+      "region": "ระยอง",
+      "name": "Cherocco Beach Club",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "Cherocco Beach Club",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Cherocco Beach Club",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22065,
+      "region": "ระยอง",
+      "name": "มาร์ซี แอท สุชาดา ระยอง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "มาร์ซี แอท สุชาดา ระยอง",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "มาร์ซี แอท สุชาดา ระยอง",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "ระยอง",
+      "name": "สวนศรีเมือง",
+      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "featured": false,
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
+      "_i18n": {
+        "en": {
+          "name": "Suan Si Mueang",
+          "description": "A place to explore in Rayong. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "สวนศรีเมือง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 12058,
+      "kind": "landmark"
     },
     {
       "region": "ระยอง",
@@ -6615,7 +6500,7 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q34676849",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
           "name": "Nam Tok Thammarot",
@@ -6626,7 +6511,56 @@ window.PPH_CONTENT = {
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12070
+      "id": 12070,
+      "kind": "landmark"
+    },
+    {
+      "id": 22092,
+      "region": "ระยอง",
+      "name": "บ้านคุณชาย",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "บ้านคุณชาย",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "บ้านคุณชาย",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 22066,
+      "region": "ระยอง",
+      "name": "โอลด์เฮ้าส์ แอท ยมจินดา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
+      "_i18n": {
+        "en": {
+          "name": "โอลด์เฮ้าส์ แอท ยมจินดา",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "โอลด์เฮ้าส์ แอท ยมจินดา",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "ระยอง",
@@ -6638,7 +6572,7 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13580248",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "_i18n": {
         "en": {
           "name": "Khao Sip Ha Chan National Park",
@@ -6649,651 +6583,584 @@ window.PPH_CONTENT = {
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 12071
+      "id": 12071,
+      "kind": "landmark"
     },
     {
+      "id": 22041,
       "region": "ระยอง",
-      "name": "สวนรัชมังคลาภิาษก",
-      "description": "จุดหมายสำหรับเที่ยวชมในจังหวัดระยอง กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "จุดชมวิวเมืองระยอง เขาโบสถ์",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q49567040",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "สวนรัชมังคลาภิาษก",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "จุดชมวิวเมืองระยอง เขาโบสถ์",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "สวนรัชมังคลาภิาษก",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "จุดชมวิวเมืองระยอง เขาโบสถ์",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 12072
+      }
     },
     {
+      "id": 22093,
       "region": "ระยอง",
-      "name": "วัดซากผักกูด",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "เจ๊พรปักษ์ใต้ ซีฟู้ด",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดซากผักกูด",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "เจ๊พรปักษ์ใต้ ซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดซากผักกูด",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "เจ๊พรปักษ์ใต้ ซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 12073
+      }
     },
     {
+      "id": 22067,
       "region": "ระยอง",
-      "name": "วัดหนองบอน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "โซไซอิที คอฟฟี่ ระยอง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดหนองบอน",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "โซไซอิที คอฟฟี่ ระยอง",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดหนองบอน",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "โซไซอิที คอฟฟี่ ระยอง",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 12074
+      }
     },
     {
+      "id": 22042,
       "region": "ระยอง",
-      "name": "วัดคลองตาทัย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "ตลาดน้ำเกาะกลอย",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดคลองตาทัย",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "ตลาดน้ำเกาะกลอย",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดคลองตาทัย",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ตลาดน้ำเกาะกลอย",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 12075
+      }
     },
     {
+      "id": 22043,
       "region": "ระยอง",
-      "name": "วัดพนานิคม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "ศาลสมเด็จพระเจ้าตากสิน ระยอง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดพนานิคม",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "ศาลสมเด็จพระเจ้าตากสิน ระยอง",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดพนานิคม",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ศาลสมเด็จพระเจ้าตากสิน ระยอง",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 12076
+      }
     },
     {
+      "id": 22094,
       "region": "ระยอง",
-      "name": "วัดมะขามเดี่ยว",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "Crab House Seafood",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดมะขามเดี่ยว",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "Crab House Seafood",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดมะขามเดี่ยว",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "Crab House Seafood",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 12077
+      }
     },
     {
+      "id": 22068,
       "region": "ระยอง",
-      "name": "วัดหนองระกำ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "เหมือนฝัน คาเฟ่",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดหนองระกำ",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "เหมือนฝัน คาเฟ่",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดหนองระกำ",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "เหมือนฝัน คาเฟ่",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 12078
+      }
     },
     {
+      "id": 22044,
       "region": "ระยอง",
-      "name": "วัดนพเก้าพนาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "สวนสมุนไพรสมเด็จพระเทพฯ",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดนพเก้าพนาราม",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "สวนสมุนไพรสมเด็จพระเทพฯ",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดนพเก้าพนาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "สวนสมุนไพรสมเด็จพระเทพฯ",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 12079
+      }
     },
     {
+      "id": 22045,
       "region": "ระยอง",
-      "name": "วัดหนองหว้า",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "อ่างเก็บน้ำดอกกราย",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดหนองหว้า",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "อ่างเก็บน้ำดอกกราย",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดหนองหว้า",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "อ่างเก็บน้ำดอกกราย",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 12080
+      }
     },
     {
+      "id": 22095,
       "region": "ระยอง",
-      "name": "วัดอัษฎาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "ครัวครูหมู",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดอัษฎาราม",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "ครัวครูหมู",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดอัษฎาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ครัวครูหมู",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 12081
+      }
     },
     {
+      "id": 22069,
       "region": "ระยอง",
-      "name": "วัดกระเฉท",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "เลโล คอฟฟี่ สเปซ",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดกระเฉท",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "เลโล คอฟฟี่ สเปซ",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดกระเฉท",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "เลโล คอฟฟี่ สเปซ",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 12082
+      }
     },
     {
+      "id": 22046,
       "region": "ระยอง",
-      "name": "วัดมาบข่า",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "อุทยานสวนดอกไม้น้ำตกเขางวงช้าง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดมาบข่า",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "อุทยานสวนดอกไม้น้ำตกเขางวงช้าง",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดมาบข่า",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "อุทยานสวนดอกไม้น้ำตกเขางวงช้าง",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 12083
+      }
     },
     {
+      "id": 22047,
       "region": "ระยอง",
-      "name": "วัดเขาแกแล",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "สะพานรักษ์แสม",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดเขาแกแล",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "สะพานรักษ์แสม",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดเขาแกแล",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "สะพานรักษ์แสม",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 12084
+      }
     },
     {
+      "id": 22096,
       "region": "ระยอง",
-      "name": "วัดเขาชะอาง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "หาดแสงจันทร์ ซีฟู้ด",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดเขาชะอาง",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "หาดแสงจันทร์ ซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดเขาชะอาง",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "หาดแสงจันทร์ ซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 12085
+      }
     },
     {
+      "id": 22070,
       "region": "ระยอง",
-      "name": "วัดถ้ำสุวรรณภูผา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "สเตอร์ คอฟฟี่",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดถ้ำสุวรรณภูผา",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "สเตอร์ คอฟฟี่",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดถ้ำสุวรรณภูผา",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "สเตอร์ คอฟฟี่",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 12086
+      }
     },
     {
+      "id": 22048,
       "region": "ระยอง",
-      "name": "วัดมะเดื่อ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "ศูนย์อนุรักษ์พันธุ์เต่าทะเล เกาะมันใน",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.wongnai.com/trips/travel-at-rayong",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดมะเดื่อ",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "ศูนย์อนุรักษ์พันธุ์เต่าทะเล เกาะมันใน",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดมะเดื่อ",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ศูนย์อนุรักษ์พันธุ์เต่าทะเล เกาะมันใน",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 12087
+      }
     },
     {
+      "id": 22097,
       "region": "ระยอง",
-      "name": "วัดเขาช่องลม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "ป้ายา ซีฟู้ด",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดเขาช่องลม",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "ป้ายา ซีฟู้ด",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดเขาช่องลม",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ป้ายา ซีฟู้ด",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 12088
+      }
     },
     {
+      "id": 22071,
       "region": "ระยอง",
-      "name": "วัดชำฆ้อ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "คัมทาน่า คาเฟ่ แอนด์ แกลลอรี่ อาร์ต",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดชำฆ้อ",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "คัมทาน่า คาเฟ่ แอนด์ แกลลอรี่ อาร์ต",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดชำฆ้อ",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "คัมทาน่า คาเฟ่ แอนด์ แกลลอรี่ อาร์ต",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 12089
+      }
     },
     {
+      "id": 22098,
       "region": "ระยอง",
-      "name": "วัดเขาชะเมา",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "ครัวต้นน้ำ",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดเขาชะเมา",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "ครัวต้นน้ำ",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดเขาชะเมา",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ครัวต้นน้ำ",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 12090
+      }
     },
     {
+      "id": 22072,
       "region": "ระยอง",
-      "name": "วัดน้ำเป็น",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "สุขิโต",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดน้ำเป็น",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "สุขิโต",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดน้ำเป็น",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "สุขิโต",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 12091
+      }
     },
     {
+      "id": 22099,
       "region": "ระยอง",
-      "name": "วัดน้ำใส",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "ครัวมะพร้าวอ่อน",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/travel-stories/thailand/th/rayong-restuarant",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดน้ำใส",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "ครัวมะพร้าวอ่อน",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดน้ำใส",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ครัวมะพร้าวอ่อน",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 12092
+      }
     },
     {
+      "id": 22073,
       "region": "ระยอง",
-      "name": "วัดสามแยกน้ำเป็น",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "โอบบ์ ฟาร์ม แอนด์ คาเฟ่",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดสามแยกน้ำเป็น",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "โอบบ์ ฟาร์ม แอนด์ คาเฟ่",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดสามแยกน้ำเป็น",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "โอบบ์ ฟาร์ม แอนด์ คาเฟ่",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 12093
+      }
     },
     {
+      "id": 22074,
       "region": "ระยอง",
-      "name": "วัดเขาพัง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "name": "พลา คราฟต์ คอฟฟี่ โรสเตอร์",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://www.whanjai.com/cafes-rayong/",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · ระยอง",
       "_i18n": {
         "en": {
-          "name": "วัดเขาพัง",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "พลา คราฟต์ คอฟฟี่ โรสเตอร์",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดเขาพัง",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "พลา คราฟต์ คอฟฟี่ โรสเตอร์",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 12094
+      }
     },
     {
-      "region": "ระยอง",
-      "name": "วัดปากแพรก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "id": 23020,
+      "region": "พระนครศรีอยุธยา",
+      "name": "โบสถ์นักบุญยอแซฟ",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "วัดปากแพรก",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
+          "name": "โบสถ์นักบุญยอแซฟ",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดปากแพรก",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "โบสถ์นักบุญยอแซฟ",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 12095
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดยางเอน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
-      "_i18n": {
-        "en": {
-          "name": "วัดยางเอน",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดยางเอน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12096
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดสีระมัน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
-      "_i18n": {
-        "en": {
-          "name": "วัดสีระมัน",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสีระมัน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12097
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดห้วยทับมอญ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
-      "_i18n": {
-        "en": {
-          "name": "วัดห้วยทับมอญ",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดห้วยทับมอญ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12098
-    },
-    {
-      "region": "ระยอง",
-      "name": "วัดกระแสร์คูหาสวรรค์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87",
-      "_i18n": {
-        "en": {
-          "name": "วัดกระแสร์คูหาสวรรค์",
-          "description": "A place to explore in Rayong. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดกระแสร์คูหาสวรรค์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 12099
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
@@ -7305,7 +7172,7 @@ window.PPH_CONTENT = {
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2063779",
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
       "_i18n": {
         "en": {
           "name": "Wat Chaiwatthanaram",
@@ -7322,36 +7189,8 @@ window.PPH_CONTENT = {
         "x": 7,
         "cols": 8,
         "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดมหาธาตุ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:2025-02-03%20Wat%20Maha%20That%20%28Ayutthaya%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%20%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20-%20img%2015.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q660585",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mahathat",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "瑪哈泰寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
       },
-      "id": 13001,
-      "sprite": {
-        "y": 2,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
+      "kind": "temple"
     },
     {
       "region": "พระนครศรีอยุธยา",
@@ -7363,7 +7202,7 @@ window.PPH_CONTENT = {
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q542923",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "_i18n": {
         "en": {
           "name": "Phra Ratchawang Boran",
@@ -7380,209 +7219,55 @@ window.PPH_CONTENT = {
         "x": 1,
         "cols": 8,
         "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "id": 23070,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Baan PomPhet",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Baan PomPhet",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Baan PomPhet",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
       }
     },
     {
+      "id": 23047,
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดพุทไธศวรรย์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Ayutwputhaisawan0506a.jpg",
-      "author": "Fotograf / Photographer: Heinrich Damm ( User:Hdamm , Hdamm at de.wikipedia.org )",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "name": "Basic Space Coffee",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q644043",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Phutthaisawan",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "Basic Space Coffee",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "普泰沙旺寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "Basic Space Coffee",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 13003,
-      "sprite": {
-        "y": 2,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดพระศรีสรรเพชญ์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya%20Wat%20Phra%20Si%20Sanphet%20%28Site%20of%20Royal%20Palace%29%20%2831538948627%29.jpg",
-      "author": "Gary Todd from Xinzheng, China",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q781931",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phra Sri Sanphet",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "普斯里善佩寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13004,
-      "sprite": {
-        "y": 2,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดมเหยงคณ์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Maheyong%2C%20Ayutthaya%200326.jpg",
-      "author": "Michael Gunther",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q18394567",
-      "_i18n": {
-        "en": {
-          "name": "Wat Maheyong",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "玛哈永寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13005,
-      "sprite": {
-        "y": 2,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดนักบุญยอแซฟ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%A2%E0%B8%AD%E0%B9%81%E0%B8%8B%E0%B8%9F551.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q22101485",
-      "_i18n": {
-        "en": {
-          "name": "Saint Joseph Church",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "聖若瑟堂",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13006,
-      "sprite": {
-        "y": 2,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดนิเวศธรรมประวัติราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bang%20Pa-in%20-%20Wat%20Nivesh%20Dharma%20Pravati%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%AF%20south%20facade%20%282025%29%20-%20img%2005.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020706",
-      "_i18n": {
-        "en": {
-          "name": "Wat Niwet Thammaprawat",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "尼维塔玛帕万寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13007,
-      "sprite": {
-        "y": 2,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดใหญ่ชัยมงคล",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya%20Wat%20Yai%20Chai%20Mongkhon%202.jpg",
-      "author": "Mr.Peerapong Prasutr",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2552414",
-      "_i18n": {
-        "en": {
-          "name": "Wat Yai Chai Mongkhon",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "雅查蒙空寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13008,
-      "sprite": {
-        "y": 2,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดราชบูรณะ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Ratchaburana%2C%20Ayutthaya%2020231230.jpg",
-      "author": "This Photo was taken by Supanut Arunoprayote .",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2552379",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ratchaburana",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "拉乍布拉那寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13009,
-      "sprite": {
-        "y": 3,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
       }
     },
     {
@@ -7595,7 +7280,7 @@ window.PPH_CONTENT = {
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2522114",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "_i18n": {
         "en": {
           "name": "Bang Pa-In Royal Palace",
@@ -7612,1967 +7297,38 @@ window.PPH_CONTENT = {
         "x": 1,
         "cols": 8,
         "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดพนัญเชิง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2552345",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phanan Choeng",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "三宝公庙",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
       },
-      "id": 13011
+      "kind": "landmark"
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดพระราม",
+      "name": "วัดมหาธาตุ",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:01-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg",
-      "author": "BerryJ",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2552349",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phra Ram",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "帕兰寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13012,
-      "sprite": {
-        "y": 3,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดสมณโกฏฐาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A1%E0%B8%93%E0%B9%82%E0%B8%81%E0%B8%8F%E0%B8%90%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%287%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106861489",
-      "_i18n": {
-        "en": {
-          "name": "Wat Samana Kottharam",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสมณโกฏฐาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13013,
-      "sprite": {
-        "y": 3,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดเชิงท่า",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%97%E0%B9%88%E0%B8%B2760.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q59684937",
-      "_i18n": {
-        "en": {
-          "name": "Wat Choeng Tha",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเชิงท่า",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13014,
-      "sprite": {
-        "y": 3,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดเกาะแก้ว",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Atiwit.jpg",
-      "author": "อติวิชญ์",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108506891",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ko Kaeo",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเกาะแก้ว",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13015,
-      "sprite": {
-        "y": 3,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดชีเชียง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Chi%20Chiang.jpg",
-      "author": "Vano111ru",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106952158",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chi Chiang",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดชีเชียง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13016,
-      "sprite": {
-        "y": 3,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดสะตือ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B0%E0%B8%95%E0%B8%B7%E0%B8%AD%20%E0%B8%AD.%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%283%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107487620",
-      "_i18n": {
-        "en": {
-          "name": "Wat Satue",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสะตือ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13017,
-      "sprite": {
-        "y": 3,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดขนอนเหนือ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%20%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%94%20%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%B0%E0%B8%AD%E0%B8%B4%E0%B8%99%2001.JPG",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107208888",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khanon Nuea",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดขนอนเหนือ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13018,
-      "sprite": {
-        "y": 4,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดบางกะจะ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B0%E0%B8%88%E0%B8%B0708.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107549092",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Kracha",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบางกะจะ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13019,
-      "sprite": {
-        "y": 4,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดนก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%81416.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106938054",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nok",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดนก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13020,
-      "sprite": {
-        "y": 4,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดขมิ้น",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Kamin.JPG",
-      "author": "Jayavarman",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106977558",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khamin",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดขมิ้น",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13021,
-      "sprite": {
-        "y": 4,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดวิเวกวายุพัด",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Bang%20Pa-in%20-%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%81%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%9E%E0%B8%B1%E0%B8%94%20Wat%20Wiwek%20Wayu%20Phat%20%282025%29%20-%20img%2015.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2025-02-03%20Wat%20Maha%20That%20%28Ayutthaya%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%20%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20-%20img%2015.jpg",
       "author": "Chainwit.",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108168131",
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
       "_i18n": {
         "en": {
-          "name": "Wat Wiwek Wayuphat",
+          "name": "Wat Mahathat",
           "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดวิเวกวายุพัด",
+          "name": "瑪哈泰寺",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 13022,
-      "sprite": {
-        "y": 4,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดไม้รวก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%A3%E0%B8%A7%E0%B8%81%20%E0%B8%AD.%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%2820%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107487640",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mai Ruak",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดไม้รวก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13023,
-      "sprite": {
-        "y": 4,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดม่วง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20muang%20pho-sam-ton%2001.JPG",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q110622307",
-      "_i18n": {
-        "en": {
-          "name": "Wat Muang",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดม่วง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13024,
-      "sprite": {
-        "y": 4,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดพระงาม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Phra%20Ngarm.jpg",
-      "author": "Chaiyathat",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q111446650",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phra Ngam",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดพระงาม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13025,
-      "sprite": {
-        "y": 4,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดใหม่ชุมพล",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya-Nakhon%20Luang%20-%20Wat%20Mai%20Chumphon%20%28also%20Wat%20Mai%20Prachum%20Phon%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A5%20%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A5%20%282025%29%20-%20img%2012.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107710290",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mai Chumphon",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดใหม่ชุมพล",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13026,
-      "sprite": {
-        "y": 5,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดย่านอ่างทอง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Yan%20Ang%20Thong%2C%20Phak%20Hai%2C%20Ayutthaya%201982.jpg",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q112116240",
-      "_i18n": {
-        "en": {
-          "name": "Wat Yan Ang Thong",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดย่านอ่างทอง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13027,
-      "sprite": {
-        "y": 5,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดสว่างอารมณ์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Sawang%20Arom49.jpg",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106844745",
-      "_i18n": {
-        "en": {
-          "name": "Wat Sawang Arom",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสว่างอารมณ์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13028,
-      "sprite": {
-        "y": 5,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดช้าง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Chang%20in%20Ayutthaya.jpg",
-      "author": "Christophe95",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106920209",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chang",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดช้าง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13029,
-      "sprite": {
-        "y": 5,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดแม่นางปลื้ม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A5%E0%B8%B7%E0%B9%89%E0%B8%A1%20%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%2816%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107549116",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mae Nang Pluem",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดแม่นางปลื้ม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13030,
-      "sprite": {
-        "y": 5,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดโปรดสัตว์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%9B%E0%B8%A3%E0%B8%94%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A7%E0%B9%8C%20%E0%B8%95.%E0%B8%82%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%20%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%B0%E0%B8%AD%E0%B8%B4%E0%B8%99%2021.JPG",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107920766",
-      "_i18n": {
-        "en": {
-          "name": "Wat Protsat",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดโปรดสัตว์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13031,
-      "sprite": {
-        "y": 5,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดขุนพรหม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:TH-ayutth-wat-am-chao-pr-2.jpg",
-      "author": "Balou46",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107862831",
-      "_i18n": {
-        "en": {
-          "name": "Wat Khun Phrom",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดขุนพรหม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13032,
-      "sprite": {
-        "y": 5,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดตึก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-3.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282023%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%95%E0%B8%B6%E0%B8%81%20%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%281%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q112745529",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tuek",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดตึก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13033,
-      "sprite": {
-        "y": 5,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดพรหมนิวาสวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%AB%E0%B8%A1%E0%B8%99%E0%B8%B4%E0%B8%A7%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%28%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B8%A2%E0%B8%A7%E0%B8%99%29%2001.JPG",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106775460",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phrom Niwat Worawihan",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดพรหมนิวาสวรวิหาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13034,
-      "sprite": {
-        "y": 0,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดเตว็ด",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20tawet14.JPG",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106844907",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tawet",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเตว็ด",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13035,
-      "sprite": {
-        "y": 0,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดพลับพลาไชย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:2015%20Wat%20Plub%20Pla%20Chai%2035817.jpg",
-      "author": "Nord794ub",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106951327",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phlap Phla Chai",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดพลับพลาไชย",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13036,
-      "sprite": {
-        "y": 0,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดสนามไชย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B9%84%E0%B8%8A%E0%B8%A2661.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q114114497",
-      "_i18n": {
-        "en": {
-          "name": "Wat Sanam Chai",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสนามไชย",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13037,
-      "sprite": {
-        "y": 0,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดลอดช่อง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87.jpg",
-      "author": "Vano111ru",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q115666278",
-      "_i18n": {
-        "en": {
-          "name": "Wat Lot Chong",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดลอดช่อง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13038,
-      "sprite": {
-        "y": 0,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดจักรวรรดิ์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282023%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B9%8C%20%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%281%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q122664256",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chakkrawat",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดจักรวรรดิ์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13039,
-      "sprite": {
-        "y": 0,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดนครหลวง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya-Nakhon%20Luang%20-%20Prasat%20Nakhon%20Luang%20%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%20%282025%29%20-%20img%2035.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q132568295",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nakhon Luang",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดนครหลวง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13040,
-      "sprite": {
-        "y": 0,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดราชพลี",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%A5%E0%B8%B5.jpg",
-      "author": "Vano111ru",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q125421412",
-      "_i18n": {
-        "en": {
-          "name": "Wat Ratchaphli",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดราชพลี",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13041,
-      "sprite": {
-        "y": 0,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดนางกุย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B8%A2703.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q113992880",
-      "_i18n": {
-        "en": {
-          "name": "Wat Nang Kui",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดนางกุย",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13042,
-      "sprite": {
-        "y": 1,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดช่างทอง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%A2%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%AA%E0%B8%B4%E0%B8%9A%E0%B8%AA%E0%B8%AD%E0%B8%87%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%AD%E0%B8%87%20%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2.JPG",
-      "author": "Teerayut",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q116728317",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chang Thong",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดช่างทอง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13043,
-      "sprite": {
-        "y": 1,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดเจ้าปราบ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%9A.jpg",
-      "author": "Pholtograph",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q119090036",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chao Prap",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเจ้าปราบ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13044,
-      "sprite": {
-        "y": 1,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดลาดชะโด",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Lat%20Chado%2C%20Phak%20Hai%2C%20Ayutthaya%207345.jpg",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q117184676",
-      "_i18n": {
-        "en": {
-          "name": "Wat Lat Chado",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดลาดชะโด",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13045,
-      "sprite": {
-        "y": 1,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดสุวรรณเจดีย์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B8%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%2001.jpg",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q136779999",
-      "_i18n": {
-        "en": {
-          "name": "Wat Suwan Chedi",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสุวรรณเจดีย์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13046,
-      "sprite": {
-        "y": 1,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดส้ม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B9%89%E0%B8%A1481.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q116115369",
-      "_i18n": {
-        "en": {
-          "name": "Wat Som",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดส้ม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13047,
-      "sprite": {
-        "y": 1,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดโบสถ์สมพรชัย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%E0%B9%8C%E0%B8%AA%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%8A%E0%B8%B1%E0%B8%A2%20%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%97%E0%B8%A3%20%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%282025%29%20-%20img%2005.jpg",
-      "author": "Chainwit.",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q132527981",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bot Somphon Chai",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดโบสถ์สมพรชัย",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13048,
-      "sprite": {
-        "y": 1,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดพนมยงค์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya%20-%20Wat%20Phanom%20Yong%20-%200004.jpg",
-      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Stefan Fussan     ",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q19668619",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phanom Yong",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดพนมยงค์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13049,
-      "sprite": {
-        "y": 1,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดภูเขาทอง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "",
-      "source": "",
-      "author": "",
-      "license": "",
-      "licenseUrl": "",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1471396",
-      "_i18n": {
-        "en": {
-          "name": "Wat Phu Khao Thong",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดภูเขาทอง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13050
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดสามวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A32.jpg",
-      "author": "Kriengsak Jirasirirojanakorn",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q50801656",
-      "_i18n": {
-        "en": {
-          "name": "Wat Sam Wihan",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสามวิหาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13051,
+      "id": 13001,
       "sprite": {
         "y": 2,
         "x": 0,
         "cols": 8,
         "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดศิวาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%B4%E0%B8%A7%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg",
-      "author": "วัดศิวาราม",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q17379783",
-      "_i18n": {
-        "en": {
-          "name": "Wat Siwaram",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดศิวาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
       },
-      "id": 13052,
-      "sprite": {
-        "y": 2,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดยม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A2%E0%B8%A1%20%E0%B8%95.%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A2%E0%B8%A1%20%E0%B8%AD.%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%B0%E0%B8%AD%E0%B8%B4%E0%B8%99%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20-%20panoramio%20-%20obarber%20in%20thailand%20%286%29.jpg",
-      "author": "obarber in thailand",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q67155353",
-      "_i18n": {
-        "en": {
-          "name": "Wat Yom",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดยม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13053,
-      "sprite": {
-        "y": 2,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดกุฎีดาว",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Kudi%20Dao%2C%20Ayutthaya%200311.jpg",
-      "author": "Michael Gunther",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q7972937",
-      "_i18n": {
-        "en": {
-          "name": "Wat Kudi Dao",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดกุฎีดาว",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13054,
-      "sprite": {
-        "y": 2,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดประดู่ทรงธรรม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%282023%29%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B9%E0%B9%88%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%20%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%2822%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020724",
-      "_i18n": {
-        "en": {
-          "name": "Wat Pradu Songtham",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดประดู่ทรงธรรม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13055,
-      "sprite": {
-        "y": 2,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดญาณเสน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Templo%20Yanasen%2C%20Ayutthaya%2C%20Tailandia%2C%202013-08-23%2C%20DD%2003.jpg",
-      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Diego Delso  (1974–)     ",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q67157120",
-      "_i18n": {
-        "en": {
-          "name": "Wat Yannasen",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดญาณเสน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13056,
-      "sprite": {
-        "y": 2,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดตูม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%95%E0%B8%B9%E0%B8%A1%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%288%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020684",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tum",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดตูม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13057,
-      "sprite": {
-        "y": 2,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดวรเชษฐาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A7%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%A9%E0%B8%90%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1524.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q10834364",
-      "_i18n": {
-        "en": {
-          "name": "Wat Worachettaram",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดวรเชษฐาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13058,
-      "sprite": {
-        "y": 2,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดธรรมิกราช",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya%20-%20Wat%20Thammikarat%20-%200002.jpg",
-      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Stefan Fussan     ",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004183",
-      "_i18n": {
-        "en": {
-          "name": "Wat Thammikarat",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดธรรมิกราช",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13059,
-      "sprite": {
-        "y": 3,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดวังชัย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%8A%E0%B8%B1%E0%B8%A2549.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q59602352",
-      "_i18n": {
-        "en": {
-          "name": "Wat Wang Chai",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดวังชัย",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13060,
-      "sprite": {
-        "y": 3,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดบางนมโค",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%A1%E0%B9%82%E0%B8%84.jpg",
-      "author": "Somjetn",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q7972914",
-      "_i18n": {
-        "en": {
-          "name": "Wat Bang Nom Kho",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบางนมโค",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13061,
-      "sprite": {
-        "y": 3,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดราชประดิษฐาน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B4%E0%B8%A9%E0%B8%90%E0%B8%B2%E0%B8%99%2012.JPG",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004362",
-      "_i18n": {
-        "en": {
-          "name": "Wat Rat Praditthan",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดราชประดิษฐาน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13062,
-      "sprite": {
-        "y": 3,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดมณฑป",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:2015%20Wat%20Mondop%2004.jpg",
-      "author": "Nord794ub",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q50802074",
-      "_i18n": {
-        "en": {
-          "name": "Wat Mondop",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดมณฑป",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13063,
-      "sprite": {
-        "y": 3,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดกษัตราธิราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Kasattrathira%20-%20Ayutthaya%20-%20Thailand%20-%2001%20%2834901980896%29.jpg",
-      "author": "Adam Jones from Kelowna, BC, Canada",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020628",
-      "_i18n": {
-        "en": {
-          "name": "Wat Kasattrathirat Worawihan",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดกษัตราธิราชวรวิหาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13064,
-      "sprite": {
-        "y": 3,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดท่าการ้อง",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%87739.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020691",
-      "_i18n": {
-        "en": {
-          "name": "Wat Tha Karong",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดท่าการ้อง",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13065,
-      "sprite": {
-        "y": 3,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดสุวรรณดารารามราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B8%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%20Wat%20Suwandararam.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2552401",
-      "_i18n": {
-        "en": {
-          "name": "Wat Suwan Dararam",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสุวรรณดารารามราชวรวิหาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13066,
-      "sprite": {
-        "y": 3,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดชุมพลนิกายารามราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg",
-      "author": "Mastertongapollo",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020663",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chumphon Nikayaram",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดชุมพลนิกายารามราชวรวิหาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13067,
-      "sprite": {
-        "y": 4,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดวรโพธิ์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya%20-%20Wat%20Warapho%20-%200011.jpg",
-      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Stefan Fussan     ",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q59360112",
-      "_i18n": {
-        "en": {
-          "name": "Wat Worapho",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดวรโพธิ์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13068,
-      "sprite": {
-        "y": 4,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดวรเชษฐ์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A1%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B9%84%E0%B8%A1%E0%B9%89.jpg",
-      "author": "Jirapong Phassawee",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020822",
-      "_i18n": {
-        "en": {
-          "name": "Wat Worachet",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดวรเชษฐ์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13069,
-      "sprite": {
-        "y": 4,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดสวนหลวงสบสวรรค์",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Ayutpchedisuriyothai0605a.jpg",
-      "author": "Fotograf / Photographer: Heinrich Damm ( User:Hdamm , Hdamm at de.wikipedia.org )",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020855",
-      "_i18n": {
-        "en": {
-          "name": "Wat Suan Luang Sop Sawan",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดสวนหลวงสบสวรรค์",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13070,
-      "sprite": {
-        "y": 4,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดหน้าต่างนอก",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%81.jpg",
-      "author": "พระครูวินัยธรบุญเลิศ",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q17450983",
-      "_i18n": {
-        "en": {
-          "name": "Wat Na Tang Nok",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหน้าต่างนอก",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13071,
-      "sprite": {
-        "y": 4,
-        "x": 4,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดหัสดาวาส",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%B1%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA769.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020888",
-      "_i18n": {
-        "en": {
-          "name": "Wat Hatdawas",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหัสดาวาส",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13072,
-      "sprite": {
-        "y": 4,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดเจ้าเจ็ดใน",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%9A%E0%B8%AA%E0%B8%96%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B9%83%E0%B8%99.jpg",
-      "author": "พระมหาสุชีพ สุธีโว",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q17398289",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chao Chet Nai",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเจ้าเจ็ดใน",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13073,
-      "sprite": {
-        "y": 4,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดโลกยสุธาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Lokaya%20Suttha.jpg",
-      "author": "Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q663107",
-      "_i18n": {
-        "en": {
-          "name": "Wat Lokaya Sutharam",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดโลกยสุธาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13074,
-      "sprite": {
-        "y": 4,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดธรรมนิยม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Thammaniyom.jpg",
-      "author": "Syced",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q66085228",
-      "_i18n": {
-        "en": {
-          "name": "Wat Thammaniyom",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดธรรมนิยม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13075,
-      "sprite": {
-        "y": 5,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดลาดทราย",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%A2.jpg",
-      "author": "Samuraikingbook",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q59002442",
-      "_i18n": {
-        "en": {
-          "name": "Wat Lat Sai",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดลาดทราย",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13076,
-      "sprite": {
-        "y": 5,
-        "x": 1,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดวรนายกรังสรรค์เจติยบรรพตาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A7%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%A3%E0%B8%9E%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%2001.JPG",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q59606247",
-      "_i18n": {
-        "en": {
-          "name": "Wat Wara Nayok Rangsan",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดวรนายกรังสรรค์เจติยบรรพตาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13077,
-      "sprite": {
-        "y": 5,
-        "x": 2,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดเสนาสนารามราชวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16004416",
-      "_i18n": {
-        "en": {
-          "name": "Wat Senasanaram Ratworawihan",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดเสนาสนารามราชวรวิหาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13078,
-      "sprite": {
-        "y": 5,
-        "x": 3,
-        "cols": 8,
-        "rows": 6
-      }
+      "kind": "temple"
     },
     {
       "region": "พระนครศรีอยุธยา",
@@ -9584,7 +7340,7 @@ window.PPH_CONTENT = {
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q1061764",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "_i18n": {
         "en": {
           "name": "Chandra Kasem palace",
@@ -9601,122 +7357,55 @@ window.PPH_CONTENT = {
         "x": 4,
         "cols": 8,
         "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "id": 23071,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ร้านอาหารริมน้ำ แกรนด์เจ้าพระญา อยุธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ร้านอาหารริมน้ำ แกรนด์เจ้าพระญา อยุธยา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ร้านอาหารริมน้ำ แกรนด์เจ้าพระญา อยุธยา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
       }
     },
     {
+      "id": 23048,
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดบรมพุทธาราม",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg",
-      "author": "Wattana",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "name": "The Summer Coffee Old Town",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q51710970",
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Borom Phuttharam",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "The Summer Coffee Old Town",
+          "description": "A café stop for drinks and treats."
         },
         "zh": {
-          "name": "วัดบรมพุทธาราม",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "The Summer Coffee Old Town",
+          "description": "适合享用饮品和甜点的咖啡馆。"
         }
-      },
-      "id": 13080,
-      "sprite": {
-        "y": 5,
-        "x": 5,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดหน้าพระเมรุ",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%A1%E0%B8%A3%E0%B8%B8766.jpg",
-      "author": "CKasa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q2552311",
-      "_i18n": {
-        "en": {
-          "name": "Wat Na Phra Men",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดหน้าพระเมรุ",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13081,
-      "sprite": {
-        "y": 5,
-        "x": 6,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดบรมวงศ์อิศรวรารามวรวิหาร",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-4.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%E0%B8%AD%E0%B8%B4%E0%B8%A8%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%20Wat%20Borommawong%20Issarawararam%20%2811%29.jpg",
-      "author": "กสิณธร ราชโอรส",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q13020710",
-      "_i18n": {
-        "en": {
-          "name": "Wat Borommawong Itsararam Worawihan",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดบรมวงศ์อิศรวรารามวรวิหาร",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13082,
-      "sprite": {
-        "y": 5,
-        "x": 7,
-        "cols": 8,
-        "rows": 6
-      }
-    },
-    {
-      "region": "พระนครศรีอยุธยา",
-      "name": "วัดจุฬามณี",
-      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
-      "image": "travel-5.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Chulamanee%2002.JPG",
-      "author": "Teerayut_Srisopa",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q67155330",
-      "_i18n": {
-        "en": {
-          "name": "Wat Chulamani",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
-        },
-        "zh": {
-          "name": "วัดจุฬามณี",
-          "description": "当地游览地点。出发前请确认开放时间。"
-        }
-      },
-      "id": 13083,
-      "sprite": {
-        "y": 0,
-        "x": 0,
-        "cols": 8,
-        "rows": 6
       }
     },
     {
@@ -9729,7 +7418,7 @@ window.PPH_CONTENT = {
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q19241786",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "_i18n": {
         "en": {
           "name": "Prasat Nakhon Luang",
@@ -9746,7 +7435,38 @@ window.PPH_CONTENT = {
         "x": 1,
         "cols": 8,
         "rows": 6
-      }
+      },
+      "kind": "landmark"
+    },
+    {
+      "region": "พระนครศรีอยุธยา",
+      "name": "วัดพุทไธศวรรย์",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ayutwputhaisawan0506a.jpg",
+      "author": "Fotograf / Photographer: Heinrich Damm ( User:Hdamm , Hdamm at de.wikipedia.org )",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Phutthaisawan",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "普泰沙旺寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13003,
+      "sprite": {
+        "y": 2,
+        "x": 2,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
     },
     {
       "region": "พระนครศรีอยุธยา",
@@ -9758,7 +7478,7 @@ window.PPH_CONTENT = {
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q16139223",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "_i18n": {
         "en": {
           "name": "Withun Thatsana Tower",
@@ -9775,149 +7495,840 @@ window.PPH_CONTENT = {
         "x": 2,
         "cols": 8,
         "rows": 6
+      },
+      "kind": "landmark"
+    },
+    {
+      "id": 23072,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ร้านท่าน้ำวิว อยุธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ร้านท่าน้ำวิว อยุธยา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ร้านท่าน้ำวิว อยุธยา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23049,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Sonny Coffee & Juice",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Sonny Coffee & Juice",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Sonny Coffee & Juice",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23026,
+      "region": "พระนครศรีอยุธยา",
+      "name": "อุทยานประวัติศาสตร์พระนครศรีอยุธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "อุทยานประวัติศาสตร์พระนครศรีอยุธยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "อุทยานประวัติศาสตร์พระนครศรีอยุธยา",
+          "description": "当地地标或旅游景点。"
+        }
       }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดเชิงเลน",
+      "name": "วัดพระศรีสรรเพชญ์",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya%20Wat%20Phra%20Si%20Sanphet%20%28Site%20of%20Royal%20Palace%29%20%2831538948627%29.jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Phra Sri Sanphet",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "普斯里善佩寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13004,
+      "sprite": {
+        "y": 2,
+        "x": 3,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23027,
+      "region": "พระนครศรีอยุธยา",
+      "name": "วิหารพระมงคลบพิตร",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108266616",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Choeng Len",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "วิหารพระมงคลบพิตร",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "清莲寺",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "วิหารพระมงคลบพิตร",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 13086
+      }
+    },
+    {
+      "id": 23073,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Pannana Cafe and Eatery",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Pannana Cafe and Eatery",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Pannana Cafe and Eatery",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23050,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Busaba Cafe & Bake Lab",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Busaba Cafe & Bake Lab",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Busaba Cafe & Bake Lab",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23028,
+      "region": "พระนครศรีอยุธยา",
+      "name": "พิพิธภัณฑสถานแห่งชาติ เจ้าสามพระยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑสถานแห่งชาติ เจ้าสามพระยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑสถานแห่งชาติ เจ้าสามพระยา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดราษฎร์บำรุง",
+      "name": "วัดมเหยงคณ์",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Maheyong%2C%20Ayutthaya%200326.jpg",
+      "author": "Michael Gunther",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Maheyong",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "玛哈永寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13005,
+      "sprite": {
+        "y": 2,
+        "x": 4,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23029,
+      "region": "พระนครศรีอยุธยา",
+      "name": "พิพิธภัณฑสถานแห่งชาติ จันทรเกษม",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q100449109",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Rat Bamrung",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "พิพิธภัณฑสถานแห่งชาติ จันทรเกษม",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดราษฎร์บำรุง",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "พิพิธภัณฑสถานแห่งชาติ จันทรเกษม",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 13087
+      }
+    },
+    {
+      "id": 23074,
+      "region": "พระนครศรีอยุธยา",
+      "name": "La Loubère Café & Restaurant",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "La Loubère Café & Restaurant",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "La Loubère Café & Restaurant",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23051,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Coffee Old City",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Coffee Old City",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Coffee Old City",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23030,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ศูนย์ศึกษาประวัติศาสตร์อยุธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ศูนย์ศึกษาประวัติศาสตร์อยุธยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ศูนย์ศึกษาประวัติศาสตร์อยุธยา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดตองปุ",
+      "name": "วัดวรเชษฐาราม",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A7%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%A9%E0%B8%90%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1524.jpg",
+      "author": "CKasa",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Worachettaram",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดวรเชษฐาราม",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13058,
+      "sprite": {
+        "y": 2,
+        "x": 7,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23031,
+      "region": "พระนครศรีอยุธยา",
+      "name": "หมู่บ้านญี่ปุ่น",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q111577713",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Tong Pu",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "หมู่บ้านญี่ปุ่น",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดตองปุ",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "หมู่บ้านญี่ปุ่น",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 13088
+      }
+    },
+    {
+      "id": 23075,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Civilize Ayutthaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Civilize Ayutthaya",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Civilize Ayutthaya",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23052,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Tewa Café",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Tewa Café",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Tewa Café",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23032,
+      "region": "พระนครศรีอยุธยา",
+      "name": "หมู่บ้านโปรตุเกส",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "หมู่บ้านโปรตุเกส",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "หมู่บ้านโปรตุเกส",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดมหาทลาย",
+      "name": "วัดนิเวศธรรมประวัติราชวรวิหาร",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bang%20Pa-in%20-%20Wat%20Nivesh%20Dharma%20Pravati%20%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%AF%20south%20facade%20%282025%29%20-%20img%2005.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Niwet Thammaprawat",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "尼维塔玛帕万寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13007,
+      "sprite": {
+        "y": 2,
+        "x": 6,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23033,
+      "region": "พระนครศรีอยุธยา",
+      "name": "หมู่บ้านฮอลันดา",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q106977527",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Maha Talay",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "หมู่บ้านฮอลันดา",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดมหาทลาย",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "หมู่บ้านฮอลันดา",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 13089
+      }
+    },
+    {
+      "id": 23076,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ร้านท่าหลวง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ร้านท่าหลวง",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ร้านท่าหลวง",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23053,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Malakor Kitchen & Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Malakor Kitchen & Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Malakor Kitchen & Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23034,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ป้อมเพชร",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ป้อมเพชร",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ป้อมเพชร",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดโพธิ์เผือก",
+      "name": "วัดใหญ่ชัยมงคล",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya%20Wat%20Yai%20Chai%20Mongkhon%202.jpg",
+      "author": "Mr.Peerapong Prasutr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Yai Chai Mongkhon",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "雅查蒙空寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13008,
+      "sprite": {
+        "y": 2,
+        "x": 7,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23035,
+      "region": "พระนครศรีอยุธยา",
+      "name": "คุ้มขุนแผน",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q111583859",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Pho Phueak",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "คุ้มขุนแผน",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดโพธิ์เผือก",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "คุ้มขุนแผน",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 13090
+      }
+    },
+    {
+      "id": 23077,
+      "region": "พระนครศรีอยุธยา",
+      "name": "The Artisans Ayutthaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "The Artisans Ayutthaya",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "The Artisans Ayutthaya",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23054,
+      "region": "พระนครศรีอยุธยา",
+      "name": "The Jim’s Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "The Jim’s Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "The Jim’s Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23036,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ตลาดน้ำอโยธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดน้ำอโยธยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ตลาดน้ำอโยธยา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดโพธิ์ทองหนองจิก",
+      "name": "วัดราชบูรณะ",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Ratchaburana%2C%20Ayutthaya%2020231230.jpg",
+      "author": "This Photo was taken by Supanut Arunoprayote .",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Ratchaburana",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "拉乍布拉那寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13009,
+      "sprite": {
+        "y": 3,
+        "x": 0,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23037,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ตลาดโก้งโค้ง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q110301777",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Pho Thong Nong Chik",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "ตลาดโก้งโค้ง",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดโพธิ์ทองหนองจิก",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ตลาดโก้งโค้ง",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 13091
+      }
+    },
+    {
+      "id": 23078,
+      "region": "พระนครศรีอยุธยา",
+      "name": "สำเภานาวา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "สำเภานาวา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "สำเภานาวา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23055,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Syama Ayudhya Café",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Syama Ayudhya Café",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Syama Ayudhya Café",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23038,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ตลาดกรุงศรี",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดกรุงศรี",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ตลาดกรุงศรี",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดช้างใหญ่",
+      "name": "วัดพนัญเชิง",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
@@ -9925,45 +8336,245 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108824505",
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
       "_i18n": {
         "en": {
-          "name": "Wat Chang Yai",
+          "name": "Wat Phanan Choeng",
           "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดช้างใหญ่",
+          "name": "三宝公庙",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 13092
+      "id": 13011,
+      "kind": "temple"
+    },
+    {
+      "id": 23039,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ตลาดหัวรอ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดหัวรอ",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ตลาดหัวรอ",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 23079,
+      "region": "พระนครศรีอยุธยา",
+      "name": "บ้านคุณพระ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "บ้านคุณพระ",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "บ้านคุณพระ",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23056,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Prang View",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Prang View",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Prang View",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23040,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ตลาดลาดชะโด",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ตลาดลาดชะโด",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ตลาดลาดชะโด",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดไผ่ล้อม",
+      "name": "วัดพระราม",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:01-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%A1.jpg",
+      "author": "BerryJ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Phra Ram",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "帕兰寺",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13012,
+      "sprite": {
+        "y": 3,
+        "x": 2,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23041,
+      "region": "พระนครศรีอยุธยา",
+      "name": "เพนียดคล้องช้าง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q111008191",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Phailom",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "เพนียดคล้องช้าง",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดไผ่ล้อม",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "เพนียดคล้องช้าง",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 13093
+      }
+    },
+    {
+      "id": 23080,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Tarn Ayutthaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Tarn Ayutthaya",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Tarn Ayutthaya",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23057,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Ruean Mayura Café",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://discoverayutthaya.com/ayutthaya-coffee-shops/",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Ruean Mayura Café",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Ruean Mayura Café",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23042,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ศูนย์ศิลปาชีพบางไทร",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ศูนย์ศิลปาชีพบางไทร",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "ศูนย์ศิลปาชีพบางไทร",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดพระขาว",
+      "name": "วัดภูเขาทอง",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
       "image": "",
       "source": "",
@@ -9971,133 +8582,1099 @@ window.PPH_CONTENT = {
       "license": "",
       "licenseUrl": "",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q112079387",
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
       "_i18n": {
         "en": {
-          "name": "Wat Phra Khao",
+          "name": "Wat Phu Khao Thong",
           "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดพระขาว",
+          "name": "วัดภูเขาทอง",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 13094
+      "id": 13050,
+      "kind": "temple"
+    },
+    {
+      "id": 23043,
+      "region": "พระนครศรีอยุธยา",
+      "name": "พิพิธภัณฑ์เรือไทย",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑ์เรือไทย",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑ์เรือไทย",
+          "description": "当地地标或旅游景点。"
+        }
+      }
+    },
+    {
+      "id": 23081,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Phae Krung Kao",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Phae Krung Kao",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Phae Krung Kao",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23058,
+      "region": "พระนครศรีอยุธยา",
+      "name": "The Old Town Ayutthaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "The Old Town Ayutthaya",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "The Old Town Ayutthaya",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23044,
+      "region": "พระนครศรีอยุธยา",
+      "name": "พิพิธภัณฑ์ล้านของเล่น เกริก ยุ้นพันธ์",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "พิพิธภัณฑ์ล้านของเล่น เกริก ยุ้นพันธ์",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "พิพิธภัณฑ์ล้านของเล่น เกริก ยุ้นพันธ์",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดป่าโค",
+      "name": "วัดกุฎีดาว",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Kudi%20Dao%2C%20Ayutthaya%200311.jpg",
+      "author": "Michael Gunther",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Kudi Dao",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดกุฎีดาว",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13054,
+      "sprite": {
+        "y": 2,
+        "x": 3,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23045,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ทุ่งภูเขาทอง",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q107862923",
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Pa Kho",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "ทุ่งภูเขาทอง",
+          "description": "A local landmark or visitor attraction."
         },
         "zh": {
-          "name": "วัดป่าโค",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ทุ่งภูเขาทอง",
+          "description": "当地地标或旅游景点。"
         }
-      },
-      "id": 13095
+      }
+    },
+    {
+      "id": 23082,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Rimsuan",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Rimsuan",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "Rimsuan",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23059,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Ayothaya Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Ayothaya Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Ayothaya Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23046,
+      "region": "พระนครศรีอยุธยา",
+      "name": "สวนสมเด็จพระศรีนครินทร์ อยุธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "landmark",
+      "infoUrl": "https://www.tourismthailand.org/Destinations/Provinces/phra-nakhon-si-ayutthaya/229",
+      "featured": false,
+      "description": "จุดหมายท่องเที่ยวและแลนด์มาร์กสำหรับแวะชม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "สวนสมเด็จพระศรีนครินทร์ อยุธยา",
+          "description": "A local landmark or visitor attraction."
+        },
+        "zh": {
+          "name": "สวนสมเด็จพระศรีนครินทร์ อยุธยา",
+          "description": "当地地标或旅游景点。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดช่างเหล็ก",
+      "name": "วัดธรรมิกราช",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya%20-%20Wat%20Thammikarat%20-%200002.jpg",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Stefan Fussan     ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Thammikarat",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดธรรมิกราช",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13059,
+      "sprite": {
+        "y": 3,
+        "x": 0,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23083,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Ruan Thai Kung Pao",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108706976",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Chang Lek",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "Ruan Thai Kung Pao",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดช่างเหล็ก",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "Ruan Thai Kung Pao",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 13096
+      }
+    },
+    {
+      "id": 23060,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Busaba Ayutthaya Cuisine",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Busaba Ayutthaya Cuisine",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Busaba Ayutthaya Cuisine",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดจอมเกษ",
+      "name": "วัดโลกยสุธาราม",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Lokaya%20Suttha.jpg",
+      "author": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Lokaya Sutharam",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดโลกยสุธาราม",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13074,
+      "sprite": {
+        "y": 4,
+        "x": 7,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23084,
+      "region": "พระนครศรีอยุธยา",
+      "name": "บังเอิญรวยกุ้งเผา",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q111676992",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Chom Ket",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "บังเอิญรวยกุ้งเผา",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดจอมเกษ",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "บังเอิญรวยกุ้งเผา",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 13097
+      }
+    },
+    {
+      "id": 23061,
+      "region": "พระนครศรีอยุธยา",
+      "name": "รักษ์นา คาเฟ่ อยุธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "รักษ์นา คาเฟ่ อยุธยา",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "รักษ์นา คาเฟ่ อยุธยา",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดโพธิ์ประสิทธิ์",
+      "name": "วัดหน้าพระเมรุ",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%A1%E0%B8%A3%E0%B8%B8766.jpg",
+      "author": "CKasa",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Na Phra Men",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดหน้าพระเมรุ",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13081,
+      "sprite": {
+        "y": 5,
+        "x": 6,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23085,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ก๋วยเตี๋ยวเรือป้าเล็ก",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108920372",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Pho Prasit",
-          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+          "name": "ก๋วยเตี๋ยวเรือป้าเล็ก",
+          "description": "A restaurant to consider during your trip."
         },
         "zh": {
-          "name": "วัดโพธิ์ประสิทธิ์",
-          "description": "当地游览地点。出发前请确认开放时间。"
+          "name": "ก๋วยเตี๋ยวเรือป้าเล็ก",
+          "description": "旅途中可前往用餐的餐厅。"
         }
-      },
-      "id": 13098
+      }
+    },
+    {
+      "id": 23062,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Krasai.cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Krasai.cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Krasai.cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
     },
     {
       "region": "พระนครศรีอยุธยา",
-      "name": "วัดศาลาแดง",
+      "name": "วัดท่าการ้อง",
       "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%87739.jpg",
+      "author": "CKasa",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Tha Karong",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดท่าการ้อง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13065,
+      "sprite": {
+        "y": 3,
+        "x": 6,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23086,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ก๋วยเตี๋ยวเรืออยุธยา ป.ประทีป",
       "image": "",
       "source": "",
       "author": "",
       "license": "",
       "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.paknaidi.com/restaurants-in-ayutthaya/",
       "featured": false,
-      "infoUrl": "https://www.wikidata.org/entity/Q108861216",
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
       "_i18n": {
         "en": {
-          "name": "Wat Sala Daeng",
+          "name": "ก๋วยเตี๋ยวเรืออยุธยา ป.ประทีป",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ก๋วยเตี๋ยวเรืออยุธยา ป.ประทีป",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23063,
+      "region": "พระนครศรีอยุธยา",
+      "name": "MoSo Yodia Cafe & Bar",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "MoSo Yodia Cafe & Bar",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "MoSo Yodia Cafe & Bar",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "พระนครศรีอยุธยา",
+      "name": "วัดกษัตราธิราชวรวิหาร",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wat%20Kasattrathira%20-%20Ayutthaya%20-%20Thailand%20-%2001%20%2834901980896%29.jpg",
+      "author": "Adam Jones from Kelowna, BC, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Kasattrathirat Worawihan",
           "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
         },
         "zh": {
-          "name": "วัดศาลาแดง",
+          "name": "วัดกษัตราธิราชวรวิหาร",
           "description": "当地游览地点。出发前请确认开放时间。"
         }
       },
-      "id": 13099
+      "id": 13064,
+      "sprite": {
+        "y": 3,
+        "x": 5,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23087,
+      "region": "พระนครศรีอยุธยา",
+      "name": "กู๊ดวิวพระนคร",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "กู๊ดวิวพระนคร",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "กู๊ดวิวพระนคร",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23064,
+      "region": "พระนครศรีอยุธยา",
+      "name": "NAYA Cafe Ayutthaya",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "NAYA Cafe Ayutthaya",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "NAYA Cafe Ayutthaya",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "พระนครศรีอยุธยา",
+      "name": "วัดสะตือ",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B0%E0%B8%95%E0%B8%B7%E0%B8%AD%20%E0%B8%AD.%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%20%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2%20%283%29.jpg",
+      "author": "กสิณธร ราชโอรส",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Satue",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดสะตือ",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13017,
+      "sprite": {
+        "y": 3,
+        "x": 7,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23088,
+      "region": "พระนครศรีอยุธยา",
+      "name": "อยุธยารีทรีต",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "อยุธยารีทรีต",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "อยุธยารีทรีต",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23065,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ทุ่งอยุธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ทุ่งอยุธยา",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "ทุ่งอยุธยา",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "region": "พระนครศรีอยุธยา",
+      "name": "วัดนครหลวง",
+      "description": "แหล่งเรียนรู้ศิลปะและวัฒนธรรมในท้องถิ่น กรุณาตรวจสอบเวลาเปิดและการเข้าชมก่อนเดินทาง",
+      "image": "travel-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ayutthaya-Nakhon%20Luang%20-%20Prasat%20Nakhon%20Luang%20%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%20%282025%29%20-%20img%2035.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "featured": false,
+      "infoUrl": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+      "_i18n": {
+        "en": {
+          "name": "Wat Nakhon Luang",
+          "description": "A place to explore in Ayutthaya. Check opening hours before visiting."
+        },
+        "zh": {
+          "name": "วัดนครหลวง",
+          "description": "当地游览地点。出发前请确认开放时间。"
+        }
+      },
+      "id": 13040,
+      "sprite": {
+        "y": 0,
+        "x": 6,
+        "cols": 8,
+        "rows": 6
+      },
+      "kind": "temple"
+    },
+    {
+      "id": 23089,
+      "region": "พระนครศรีอยุธยา",
+      "name": "สิปป คาเฟ่",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "สิปป คาเฟ่",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "สิปป คาเฟ่",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23066,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Chirp Cafe & Chat Space",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Chirp Cafe & Chat Space",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Chirp Cafe & Chat Space",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23090,
+      "region": "พระนครศรีอยุธยา",
+      "name": "รวยกุ้งเผา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "รวยกุ้งเผา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "รวยกุ้งเผา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23067,
+      "region": "พระนครศรีอยุธยา",
+      "name": "บ้านข้าวหนม",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "บ้านข้าวหนม",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "บ้านข้าวหนม",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23091,
+      "region": "พระนครศรีอยุธยา",
+      "name": "บ้านอู่ทอง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "บ้านอู่ทอง",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "บ้านอู่ทอง",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23068,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Himawari Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Himawari Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Himawari Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23092,
+      "region": "พระนครศรีอยุธยา",
+      "name": "มองดูเรือ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "มองดูเรือ",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "มองดูเรือ",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23069,
+      "region": "พระนครศรีอยุธยา",
+      "name": "Groove Home Cafe",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "cafe",
+      "infoUrl": "https://chillpainai.com/scoop/17826",
+      "featured": false,
+      "description": "คาเฟ่และจุดแวะพักสำหรับเครื่องดื่มและขนม · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "Groove Home Cafe",
+          "description": "A café stop for drinks and treats."
+        },
+        "zh": {
+          "name": "Groove Home Cafe",
+          "description": "适合享用饮品和甜点的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": 23093,
+      "region": "พระนครศรีอยุธยา",
+      "name": "เรือนสายน้ำ",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "เรือนสายน้ำ",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "เรือนสายน้ำ",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23094,
+      "region": "พระนครศรีอยุธยา",
+      "name": "บ้านอยุธยารมณ์",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "บ้านอยุธยารมณ์",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "บ้านอยุธยารมณ์",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23095,
+      "region": "พระนครศรีอยุธยา",
+      "name": "เดอะ ซัมเมอร์ เฮ้าส์",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "เดอะ ซัมเมอร์ เฮ้าส์",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "เดอะ ซัมเมอร์ เฮ้าส์",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23096,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ครัวรุ่งแจ้ง",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ครัวรุ่งแจ้ง",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ครัวรุ่งแจ้ง",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23097,
+      "region": "พระนครศรีอยุธยา",
+      "name": "เดอริว่า อโยธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "เดอริว่า อโยธยา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "เดอริว่า อโยธยา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23098,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ศาลา อยุธยา",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ศาลา อยุธยา",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ศาลา อยุธยา",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
+    },
+    {
+      "id": 23099,
+      "region": "พระนครศรีอยุธยา",
+      "name": "ต้นน้ำริเวอร์วิว บางปะอิน",
+      "image": "",
+      "source": "",
+      "author": "",
+      "license": "",
+      "licenseUrl": "",
+      "kind": "restaurant",
+      "infoUrl": "https://www.ktc.co.th/article/dining/restaurant/ayutthaya-yummy",
+      "featured": false,
+      "description": "ร้านอาหารสำหรับแวะรับประทานระหว่างเที่ยว · พระนครศรีอยุธยา",
+      "_i18n": {
+        "en": {
+          "name": "ต้นน้ำริเวอร์วิว บางปะอิน",
+          "description": "A restaurant to consider during your trip."
+        },
+        "zh": {
+          "name": "ต้นน้ำริเวอร์วิว บางปะอิน",
+          "description": "旅途中可前往用餐的餐厅。"
+        }
+      }
     }
   ],
   "bookingUrl": "https://forms.gle/M8fA7b6H1mK5MNNN6",
@@ -10124,5 +9701,275 @@ window.PPH_CONTENT = {
       "kind": "line"
     }
   ],
-  "footer": "PPH Transports • เราพร้อมดูแลคุณในเรื่องรับส่ง\nPPH Transports • We’re here to take care of your transport needs."
+  "footer": "PPH Transports • เราพร้อมดูแลคุณในเรื่องรับส่ง\nPPH Transports • We’re here to take care of your transport needs.",
+  "retiredPlaceIds": [
+    "3",
+    "10022",
+    "10023",
+    "10024",
+    "10025",
+    "10026",
+    "10027",
+    "10028",
+    "10029",
+    "10030",
+    "10031",
+    "10032",
+    "10033",
+    "10034",
+    "10035",
+    "10036",
+    "10037",
+    "10038",
+    "10039",
+    "10040",
+    "10041",
+    "10042",
+    "10043",
+    "10044",
+    "10046",
+    "10047",
+    "10048",
+    "10049",
+    "10050",
+    "10051",
+    "10052",
+    "10053",
+    "10054",
+    "10055",
+    "10056",
+    "10057",
+    "10058",
+    "10059",
+    "10060",
+    "10062",
+    "10064",
+    "10065",
+    "10067",
+    "10068",
+    "10070",
+    "10071",
+    "10073",
+    "10074",
+    "10075",
+    "10077",
+    "10078",
+    "10079",
+    "10080",
+    "10081",
+    "10082",
+    "10083",
+    "10084",
+    "10090",
+    "10091",
+    "10092",
+    "10096",
+    "10097",
+    "10098",
+    "25",
+    "34",
+    "11021",
+    "11022",
+    "11024",
+    "11025",
+    "11026",
+    "11027",
+    "11028",
+    "11029",
+    "11030",
+    "11031",
+    "11032",
+    "11033",
+    "11034",
+    "11035",
+    "11036",
+    "11037",
+    "11039",
+    "11040",
+    "11041",
+    "11042",
+    "11043",
+    "11046",
+    "11048",
+    "11049",
+    "11050",
+    "11051",
+    "11052",
+    "11053",
+    "11054",
+    "11055",
+    "11056",
+    "11057",
+    "11058",
+    "11060",
+    "11061",
+    "11062",
+    "11063",
+    "11064",
+    "11066",
+    "11067",
+    "11068",
+    "11069",
+    "11070",
+    "11071",
+    "11072",
+    "11073",
+    "11074",
+    "11075",
+    "11076",
+    "11077",
+    "11078",
+    "11079",
+    "11081",
+    "11082",
+    "11083",
+    "11084",
+    "11085",
+    "11086",
+    "11087",
+    "11088",
+    "11089",
+    "11090",
+    "11091",
+    "11092",
+    "11094",
+    "11097",
+    "11098",
+    "11099",
+    "12036",
+    "12037",
+    "12038",
+    "12039",
+    "12040",
+    "12041",
+    "12042",
+    "12043",
+    "12044",
+    "12045",
+    "12046",
+    "12047",
+    "12048",
+    "12049",
+    "12050",
+    "12051",
+    "12052",
+    "12053",
+    "12054",
+    "12055",
+    "12056",
+    "12057",
+    "12059",
+    "12061",
+    "12062",
+    "12063",
+    "12064",
+    "12065",
+    "12066",
+    "12067",
+    "12068",
+    "12069",
+    "12072",
+    "12073",
+    "12074",
+    "12075",
+    "12076",
+    "12077",
+    "12078",
+    "12079",
+    "12080",
+    "12081",
+    "12082",
+    "12083",
+    "12084",
+    "12085",
+    "12086",
+    "12087",
+    "12088",
+    "12089",
+    "12090",
+    "12091",
+    "12092",
+    "12093",
+    "12094",
+    "12095",
+    "12096",
+    "12097",
+    "12098",
+    "12099",
+    "13006",
+    "13013",
+    "13014",
+    "13015",
+    "13016",
+    "13018",
+    "13019",
+    "13020",
+    "13021",
+    "13022",
+    "13023",
+    "13024",
+    "13025",
+    "13026",
+    "13027",
+    "13028",
+    "13029",
+    "13030",
+    "13031",
+    "13032",
+    "13033",
+    "13034",
+    "13035",
+    "13036",
+    "13037",
+    "13038",
+    "13039",
+    "13041",
+    "13042",
+    "13043",
+    "13044",
+    "13045",
+    "13046",
+    "13047",
+    "13048",
+    "13049",
+    "13051",
+    "13052",
+    "13053",
+    "13055",
+    "13056",
+    "13057",
+    "13060",
+    "13061",
+    "13062",
+    "13063",
+    "13066",
+    "13067",
+    "13068",
+    "13069",
+    "13070",
+    "13071",
+    "13072",
+    "13073",
+    "13075",
+    "13076",
+    "13077",
+    "13078",
+    "13080",
+    "13082",
+    "13083",
+    "13086",
+    "13087",
+    "13088",
+    "13089",
+    "13090",
+    "13091",
+    "13092",
+    "13093",
+    "13094",
+    "13095",
+    "13096",
+    "13097",
+    "13098",
+    "13099"
+  ]
 };

@@ -68,8 +68,9 @@
       }
       if(type.startsWith('place_')&&Object.hasOwn(regions,type.slice(6))){
        const region=regions[type.slice(6)];
+       if((data.retiredPlaceIds||[]).includes(id))continue;
        let p=data.places.find(x=>String(x.id)===id&&x.region===region);
-       if(!p&&id&&r.title_th){p={id,region,featured:false};data.places.push(p);}
+       if(!p&&id&&r.title_th){p={id,region,featured:false,kind:'landmark'};data.places.push(p);}
        if(p){
         applyText(p,r,'name','title_th','title_en','title_zh');
         applyText(p,r,'description','description_th','description_en','description_zh');
@@ -122,10 +123,33 @@
  const grid=(items,cls='grid')=>{const n=el('div',cls);n.append(...items);return n;};
  const card=(item,extra)=>{const n=el('article','card');if(item.image){if(item.sprite){const v=el('div','place-sprite');v.setAttribute('role','img');v.setAttribute('aria-label',item.title||item.name||'');v.style.backgroundImage='url('+JSON.stringify(item.image)+')';v.style.backgroundSize=(item.sprite.cols*100)+'% '+(item.sprite.rows*100)+'%';v.style.backgroundPosition=(100*item.sprite.x/(item.sprite.cols-1))+'% '+(100*item.sprite.y/(item.sprite.rows-1))+'%';n.append(v);}else n.append(img(item.image,item.title||item.name||''));}const c=el('div','copy');c.append(el('h3','',item.title||item.name||''));if(item.description)c.append(el('p','',item.description));if(item.period)c.append(el('p','muted',item.period));if(extra)c.append(extra);if(item.source){const credit=el('small','credit');credit.append(document.createTextNode(tr('ภาพ')+' '+(item.author||'')+' · '),link(item.license||'แหล่งภาพ',item.source));if(item.licenseUrl){credit.append(document.createTextNode(' · '),link('เงื่อนไขการใช้ภาพ',item.licenseUrl));}c.append(credit);}n.append(c);return n;};
  const heading=()=>{const n=section('page-heading');n.append(el('p','kicker',page.kicker),el('h1','',page.title));if(page.subtitle)n.append(el('p','lead',page.subtitle));if(page.image)n.append(img(page.image,page.title,'page-banner'));main.append(n);};
+ const categoryLabels={
+  all:{th:'ทุกประเภท',en:'All categories',zh:'全部类别'},
+  temple:{th:'วัดท่องเที่ยว',en:'Temples',zh:'旅游寺庙'},
+  landmark:{th:'แลนด์มาร์ก',en:'Landmarks',zh:'地标'},
+  restaurant:{th:'ร้านอาหาร',en:'Restaurants',zh:'餐厅'},
+  cafe:{th:'คาเฟ่',en:'Cafés',zh:'咖啡馆'}
+ };
+ const categoryArt=kind=>{
+  const shapes={
+   temple:'<path d="M85 135h190v-13H85zM105 120l75-46 75 46zM123 103l57-41 57 41zM151 82l29-48 29 48zM174 37l6-20 6 20z"/><path d="M119 135v26h122v-26M157 161v-22h46v22"/>',
+   landmark:'<path d="M180 32c-31 0-53 23-53 51 0 37 53 79 53 79s53-42 53-79c0-28-22-51-53-51z"/><circle cx="180" cy="82" r="17" fill="#263a42"/>',
+   restaurant:'<path d="M132 43v40c0 12 8 18 16 20v57h13v-57c9-3 15-9 15-20V43h-8v33h-7V43h-9v33h-8V43zM209 43c-17 20-21 47-21 67h18v50h14V43z"/>',
+   cafe:'<path d="M111 76h111v40c0 26-20 42-55 42s-56-16-56-42zM222 84h15c26 0 26 33 0 33h-15v-11h14c12 0 12-12 0-12h-14zM98 164h143v7H98z"/><path d="M141 63c-13-11 13-17 0-30M172 63c-13-11 13-17 0-30M203 63c-13-11 13-17 0-30" fill="none" stroke="#e6ba73" stroke-width="5" stroke-linecap="round"/>'
+  };
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#18252c"/><stop offset="1" stop-color="#42616b"/></linearGradient></defs><rect width="360" height="200" fill="url(#g)"/><circle cx="180" cy="100" r="84" fill="none" stroke="#c9a76a" stroke-opacity=".35"/><circle cx="180" cy="100" r="96" fill="none" stroke="#c9a76a" stroke-opacity=".17"/><g fill="#dfbc80" stroke="#dfbc80" stroke-linejoin="round" stroke-width="2">'+(shapes[kind]||shapes.landmark)+'</g></svg>';
+  return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+ };
  const placeCard=p=>{
   const a=link('ดูแผนที่ ↗','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.region));a.target='_blank';a.rel='noopener';
   const box=card(p,a);
-  if(!p.image)box.prepend(el('div','place-placeholder','ยังไม่มีภาพ'));
+  if(categoryLabels[p.kind])box.querySelector('.copy').prepend(el('small','credit',categoryLabels[p.kind][lang]));
+  if(!p.image){
+   const illustration=img(categoryArt(p.kind),categoryLabels[p.kind]?.[lang]||'');
+   illustration.style.cssText='width:100%;aspect-ratio:1.8;object-fit:cover;display:block';
+   box.prepend(illustration);
+   box.querySelector('.copy').append(el('small','credit',({th:'ภาพประกอบประเภทสถานที่',en:'Category illustration',zh:'类别示意图'})[lang]));
+  }
   if(p.infoUrl){const info=link('ข้อมูลสถานที่ ↗',p.infoUrl,'place-info');info.target='_blank';info.rel='noopener';box.querySelector('.copy').append(info);}
   return box;
  };
@@ -140,9 +164,12 @@
   if(Object.hasOwn(regions,current)){
    const region=regions[current],places=data.places.filter(p=>p.region===region);
    const search=el('input','place-search');search.type='search';search.placeholder=tr('ค้นหาสถานที่');search.setAttribute('aria-label',tr('ค้นหาสถานที่'));
-   const results=el('div'),pager=el('div','actions place-pager');let index=0;
+   const category=el('select','language-select');
+    category.setAttribute('aria-label',({th:'ประเภทสถานที่',en:'Place category',zh:'地点类别'})[lang]);
+    for(const [key,labels] of Object.entries(categoryLabels)){const o=el('option','',labels[lang]);o.value=key;category.append(o);}
+    const results=el('div'),pager=el('div','actions place-pager');let index=0;
    const draw=()=>{
-    const q=search.value.trim().toLocaleLowerCase(),filtered=places.filter(p=>(p.name+' '+(p.description||'')).toLocaleLowerCase().includes(q));
+    const q=search.value.trim().toLocaleLowerCase(),filtered=places.filter(p=>(category.value==='all'||(p.kind||'landmark')===category.value)&&(p.name+' '+(p.description||'')).toLocaleLowerCase().includes(q));
     const pages=Math.max(1,Math.ceil(filtered.length/24));index=Math.min(index,pages-1);
     results.replaceChildren(grid(filtered.slice(index*24,(index+1)*24).map(placeCard)));
     if(!filtered.length)results.append(el('p','muted','ไม่พบสถานที่'));
@@ -153,7 +180,8 @@
     }
    };
    search.oninput=()=>{index=0;draw();};
-   s.append(link('← กลับหน้าแนะนำแหล่งท่องเที่ยว',file.destinations),search,results,pager,actions(button('ขอจองรถ →',file.booking)));draw();
+    category.onchange=()=>{index=0;draw();};
+   s.append(link('← กลับหน้าแนะนำแหล่งท่องเที่ยว',file.destinations),search,category,results,pager,actions(button('ขอจองรถ →',file.booking)));draw();
   }
   if(current==='booking'){s.append(el('p','muted',data.bookingNote));const a=button('เปิดแบบฟอร์มจองรถ ↗',data.bookingUrl);a.target='_blank';a.rel='noopener';s.append(a);}
   if(current==='contact'){if(data.brand.profile){s.append(img(data.brand.profile,data.brand.profileName,'profile-photo'),el('h2','',data.brand.profileName));}s.append(grid(data.contacts.map(c=>{let url=c.kind==='phone'?'tel:'+c.value.replace(/[^\d+]/g,''):c.kind==='line'?'https://line.me/ti/p/~'+encodeURIComponent(c.value):c.value;return card({title:c.label},link(c.value,url));})),actions(button('ไปที่หน้าจองรถ →',file.booking)));}
